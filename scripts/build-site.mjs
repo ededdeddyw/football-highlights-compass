@@ -1583,18 +1583,45 @@ const RAIL_UPDATED = {};
 const LEAGUE_RECENT = {};   // code -> 動画あり試合（新しい順）。リーグハブの「最新ハイライト」用
 const LEAGUE_UPCOMING = {}; // code -> 未消化試合（日付昇順）。リーグハブの「次節の試合日程」用
 const MATCH_REDIR = {};     // videoId -> クリーンslug。旧「/match/<videoId>.html」URL（索引・ブックマーク由来）を正規ページへ404ページから誘導する
+// SLUG2LEAGUE の優先度：国内リーグ(2) > リーグフェーズのある国際大会(1) > 勝ち抜き/代表戦(0＝順位の割当に使わない)。
+// 同順位なら新しいシーズンのファイルを優先。従来はファイル名順で「最後に読んだ大会」が勝ち、
+// CL/EL出場クラブの「今シーズン何位？」FAQ・順位レールが国内リーグ名のまま欧州大会の順位を表示していた（例: ポルト「プリメイラ・リーガ22位」）。
+const RAIL_CUP_CODES = new Set(['cl','el','conference','acl']);
+const RAIL_SKIP_CODES = new Set(['carabao','nations','jpn']);
+const SLUG2LEAGUE_RANK = {};
+const RAIL_TABLE_YEAR = {};
+const RAIL_JA_RANK = {};
+const RAIL_SLUG_BY_JA = {};   // 日本語名→データ側slug（順位引き当て専用。国内リーグ・最新シーズン優先。DATA_SLUG_BY_JA は英語名表示にも使うため別管理）
+// 旧シーズンのファイルは -1（他に何も無いときだけの表示用フォールバック。順位表は最新シーズンなので行は引き当たらない）
+const railPri = code => RAIL_SKIP_CODES.has(code) ? -2 : RAIL_CUP_CODES.has(code) ? 1 : 2;
+const railBetter = (cur, pri, year) => !cur || cur.pri < pri || (cur.pri === pri && cur.year <= year);
+const setSlugLeague = (slug, code, year, latest = true) => {
+  const pri = latest ? railPri(code) : Math.min(railPri(code), -1);
+  if (!railBetter(SLUG2LEAGUE_RANK[slug], pri, year)) return;
+  SLUG2LEAGUE_RANK[slug] = { pri, year }; SLUG2LEAGUE[slug] = code;
+};
+const setRailJa = (ja, slug, code, year, latest = true) => {
+  const pri = latest ? railPri(code) : Math.min(railPri(code), -1);
+  if (!railBetter(RAIL_JA_RANK[ja], pri, year)) return;
+  RAIL_JA_RANK[ja] = { pri, year }; RAIL_SLUG_BY_JA[ja] = slug;
+};
+// 同一大会は最新シーズンのファイルだけを順位の割当に使う（RAIL_TABLE も最新シーズンの表になるため）
+const RAIL_LATEST_YEAR = {};
+try { for (const f of readdirSync('data')) { const m = /^league-([a-z0-9]+)-(\d{4})\.json$/.exec(f); if (m && !(RAIL_LATEST_YEAR[m[1]] >= +m[2])) RAIL_LATEST_YEAR[m[1]] = +m[2]; } } catch(e){}
 try {
   for (const f of readdirSync('data').filter(n=>/^league-[a-z0-9]+-\d{4}\.json$/.test(n))){
     let j; try { j = JSON.parse(readFileSync(`data/${f}`,'utf8')); } catch(e){ continue; }
     const code = j.code; if(!code) continue;
     const L = { code };
+    const fileYear = +(/-(\d{4})\.json$/.exec(f)||[0,0])[1];
     if (j.updated) RAIL_UPDATED[code] = String(j.updated);
     const tbl = {};
     const row = (slug,name)=> tbl[slug] || (tbl[slug]={slug,name,played:0,w:0,d:0,l:0,gf:0,ga:0,gd:0,pts:0});
     for (const mt of (j.matches||[])){
       const hs = mt.homeSlug || teamSlug(mt.home), as = mt.awaySlug || teamSlug(mt.away);
-      if (hs) SLUG2LEAGUE[hs] = code;
-      if (as) SLUG2LEAGUE[as] = code;
+      const latestFile = fileYear === RAIL_LATEST_YEAR[(/^league-([a-z0-9]+)-/.exec(f)||[])[1]];
+      if (hs) { setSlugLeague(hs, code, fileYear, latestFile); if (mt.home) setRailJa(mt.home, hs, code, fileYear, latestFile); }
+      if (as) { setSlugLeague(as, code, fileYear, latestFile); if (mt.away) setRailJa(mt.away, as, code, fileYear, latestFile); }
       if (hs && mt.home) DATA_SLUG_BY_JA[mt.home] = hs;   // 日本語名→データ側slug（クラブ図鑑slugとのズレを自動解決）
       if (as && mt.away) DATA_SLUG_BY_JA[mt.away] = as;
       if (mt.videoId){
@@ -1620,7 +1647,7 @@ try {
     rows.forEach(r=>{ r.gd = r.gf - r.ga; });
     rows.sort((a,b)=> b.pts-a.pts || b.gd-a.gd || b.gf-a.gf || String(a.name).localeCompare(String(b.name),'ja'));
     rows.forEach((r,i)=>{ r.pos = i+1; });
-    RAIL_TABLE[code] = rows;
+    if (!RAIL_TABLE_YEAR[code] || RAIL_TABLE_YEAR[code] <= fileYear){ RAIL_TABLE[code] = rows; RAIL_TABLE_YEAR[code] = fileYear; }   // 同一大会の旧シーズンで上書きしない
   }
   for (const s in CLUB_HL){ CLUB_HL[s].sort((a,b)=> String(b.dateUTC).localeCompare(String(a.dateUTC))); }
   for (const c in LEAGUE_RECENT){ LEAGUE_RECENT[c].sort((a,b)=> String(b.dateUTC).localeCompare(String(a.dateUTC))); }
@@ -1679,11 +1706,11 @@ const PAGE2DATA = {};
   for (const c in RAIL_TABLE) for (const r of RAIL_TABLE[c]) DATA_SLUGS.add(r.slug);
   for (const [nm,info] of Object.entries(CLUBS)){
     const ps = info && info.slug; if(!ps || PAGE2DATA[ps]) continue;
-    const byJa = DATA_SLUG_BY_JA[nm];   // 日本語名一致＝現行データ準拠でもっとも信頼できる
-    const ds = DATA_SLUGS.has(ps) ? ps
-      : (byJa && DATA_SLUGS.has(byJa)) ? byJa
-      : (RAIL_ALIAS[ps] && DATA_SLUGS.has(RAIL_ALIAS[ps])) ? RAIL_ALIAS[ps]
-      : (byJa || '');
+    const byJa = RAIL_SLUG_BY_JA[nm] || DATA_SLUG_BY_JA[nm];   // 日本語名一致＝現行データ準拠でもっとも信頼できる（国内リーグ・最新シーズン優先）
+    // 候補（slug一致→日本語名一致→手動別名）のうち、国内リーグの順位表にいるものを優先（同格なら従来の順）
+    const cands = [ps, byJa, RAIL_ALIAS[ps]].filter(c => c && DATA_SLUGS.has(c));
+    const pri = c => (SLUG2LEAGUE_RANK[c]||{pri:-9}).pri;
+    const ds = cands.length ? cands.reduce((a,c) => pri(c) > pri(a) ? c : a) : (byJa || '');
     if (ds) PAGE2DATA[ps] = ds;
   }
 }
@@ -1692,7 +1719,7 @@ const railSlug = s => PAGE2DATA[s] || RAIL_ALIAS[s] || s;
 function railStandings(clubSlug){
   clubSlug = railSlug(clubSlug);
   const code = SLUG2LEAGUE[clubSlug];
-  const rows = code && RAIL_TABLE[code];
+  const rows = code && !RAIL_SKIP_CODES.has(code) && RAIL_TABLE[code];
   if(!rows || !rows.length) return '';
   const idx = rows.findIndex(r=>r.slug===clubSlug);
   if(idx<0) return '';
@@ -1883,7 +1910,9 @@ function buildClub(name, info){
   const cfaq = [];
   { const ds = railSlug(slug); const code = SLUG2LEAGUE[ds]; const rows = code && RAIL_TABLE[code];
     const row = rows && rows.find(r=>r.slug===ds);
-    if(row) cfaq.push({ q:`${name}は今シーズン何位？`, a:`${TODAY}時点で${info.league}${row.pos}位（勝点${row.pts}・${row.played}試合・得失点差${row.gd>0?'+':''}${row.gd}）。最新の順位表は${name}ページに掲載しています。` });
+    // 国内リーグのデータが無いクラブは欧州大会等の表になるため、大会名はデータ側（LEAGUE_META）から取る
+    const compName = (RAIL_CUP_CODES.has(code) && LEAGUE_META[code]) ? `${LEAGUE_META[code].jp}（リーグフェーズ）` : info.league;
+    if(row && !RAIL_SKIP_CODES.has(code)) cfaq.push({ q:`${name}は今シーズン何位？`, a:`${TODAY}時点で${compName}${row.pos}位（勝点${row.pts}・${row.played}試合・得失点差${row.gd>0?'+':''}${row.gd}）。最新の順位表は${name}ページに掲載しています。` });
     const nx = CLUB_NEXT[ds];
     if(nx){ const mm=LEAGUE_META[nx.code]||{}; cfaq.push({ q:`${name}の次の試合はいつ？`, a:`次戦は${fixtureJst(nx.dateUTC)}（日本時間）、${nx.ha==='H'?'ホームで':'アウェイで'}${nx.opp}と対戦予定です${mm.jp?`（${mm.jp}${nx.matchday!=null?` 第${nx.matchday}節`:''}）`:''}。` }); }
     cfaq.push({ q:`${name}のハイライト動画はどこで見られる？`, a:`Football Highlights Compassが、公式・権利元が公開している${name}の試合ハイライトのみを、スコアを隠したネタバレ防止表示でまとめています。各試合ページから公式映像へ移動できます。` });
@@ -3414,7 +3443,7 @@ ${jsonld?`<script type="application/ld+json">${JSON.stringify(ld(jsonld))}</scri
     const ds = railSlug(info.slug);
     const hl = (CLUB_HL[ds]||[]).filter(r => r.ms && r.videoId && existsSync(`site/match/${r.ms}.html`));
     const code = SLUG2LEAGUE[ds];
-    const row = code ? (RAIL_TABLE[code]||[]).find(r => r.slug===ds) : null;
+    const row = (code && !RAIL_SKIP_CODES.has(code)) ? (RAIL_TABLE[code]||[]).find(r => r.slug===ds) : null;
     if(!hl.length && !row) continue;   // 中身が無ければ建てない（薄いページ回避）
     const enName = prettySlug(info.slug);
     const leagueEn = LEAGUE_EN[code] || info.league || '';
