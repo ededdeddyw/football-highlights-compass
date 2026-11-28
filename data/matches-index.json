@@ -1,5 +1,65 @@
 [
   {
+    "id": "xNqfDGxIWzc",
+    "teams": [
+      "ブレーメン",
+      "ボルシアMG"
+    ],
+    "league": "bundes",
+    "leagueName": "ブンデスリーガ",
+    "meta": "ブンデスリーガ 第11節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "VWqcCuh_I98",
+    "teams": [
+      "レバンテ",
+      "ラシン・サンタンデール"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "ラ・リーガ 第14節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "CfCjIMzF5Uo",
+    "teams": [
+      "ブレスト",
+      "パリFC"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "リーグアン 第12節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "6l8wXkoxKsc",
+    "teams": [
+      "ノッティンガム・フォレスト",
+      "チェルシー"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第12節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "JtSAYJTO7Jg",
+    "teams": [
+      "ヴェネツィア",
+      "ボローニャ"
+    ],
+    "league": "seriea",
+    "leagueName": "セリエA",
+    "meta": "セリエA 第13節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "yyocHdg060k",
     "teams": [
       "パリ・サンジェルマン",
@@ -9,7 +69,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第5節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "bZAvKskbsok",
@@ -896,66 +956,6 @@
     "league": "other",
     "leagueName": "",
     "meta": "プレミアリーグ 第10節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "wbkpV9jvHjE",
-    "teams": [
-      "ブライトン",
-      "ブレントフォード"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第10節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "M1SdXxdgC_Q",
-    "teams": [
-      "フィオレンティーナ",
-      "ユベントス"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第11節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "qnOf33cqEq4",
-    "teams": [
-      "インテル",
-      "コモ"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第11節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "LUjw4qDOYo8",
-    "teams": [
-      "ジェノア",
-      "ミラン"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第11節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "thF7vuicZE0",
-    "teams": [
-      "モンツァ",
-      "アタランタ"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第11節",
     "players": [],
     "hasPreview": true
   },
@@ -4664,7 +4664,7 @@
     "leagueName": "AFCチャンピオンズリーグ",
     "meta": "第5節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "acl-2526-md5-kyoto-sanga-pohang",
