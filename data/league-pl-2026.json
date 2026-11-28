@@ -1221,8 +1221,8 @@
       "away": "チェルシー",
       "homeSlug": "nottingham",
       "awaySlug": "chelsea",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-2",
       "videoId": "6l8wXkoxKsc"
     },
     {

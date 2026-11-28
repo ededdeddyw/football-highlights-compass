@@ -1331,8 +1331,8 @@
       "away": "ボローニャ",
       "homeSlug": "venezia-fc",
       "awaySlug": "bologna",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "JtSAYJTO7Jg"
     },
     {

@@ -1001,8 +1001,8 @@
       "away": "ボルシアMG",
       "homeSlug": "sv-werder-bremen",
       "awaySlug": "borussia-monchengladbach",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-3",
       "videoId": "xNqfDGxIWzc"
     },
     {
