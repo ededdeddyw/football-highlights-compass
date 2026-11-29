@@ -1012,8 +1012,8 @@
       "away": "ウニオン・ベルリン",
       "homeSlug": "1-fsv-mainz-05",
       "awaySlug": "1-fc-union-berlin",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "vmmQa6V3ZJI"
     },
     {
@@ -1023,8 +1023,8 @@
       "away": "バイエルン",
       "homeSlug": "hamburger-sv",
       "awaySlug": "fc-bayern-munchen",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "XHSTlrqaF2A"
     },
     {
@@ -1034,8 +1034,8 @@
       "away": "エルファースベルク",
       "homeSlug": "1-fc-koln",
       "awaySlug": "sv-07-elversberg",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "5-0",
       "videoId": ""
     },
     {
@@ -1045,8 +1045,8 @@
       "away": "シャルケ",
       "homeSlug": "sc-paderborn-07",
       "awaySlug": "fc-schalke-04",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "8-1",
       "videoId": "DXnG07g9QK8"
     },
     {
@@ -1056,9 +1056,9 @@
       "away": "フランクフルト",
       "homeSlug": "vfb-stuttgart",
       "awaySlug": "eintracht-frankfurt",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "2-2",
+      "videoId": "QOGRLUDveF4"
     },
     {
       "matchday": 11,

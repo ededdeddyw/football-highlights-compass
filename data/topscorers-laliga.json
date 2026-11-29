@@ -2,7 +2,7 @@
   "code": "laliga",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "scorers": [
     {
       "rank": 1,
@@ -11,17 +11,17 @@
       "goals": 15,
       "assists": 2,
       "pens": 3,
-      "apps": 12,
+      "apps": 13,
       "nat": "Brazil"
     },
     {
       "rank": 2,
       "name": "Kylian Mbappé",
       "team": "レアル・マドリード",
-      "goals": 13,
+      "goals": 14,
       "assists": 3,
       "pens": 3,
-      "apps": 13,
+      "apps": 14,
       "nat": "France"
     },
     {
@@ -41,7 +41,7 @@
       "goals": 10,
       "assists": 9,
       "pens": 1,
-      "apps": 13,
+      "apps": 14,
       "nat": "Spain"
     },
     {
@@ -51,7 +51,7 @@
       "goals": 9,
       "assists": null,
       "pens": 4,
-      "apps": 13,
+      "apps": 14,
       "nat": "Croatia"
     },
     {
@@ -86,73 +86,73 @@
     },
     {
       "rank": 9,
-      "name": "Álex Baena",
-      "team": "アトレティコ・マドリード",
-      "goals": 6,
-      "assists": 3,
+      "name": "Adrián",
+      "team": "マラガ",
+      "goals": 7,
+      "assists": 1,
       "pens": null,
-      "apps": 13,
+      "apps": 10,
       "nat": "Spain"
     },
     {
       "rank": 10,
+      "name": "Álex Baena",
+      "team": "アトレティコ・マドリード",
+      "goals": 6,
+      "assists": 4,
+      "pens": null,
+      "apps": 14,
+      "nat": "Spain"
+    },
+    {
+      "rank": 11,
       "name": "Fer Niño",
       "team": "エルチェ",
       "goals": 6,
       "assists": null,
       "pens": 1,
-      "apps": 13,
+      "apps": 14,
       "nat": "Spain"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Lucas Boyé",
       "team": "アラベス",
       "goals": 6,
       "assists": 1,
       "pens": 1,
-      "apps": 12,
+      "apps": 13,
       "nat": "Argentina"
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "name": "Alejandro Grimaldo",
+      "team": "アトレティコ・マドリード",
+      "goals": 6,
+      "assists": 2,
+      "pens": 4,
+      "apps": 14,
+      "nat": "Spain"
+    },
+    {
+      "rank": 14,
       "name": "Pierre-Emerick Aubameyang",
       "team": "デポルティボ",
       "goals": 5,
       "assists": 2,
       "pens": null,
-      "apps": 10,
+      "apps": 11,
       "nat": "Gabon"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "name": "Jude Bellingham",
       "team": "レアル・マドリード",
       "goals": 5,
-      "assists": 3,
+      "assists": 4,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "England"
-    },
-    {
-      "rank": 14,
-      "name": "Brugui",
-      "team": "レバンテ",
-      "goals": 5,
-      "assists": 1,
-      "pens": null,
-      "apps": 13,
-      "nat": "Spain"
-    },
-    {
-      "rank": 15,
-      "name": "Adrián",
-      "team": "マラガ",
-      "goals": 5,
-      "assists": 1,
-      "pens": null,
-      "apps": 10,
-      "nat": "Spain"
     }
   ]
 }

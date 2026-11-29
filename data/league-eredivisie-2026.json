@@ -1309,8 +1309,8 @@
       "away": "テルスター",
       "homeSlug": "excelsior",
       "awaySlug": "telstar",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-0",
       "videoId": ""
     },
     {
@@ -1320,8 +1320,8 @@
       "away": "ゴー・アヘッド・イーグルス",
       "homeSlug": "psv",
       "awaySlug": "go-ahead",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-0",
       "videoId": ""
     },
     {
@@ -1331,8 +1331,8 @@
       "away": "スパルタ・ロッテルダム",
       "homeSlug": "cambuur",
       "awaySlug": "sparta",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-2",
       "videoId": ""
     },
     {
@@ -1342,8 +1342,8 @@
       "away": "ユトレヒト",
       "homeSlug": "den-haag",
       "awaySlug": "utrecht",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-4",
       "videoId": ""
     },
     {

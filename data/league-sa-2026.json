@@ -1342,8 +1342,8 @@
       "away": "パルマ",
       "homeSlug": "frosinone",
       "awaySlug": "parma",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-0",
       "videoId": "KN1qnWUSlUY"
     },
     {
@@ -1353,8 +1353,8 @@
       "away": "ラツィオ",
       "homeSlug": "torino",
       "awaySlug": "lazio",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": "vqWm5-W619A"
     },
     {
@@ -1364,8 +1364,8 @@
       "away": "ジェノア",
       "homeSlug": "inter",
       "awaySlug": "genoa",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-0",
       "videoId": "q0XGR8LiR_s"
     },
     {

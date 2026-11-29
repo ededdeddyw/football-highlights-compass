@@ -2,7 +2,7 @@
   "code": "bl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "scorers": [
     {
       "rank": 1,
@@ -26,6 +26,16 @@
     },
     {
       "rank": 3,
+      "name": "Younes Ebnoutalib",
+      "team": "フランクフルト",
+      "goals": 7,
+      "assists": 1,
+      "pens": null,
+      "apps": 11,
+      "nat": "Germany"
+    },
+    {
+      "rank": 4,
       "name": "Michael Gregoritsch",
       "team": "アウクスブルク",
       "goals": 7,
@@ -35,7 +45,17 @@
       "nat": "Austria"
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "name": "Phillip Tietz",
+      "team": "マインツ",
+      "goals": 7,
+      "assists": null,
+      "pens": null,
+      "apps": 11,
+      "nat": "Germany"
+    },
+    {
+      "rank": 6,
       "name": "Michael Olise",
       "team": "バイエルン",
       "goals": 6,
@@ -45,87 +65,77 @@
       "nat": "France"
     },
     {
-      "rank": 5,
-      "name": "Younes Ebnoutalib",
-      "team": "フランクフルト",
+      "rank": 7,
+      "name": "Igor Matanovic",
+      "team": "フライブルク",
       "goals": 6,
       "assists": 1,
       "pens": null,
-      "apps": 10,
-      "nat": "Germany"
+      "apps": 11,
+      "nat": "Croatia"
     },
     {
-      "rank": 6,
-      "name": "Phillip Tietz",
-      "team": "マインツ",
+      "rank": 8,
+      "name": "Jonathan Burkardt",
+      "team": "フランクフルト",
       "goals": 6,
-      "assists": null,
+      "assists": 2,
       "pens": null,
       "apps": 11,
       "nat": "Germany"
     },
     {
-      "rank": 7,
-      "name": "Jonathan Burkardt",
-      "team": "フランクフルト",
-      "goals": 6,
-      "assists": 1,
-      "pens": null,
-      "apps": 10,
-      "nat": "Germany"
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "name": "Romulo Cruz",
       "team": "ライプツィヒ",
       "goals": 6,
       "assists": null,
       "pens": null,
-      "apps": 8,
+      "apps": 9,
       "nat": "Brazil"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Antonio Nusa",
       "team": "ライプツィヒ",
       "goals": 5,
       "assists": 7,
       "pens": 2,
-      "apps": 10,
+      "apps": 11,
       "nat": "Norway"
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "name": "Said El Mala",
+      "team": "ケルン",
+      "goals": 5,
+      "assists": 2,
+      "pens": null,
+      "apps": 10,
+      "nat": "Germany"
+    },
+    {
+      "rank": 12,
       "name": "Yuito Suzuki",
       "team": "フライブルク",
       "goals": 5,
       "assists": null,
       "pens": null,
-      "apps": 9,
+      "apps": 10,
       "nat": "Japan"
     },
     {
-      "rank": 11,
-      "name": "Igor Matanovic",
-      "team": "フライブルク",
-      "goals": 5,
-      "assists": 1,
-      "pens": null,
-      "apps": 10,
-      "nat": "Croatia"
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "name": "Ermedin Demirovic",
       "team": "シュツットガルト",
       "goals": 5,
-      "assists": null,
+      "assists": 1,
       "pens": null,
-      "apps": 10,
+      "apps": 11,
       "nat": "Bosnia-Herzegovina"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Felix Kalu Nmecha",
       "team": "ドルトムント",
       "goals": 5,
@@ -135,24 +145,14 @@
       "nat": "Germany"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Christopher Nkunku",
       "team": "ライプツィヒ",
       "goals": 5,
       "assists": 3,
       "pens": null,
-      "apps": 9,
+      "apps": 10,
       "nat": "France"
-    },
-    {
-      "rank": 15,
-      "name": "Luis Díaz",
-      "team": "バイエルン",
-      "goals": 4,
-      "assists": 1,
-      "pens": null,
-      "apps": 7,
-      "nat": "Colombia"
     }
   ]
 }

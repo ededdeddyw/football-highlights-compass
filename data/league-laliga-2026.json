@@ -1454,7 +1454,7 @@
       "awaySlug": "rayo-vallecano",
       "finished": true,
       "score": "0-1",
-      "videoId": ""
+      "videoId": "4U1IOIvERUE"
     },
     {
       "matchday": 14,
@@ -1463,9 +1463,9 @@
       "away": "アスレティック・ビルバオ",
       "homeSlug": "malaga",
       "awaySlug": "athletic",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "3-4",
+      "videoId": "6lDY1Jrldt8"
     },
     {
       "matchday": 14,
@@ -1474,8 +1474,8 @@
       "away": "アトレティコ・マドリード",
       "homeSlug": "elche",
       "awaySlug": "atleti",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-3",
       "videoId": "5r9sU-jMavQ"
     },
     {
@@ -1485,8 +1485,8 @@
       "away": "アラベス",
       "homeSlug": "real-madrid",
       "awaySlug": "alaves",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": "qEwPGv0HOYc"
     },
     {
@@ -1496,8 +1496,8 @@
       "away": "オサスナ",
       "homeSlug": "valencia",
       "awaySlug": "osasuna",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": ""
     },
     {
