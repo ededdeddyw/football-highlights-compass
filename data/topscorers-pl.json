@@ -2,16 +2,16 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "scorers": [
     {
       "rank": 1,
       "name": "Erling Haaland",
       "team": "マンチェスター・シティ",
-      "goals": 9,
+      "goals": 10,
       "assists": null,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "Norway"
     },
     {
@@ -109,13 +109,23 @@
       "name": "Oliver McBurnie",
       "team": "ハル・シティ",
       "goals": 5,
-      "assists": 2,
+      "assists": 3,
       "pens": 1,
       "apps": 12,
       "nat": "Scotland"
     },
     {
       "rank": 12,
+      "name": "Kai Havertz",
+      "team": "アーセナル",
+      "goals": 4,
+      "assists": 1,
+      "pens": null,
+      "apps": 12,
+      "nat": "Germany"
+    },
+    {
+      "rank": 13,
       "name": "Keane Lewis-Potter",
       "team": "ブレントフォード",
       "goals": 4,
@@ -125,7 +135,7 @@
       "nat": "England"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Pascal Groß",
       "team": "ブライトン",
       "goals": 4,
@@ -135,7 +145,7 @@
       "nat": "Germany"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Kevin Schade",
       "team": "ブレントフォード",
       "goals": 4,
@@ -143,16 +153,6 @@
       "pens": null,
       "apps": 12,
       "nat": "Germany"
-    },
-    {
-      "rank": 15,
-      "name": "Bruno Fernandes",
-      "team": "マンチェスター・ユナイテッド",
-      "goals": 4,
-      "assists": 2,
-      "pens": 2,
-      "apps": 12,
-      "nat": "Portugal"
     }
   ]
 }

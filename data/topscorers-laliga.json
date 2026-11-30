@@ -2,13 +2,13 @@
   "code": "laliga",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "scorers": [
     {
       "rank": 1,
       "name": "Raphinha",
       "team": "バルセロナ",
-      "goals": 15,
+      "goals": 18,
       "assists": 2,
       "pens": 3,
       "apps": 13,
@@ -38,8 +38,8 @@
       "rank": 4,
       "name": "Lamine Yamal",
       "team": "バルセロナ",
-      "goals": 10,
-      "assists": 9,
+      "goals": 11,
+      "assists": 11,
       "pens": 1,
       "apps": 14,
       "nat": "Spain"
@@ -96,6 +96,16 @@
     },
     {
       "rank": 10,
+      "name": "Pierre-Emerick Aubameyang",
+      "team": "デポルティボ",
+      "goals": 6,
+      "assists": 2,
+      "pens": null,
+      "apps": 11,
+      "nat": "Gabon"
+    },
+    {
+      "rank": 11,
       "name": "Álex Baena",
       "team": "アトレティコ・マドリード",
       "goals": 6,
@@ -105,7 +115,7 @@
       "nat": "Spain"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Fer Niño",
       "team": "エルチェ",
       "goals": 6,
@@ -115,7 +125,7 @@
       "nat": "Spain"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Lucas Boyé",
       "team": "アラベス",
       "goals": 6,
@@ -125,7 +135,7 @@
       "nat": "Argentina"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Alejandro Grimaldo",
       "team": "アトレティコ・マドリード",
       "goals": 6,
@@ -133,16 +143,6 @@
       "pens": 4,
       "apps": 14,
       "nat": "Spain"
-    },
-    {
-      "rank": 14,
-      "name": "Pierre-Emerick Aubameyang",
-      "team": "デポルティボ",
-      "goals": 5,
-      "assists": 2,
-      "pens": null,
-      "apps": 11,
-      "nat": "Gabon"
     },
     {
       "rank": 15,

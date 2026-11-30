@@ -1353,8 +1353,8 @@
       "away": "ヘーレンフェーン",
       "homeSlug": "sittard",
       "awaySlug": "heerenveen",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": ""
     },
     {
@@ -1364,8 +1364,8 @@
       "away": "アヤックス",
       "homeSlug": "feyenoord",
       "awaySlug": "ajax",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": ""
     },
     {
@@ -1375,8 +1375,8 @@
       "away": "AZアルクマール",
       "homeSlug": "zwolle",
       "awaySlug": "az",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": ""
     },
     {
@@ -1386,8 +1386,8 @@
       "away": "トゥエンテ",
       "homeSlug": "nec",
       "awaySlug": "twente",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-1",
       "videoId": ""
     },
     {

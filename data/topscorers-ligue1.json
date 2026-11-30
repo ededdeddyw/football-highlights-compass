@@ -2,7 +2,7 @@
   "code": "ligue1",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "scorers": [
     {
       "rank": 1,
@@ -16,6 +16,16 @@
     },
     {
       "rank": 2,
+      "name": "Esteban Lepaul",
+      "team": "レンヌ",
+      "goals": 9,
+      "assists": null,
+      "pens": 5,
+      "apps": 9,
+      "nat": "France"
+    },
+    {
+      "rank": 3,
       "name": "Lassine Sinayoko",
       "team": "パリFC",
       "goals": 9,
@@ -25,7 +35,7 @@
       "nat": "Mali"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "Sepe Elye Wahi",
       "team": "ニース",
       "goals": 9,
@@ -33,16 +43,6 @@
       "pens": 2,
       "apps": 11,
       "nat": "Ivory Coast"
-    },
-    {
-      "rank": 4,
-      "name": "Esteban Lepaul",
-      "team": "レンヌ",
-      "goals": 7,
-      "assists": null,
-      "pens": 4,
-      "apps": 8,
-      "nat": "France"
     },
     {
       "rank": 5,
@@ -66,6 +66,16 @@
     },
     {
       "rank": 7,
+      "name": "Casper Tengstedt",
+      "team": "トゥールーズ",
+      "goals": 6,
+      "assists": 2,
+      "pens": 3,
+      "apps": 10,
+      "nat": "Denmark"
+    },
+    {
+      "rank": 8,
       "name": "Abdallah Sima",
       "team": "ランス",
       "goals": 6,
@@ -75,17 +85,17 @@
       "nat": "Senegal"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Boulaye Dia",
       "team": "レンヌ",
       "goals": 6,
       "assists": null,
       "pens": 1,
-      "apps": 9,
+      "apps": 10,
       "nat": "Senegal"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Florian Thauvin",
       "team": "ランス",
       "goals": 5,
@@ -95,7 +105,7 @@
       "nat": "France"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Ferrán Torres",
       "team": "パリ・サンジェルマン",
       "goals": 5,
@@ -105,7 +115,7 @@
       "nat": "Spain"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Ludovic Ajorque",
       "team": "ブレスト",
       "goals": 5,
@@ -113,16 +123,6 @@
       "pens": 1,
       "apps": 12,
       "nat": "France"
-    },
-    {
-      "rank": 12,
-      "name": "Casper Tengstedt",
-      "team": "トゥールーズ",
-      "goals": 5,
-      "assists": 1,
-      "pens": 2,
-      "apps": 9,
-      "nat": "Denmark"
     },
     {
       "rank": 13,
@@ -151,7 +151,7 @@
       "goals": 4,
       "assists": 1,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "Poland"
     }
   ]

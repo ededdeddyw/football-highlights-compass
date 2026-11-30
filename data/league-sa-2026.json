@@ -1375,8 +1375,8 @@
       "away": "フィオレンティーナ",
       "homeSlug": "udinese",
       "awaySlug": "fiorentina",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-0",
       "videoId": "klVG4711dcY"
     },
     {
@@ -1386,8 +1386,8 @@
       "away": "ナポリ",
       "homeSlug": "sassuolo",
       "awaySlug": "napoli",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "0XFV1doeDmc"
     },
     {
@@ -1397,9 +1397,9 @@
       "away": "モンツァ",
       "homeSlug": "roma",
       "awaySlug": "monza",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "4-0",
+      "videoId": "9SHjSgaS5cQ"
     },
     {
       "matchday": 13,
@@ -1408,9 +1408,9 @@
       "away": "ユベントス",
       "homeSlug": "como-1907",
       "awaySlug": "juventus",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "3-0",
+      "videoId": "2anjAgq_ajE"
     },
     {
       "matchday": 13,

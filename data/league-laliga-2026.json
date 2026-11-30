@@ -1507,9 +1507,9 @@
       "away": "バルセロナ",
       "homeSlug": "deportivo",
       "awaySlug": "barca",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "1-5",
+      "videoId": "vs2MdiqjJkM"
     },
     {
       "matchday": 14,
@@ -1518,8 +1518,8 @@
       "away": "ビジャレアル",
       "homeSlug": "celta",
       "awaySlug": "villarreal",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": "Xb9S-s8zfBA"
     },
     {
@@ -1529,8 +1529,8 @@
       "away": "セビージャ",
       "homeSlug": "real-sociedad",
       "awaySlug": "sevilla-fc",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-4",
       "videoId": "19loj04TDkg"
     },
     {
