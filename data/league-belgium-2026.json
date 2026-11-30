@@ -289,6 +289,28 @@
       "finished": true,
       "score": "",
       "videoId": "Su9VYkZ0sno"
+    },
+    {
+      "matchday": 13,
+      "dateUTC": "",
+      "home": "アントワープ",
+      "away": "アンデルレヒト",
+      "homeSlug": "antwerp",
+      "awaySlug": "anderlecht",
+      "finished": true,
+      "score": "",
+      "videoId": "hG0J66qCU2E"
+    },
+    {
+      "matchday": 13,
+      "dateUTC": "",
+      "home": "シント=トロイデン",
+      "away": "ヘンク",
+      "homeSlug": "sint-truiden",
+      "awaySlug": "genk",
+      "finished": true,
+      "score": "",
+      "videoId": "RZ7g_szAQ2I"
     }
   ]
 }

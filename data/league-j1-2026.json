@@ -1184,6 +1184,17 @@
     {
       "matchday": 17,
       "dateUTC": "",
+      "home": "FC町田ゼルビア",
+      "away": "東京ヴェルディ",
+      "homeSlug": "machida",
+      "awaySlug": "tokyo-verdy",
+      "finished": true,
+      "score": "",
+      "videoId": "njDCUHjhpRw"
+    },
+    {
+      "matchday": 17,
+      "dateUTC": "",
       "home": "ヴィッセル神戸",
       "away": "ジェフユナイテッド千葉",
       "homeSlug": "kobe",
@@ -1191,6 +1202,17 @@
       "finished": true,
       "score": "",
       "videoId": "yk4197T4jNE"
+    },
+    {
+      "matchday": 17,
+      "dateUTC": "",
+      "home": "横浜F・マリノス",
+      "away": "FC東京",
+      "homeSlug": "yokohama-fm",
+      "awaySlug": "fc-tokyo",
+      "finished": true,
+      "score": "",
+      "videoId": "1axKASiI27M"
     },
     {
       "matchday": 17,
@@ -1217,6 +1239,17 @@
     {
       "matchday": 17,
       "dateUTC": "",
+      "home": "水戸ホーリーホック",
+      "away": "V・ファーレン長崎",
+      "homeSlug": "mito",
+      "awaySlug": "nagasaki",
+      "finished": true,
+      "score": "",
+      "videoId": "tyPyC6iKBkA"
+    },
+    {
+      "matchday": 17,
+      "dateUTC": "",
       "home": "清水エスパルス",
       "away": "浦和レッズ",
       "homeSlug": "shimizu",
@@ -1228,6 +1261,17 @@
     {
       "matchday": 17,
       "dateUTC": "",
+      "home": "川崎フロンターレ",
+      "away": "ガンバ大阪",
+      "homeSlug": "kawasaki",
+      "awaySlug": "gamba-osaka",
+      "finished": true,
+      "score": "",
+      "videoId": "W1W3n5gimWo"
+    },
+    {
+      "matchday": 17,
+      "dateUTC": "",
       "home": "柏レイソル",
       "away": "サンフレッチェ広島",
       "homeSlug": "kashiwa",
@@ -1235,6 +1279,17 @@
       "finished": true,
       "score": "",
       "videoId": "LyzTag5PH3I"
+    },
+    {
+      "matchday": 17,
+      "dateUTC": "",
+      "home": "名古屋グランパス",
+      "away": "アビスパ福岡",
+      "homeSlug": "nagoya",
+      "awaySlug": "fukuoka",
+      "finished": true,
+      "score": "",
+      "videoId": "EAVLg-NRG3g"
     }
   ]
 }

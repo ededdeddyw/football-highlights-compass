@@ -1609,6 +1609,105 @@
       "finished": true,
       "score": "",
       "videoId": "U2rI7l4ZpkQ"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "アルビレックス新潟",
+      "away": "ヴァンフォーレ甲府",
+      "homeSlug": "niigata",
+      "awaySlug": "kofu",
+      "finished": true,
+      "score": "",
+      "videoId": "Wj9D1U4xS5U"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "いわきFC",
+      "away": "北海道コンサドーレ札幌",
+      "homeSlug": "iwaki",
+      "awaySlug": "sapporo",
+      "finished": true,
+      "score": "",
+      "videoId": "IN31OeQ4lxg"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "ヴァンラーレ八戸",
+      "away": "藤枝MYFC",
+      "homeSlug": "hachinohe",
+      "awaySlug": "fujieda",
+      "finished": true,
+      "score": "",
+      "videoId": "kJUycI3V2C8"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "ジュビロ磐田",
+      "away": "栃木シティ",
+      "homeSlug": "iwata",
+      "awaySlug": "tochigi-city",
+      "finished": true,
+      "score": "",
+      "videoId": "3qCmP7sp8CU"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "テゲバジャーロ宮崎",
+      "away": "サガン鳥栖",
+      "homeSlug": "miyazaki",
+      "awaySlug": "tosu",
+      "finished": true,
+      "score": "",
+      "videoId": "a3sSxllapwk"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "ブラウブリッツ秋田",
+      "away": "横浜FC",
+      "homeSlug": "akita",
+      "awaySlug": "yokohama-fc",
+      "finished": true,
+      "score": "",
+      "videoId": "wFXF01ilXF0"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "ベガルタ仙台",
+      "away": "モンテディオ山形",
+      "homeSlug": "sendai",
+      "awaySlug": "yamagata",
+      "finished": true,
+      "score": "",
+      "videoId": "ROiBqP567xs"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "湘南ベルマーレ",
+      "away": "カターレ富山",
+      "homeSlug": "shonan",
+      "awaySlug": "toyama",
+      "finished": true,
+      "score": "",
+      "videoId": "A54rQB8ncJg"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "大分トリニータ",
+      "away": "徳島ヴォルティス",
+      "homeSlug": "oita",
+      "awaySlug": "tokushima",
+      "finished": true,
+      "score": "",
+      "videoId": "QRlBxdsw9y8"
     }
   ]
 }
