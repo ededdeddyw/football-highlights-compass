@@ -333,6 +333,39 @@
       "finished": true,
       "score": "",
       "videoId": "VgqS-2kkVOo"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "ヴィッセル神戸",
+      "away": "ニューカッスル・ジェッツ",
+      "homeSlug": "kobe",
+      "awaySlug": "newcastle-jets",
+      "finished": true,
+      "score": "",
+      "videoId": "GlhdC5zR718"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "ブリーラム・ユナイテッド",
+      "away": "京都サンガF.C.",
+      "homeSlug": "buriram",
+      "awaySlug": "kyoto-sanga",
+      "finished": true,
+      "score": "",
+      "videoId": "Bi6lJTUQfxk"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "柏レイソル",
+      "away": "コンアン・ハノイ",
+      "homeSlug": "kashiwa",
+      "awaySlug": "cong-an-hanoi",
+      "finished": true,
+      "score": "",
+      "videoId": "Jw78Ii5D4go"
     }
   ]
 }
