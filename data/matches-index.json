@@ -28043,34 +28043,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md17-athletic-real-betis",
+    "id": "laliga-2526-md17-sevilla-fc-santander",
     "teams": [
-      "アスレティック・ビルバオ",
-      "ベティス"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第17節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md17-getafe-levante",
-    "teams": [
-      "ヘタフェ",
-      "レバンテ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第17節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md17-alaves-elche",
-    "teams": [
-      "アラベス",
-      "エルチェ"
+      "セビージャ",
+      "ラシン・サンタンデール"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -28115,10 +28091,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md17-celta-atleti",
+    "id": "laliga-2526-md17-getafe-levante",
     "teams": [
-      "セルタ",
-      "アトレティコ・マドリード"
+      "ヘタフェ",
+      "レバンテ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -28139,6 +28115,30 @@
     "hasPreview": false
   },
   {
+    "id": "laliga-2526-md17-celta-atleti",
+    "teams": [
+      "セルタ",
+      "アトレティコ・マドリード"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第17節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md17-alaves-elche",
+    "teams": [
+      "アラベス",
+      "エルチェ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第17節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "laliga-2526-md17-deportivo-real-madrid",
     "teams": [
       "デポルティボ",
@@ -28151,10 +28151,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md17-sevilla-fc-santander",
+    "id": "laliga-2526-md17-athletic-real-betis",
     "teams": [
-      "セビージャ",
-      "ラシン・サンタンデール"
+      "アスレティック・ビルバオ",
+      "ベティス"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",

@@ -2,7 +2,7 @@
   "code": "laliga",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "scorers": [
     {
       "rank": 1,
@@ -71,7 +71,7 @@
       "goals": 7,
       "assists": null,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "Spain"
     },
     {

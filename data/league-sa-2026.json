@@ -1419,8 +1419,8 @@
       "away": "アタランタ",
       "homeSlug": "lecce",
       "awaySlug": "atalanta",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": "j-XCR68tsgY"
     },
     {
@@ -1430,8 +1430,8 @@
       "away": "ミラン",
       "homeSlug": "cagliari",
       "awaySlug": "milan",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-1",
       "videoId": "XFpJIsyxhmI"
     },
     {

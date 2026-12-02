@@ -2,7 +2,7 @@
   "code": "sa",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "scorers": [
     {
       "rank": 1,
@@ -81,11 +81,21 @@
       "goals": 6,
       "assists": null,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "Italy"
     },
     {
       "rank": 9,
+      "name": "Adrien Rabiot",
+      "team": "ミラン",
+      "goals": 6,
+      "assists": 6,
+      "pens": null,
+      "apps": 11,
+      "nat": "France"
+    },
+    {
+      "rank": 10,
       "name": "Milutin Osmajić",
       "team": "ジェノア",
       "goals": 6,
@@ -95,7 +105,7 @@
       "nat": "Montenegro"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Tijjani Noslin",
       "team": "ラツィオ",
       "goals": 6,
@@ -103,16 +113,6 @@
       "pens": null,
       "apps": 13,
       "nat": "Netherlands"
-    },
-    {
-      "rank": 11,
-      "name": "Adrien Rabiot",
-      "team": "ミラン",
-      "goals": 5,
-      "assists": 6,
-      "pens": null,
-      "apps": 10,
-      "nat": "France"
     },
     {
       "rank": 12,
