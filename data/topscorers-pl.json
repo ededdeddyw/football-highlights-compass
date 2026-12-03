@@ -2,16 +2,16 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "scorers": [
     {
       "rank": 1,
       "name": "Erling Haaland",
       "team": "マンチェスター・シティ",
-      "goals": 10,
+      "goals": 11,
       "assists": null,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "Norway"
     },
     {
@@ -21,7 +21,7 @@
       "goals": 7,
       "assists": null,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "Sweden"
     },
     {
@@ -29,9 +29,9 @@
       "name": "Thierno Barry",
       "team": "エバートン",
       "goals": 6,
-      "assists": 1,
+      "assists": 2,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "France"
     },
     {
@@ -41,31 +41,51 @@
       "goals": 6,
       "assists": 1,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "England"
     },
     {
       "rank": 5,
+      "name": "Harvey Barnes",
+      "team": "ニューカッスル",
+      "goals": 6,
+      "assists": 2,
+      "pens": 1,
+      "apps": 13,
+      "nat": "England"
+    },
+    {
+      "rank": 6,
       "name": "Nicolas Jackson",
       "team": "アストン・ヴィラ",
       "goals": 6,
       "assists": 1,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "Senegal"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Evanilson",
       "team": "ボーンマス",
       "goals": 6,
       "assists": 5,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "Brazil"
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "name": "Oliver McBurnie",
+      "team": "ハル・シティ",
+      "goals": 6,
+      "assists": 3,
+      "pens": 2,
+      "apps": 13,
+      "nat": "Scotland"
+    },
+    {
+      "rank": 9,
       "name": "João Pedro",
       "team": "チェルシー",
       "goals": 5,
@@ -75,83 +95,63 @@
       "nat": "Brazil"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "name": "Morgan Rogers",
       "team": "チェルシー",
       "goals": 5,
       "assists": 2,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "England"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "name": "Rayan Cherki",
       "team": "マンチェスター・シティ",
       "goals": 5,
       "assists": 2,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "France"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "name": "Dominic Calvert-Lewin",
       "team": "リーズ",
       "goals": 5,
       "assists": 2,
       "pens": 1,
-      "apps": 12,
+      "apps": 13,
       "nat": "England"
     },
     {
-      "rank": 11,
-      "name": "Oliver McBurnie",
-      "team": "ハル・シティ",
-      "goals": 5,
-      "assists": 3,
-      "pens": 1,
-      "apps": 12,
-      "nat": "Scotland"
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "name": "Kai Havertz",
       "team": "アーセナル",
       "goals": 4,
       "assists": 1,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "Germany"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Keane Lewis-Potter",
       "team": "ブレントフォード",
       "goals": 4,
       "assists": 1,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "England"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Pascal Groß",
       "team": "ブライトン",
       "goals": 4,
       "assists": 4,
       "pens": 2,
-      "apps": 12,
-      "nat": "Germany"
-    },
-    {
-      "rank": 15,
-      "name": "Kevin Schade",
-      "team": "ブレントフォード",
-      "goals": 4,
-      "assists": null,
-      "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "Germany"
     }
   ]

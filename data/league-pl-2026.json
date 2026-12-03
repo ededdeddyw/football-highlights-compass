@@ -1342,8 +1342,8 @@
       "away": "サンダーランド",
       "homeSlug": "liverpool",
       "awaySlug": "sunderland",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "umA0CEcMtWM"
     },
     {
@@ -1353,8 +1353,8 @@
       "away": "ノッティンガム・フォレスト",
       "homeSlug": "hull-city",
       "awaySlug": "nottingham",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "fT7GUTNOjZI"
     },
     {
@@ -1364,8 +1364,8 @@
       "away": "クリスタル・パレス",
       "homeSlug": "chelsea",
       "awaySlug": "crystal-palace",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "hWB7p-151EQ"
     },
     {
@@ -1375,8 +1375,8 @@
       "away": "リーズ",
       "homeSlug": "man-city",
       "awaySlug": "leeds-united",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": "r2IpjFrdmjU"
     },
     {
@@ -1386,8 +1386,8 @@
       "away": "エバートン",
       "homeSlug": "aston-villa",
       "awaySlug": "everton",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "ebM0BnyKnJ4"
     },
     {
@@ -1397,8 +1397,8 @@
       "away": "アーセナル",
       "homeSlug": "brentford",
       "awaySlug": "arsenal",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "1bSmoy0Rhqs"
     },
     {
@@ -1408,8 +1408,8 @@
       "away": "マンチェスター・ユナイテッド",
       "homeSlug": "newcastle",
       "awaySlug": "man-united",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "DNV_tQSSS_8"
     },
     {
@@ -1419,8 +1419,8 @@
       "away": "ブライトン",
       "homeSlug": "bournemouth",
       "awaySlug": "brighton-hove",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "FyQM7uqAkqQ"
     },
     {

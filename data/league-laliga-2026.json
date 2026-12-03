@@ -2431,8 +2431,8 @@
       "away": "レアル・マドリード",
       "homeSlug": "real-sociedad",
       "awaySlug": "real-madrid",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-4",
       "videoId": "VgTCa9rU8t0"
     },
     {
@@ -2442,8 +2442,8 @@
       "away": "アトレティコ・マドリード",
       "homeSlug": "barca",
       "awaySlug": "atleti",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "9LONBGAxy4c"
     },
     {

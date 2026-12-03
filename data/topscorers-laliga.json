@@ -2,16 +2,16 @@
   "code": "laliga",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "scorers": [
     {
       "rank": 1,
       "name": "Raphinha",
       "team": "バルセロナ",
-      "goals": 18,
+      "goals": 19,
       "assists": 2,
-      "pens": 3,
-      "apps": 13,
+      "pens": 4,
+      "apps": 14,
       "nat": "Brazil"
     },
     {
@@ -21,7 +21,7 @@
       "goals": 14,
       "assists": 3,
       "pens": 3,
-      "apps": 14,
+      "apps": 15,
       "nat": "France"
     },
     {
@@ -38,10 +38,10 @@
       "rank": 4,
       "name": "Lamine Yamal",
       "team": "バルセロナ",
-      "goals": 11,
+      "goals": 12,
       "assists": 11,
       "pens": 1,
-      "apps": 14,
+      "apps": 15,
       "nat": "Spain"
     },
     {
@@ -111,7 +111,7 @@
       "goals": 6,
       "assists": 4,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Spain"
     },
     {
@@ -141,7 +141,7 @@
       "goals": 6,
       "assists": 2,
       "pens": 4,
-      "apps": 14,
+      "apps": 15,
       "nat": "Spain"
     },
     {
