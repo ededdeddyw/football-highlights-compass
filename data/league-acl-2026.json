@@ -359,6 +359,28 @@
     {
       "matchday": 6,
       "dateUTC": "",
+      "home": "ポートFC",
+      "away": "鹿島アントラーズ",
+      "homeSlug": "port-fc",
+      "awaySlug": "kashima",
+      "finished": true,
+      "score": "",
+      "videoId": "Tq8mYEERviM"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "全北現代モータース",
+      "away": "ガンバ大阪",
+      "homeSlug": "jeonbuk",
+      "awaySlug": "gamba-osaka",
+      "finished": true,
+      "score": "",
+      "videoId": "qS-1HwZ9MDs"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
       "home": "柏レイソル",
       "away": "コンアン・ハノイ",
       "homeSlug": "kashiwa",
