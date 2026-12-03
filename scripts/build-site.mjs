@@ -1908,11 +1908,19 @@ function buildClub(name, info){
   if(ms.length) clgraph.push(itemListLd(ms));
   // クラブFAQ（GEO/リッチリザルト：順位・次の試合・ハイライト入手先を実データQ&Aで。AI検索が引用しやすい最新の事実）
   const cfaq = [];
+  let cupStandLink = '';   // 欧州大会のリーグフェーズ順位でランクされるクラブ（例: ポルト）は大会ハブの順位表へ誘導（「クラブ 順位」クエリの意図に対応）
   { const ds = railSlug(slug); const code = SLUG2LEAGUE[ds]; const rows = code && RAIL_TABLE[code];
     const row = rows && rows.find(r=>r.slug===ds);
     // 国内リーグのデータが無いクラブは欧州大会等の表になるため、大会名はデータ側（LEAGUE_META）から取る
-    const compName = (RAIL_CUP_CODES.has(code) && LEAGUE_META[code]) ? `${LEAGUE_META[code].jp}（リーグフェーズ）` : info.league;
-    if(row && !RAIL_SKIP_CODES.has(code)) cfaq.push({ q:`${name}は今シーズン何位？`, a:`${TODAY}時点で${compName}${row.pos}位（勝点${row.pts}・${row.played}試合・得失点差${row.gd>0?'+':''}${row.gd}）。最新の順位表は${name}ページに掲載しています。` });
+    const isCup = RAIL_CUP_CODES.has(code);
+    const compName = (isCup && LEAGUE_META[code]) ? `${LEAGUE_META[code].jp}（リーグフェーズ）` : info.league;
+    const cupHub = isCup ? (LEAGUE_HUBS.find(x=>x.code===code)||null) : null;
+    if(row && !RAIL_SKIP_CODES.has(code)){
+      // 大会全体の順位表はクラブページには無いので、カップ戦ランク時は大会ハブの順位表へ案内する（クラブページに表がある国内リーグとは文言を変える）
+      const where = (cupHub && cupHub.slug && LEAGUE_META[code]) ? `最新の順位表は${LEAGUE_META[code].jp}の大会ページに掲載しています。` : `最新の順位表は${name}ページに掲載しています。`;
+      cfaq.push({ q:`${name}は今シーズン何位？`, a:`${TODAY}時点で${compName}${row.pos}位（勝点${row.pts}・${row.played}試合・得失点差${row.gd>0?'+':''}${row.gd}）。${where}` });
+      if(cupHub && cupHub.slug && LEAGUE_META[code]) cupStandLink = `<p style="margin:2px 0 10px"><a href="../league/${cupHub.slug}.html"><b>🏆 ${esc(LEAGUE_META[code].jp)} リーグフェーズ順位表（${esc(name)}は${row.pos}位）→</b></a></p>`;
+    }
     const nx = CLUB_NEXT[ds];
     if(nx){ const mm=LEAGUE_META[nx.code]||{}; cfaq.push({ q:`${name}の次の試合はいつ？`, a:`次戦は${fixtureJst(nx.dateUTC)}（日本時間）、${nx.ha==='H'?'ホームで':'アウェイで'}${nx.opp}と対戦予定です${mm.jp?`（${mm.jp}${nx.matchday!=null?` 第${nx.matchday}節`:''}）`:''}。` }); }
     cfaq.push({ q:`${name}のハイライト動画はどこで見られる？`, a:`Football Highlights Compassが、公式・権利元が公開している${name}の試合ハイライトのみを、スコアを隠したネタバレ防止表示でまとめています。各試合ページから公式映像へ移動できます。` });
@@ -1972,7 +1980,7 @@ function buildClub(name, info){
   const leagueLink = leagueHub?`<p style="margin:2px 0 10px"><a href="../league/${leagueHub.slug}.html"><b>🇪🇺 ${esc(leagueHub.name)} の試合一覧へ →</b></a></p>`:'';
   const clubPlayers = PLAYERS_BY_CLUB[name] || [];
   const playersBlock = clubPlayers.length?`<h2>このクラブの選手</h2><div class="chips">${clubPlayers.map(p=>`<a href="../player/${p.slug}.html">${esc(p.name)}<small style="opacity:.6"> ${esc(p.pos)}</small></a>`).join('')}</div>`:'';
-  const related = (leagueLink?leagueLink:'') + playersBlock + (sameLeague.length?`<h2>同じリーグのクラブ</h2><div class="chips">${sameLeague.map(([n,i])=>`<a href="../club/${i.slug}.html">${esc(n)}</a>`).join('')}</div>`:'');
+  const related = cupStandLink + (leagueLink?leagueLink:'') + playersBlock + (sameLeague.length?`<h2>同じリーグのクラブ</h2><div class="chips">${sameLeague.map(([n,i])=>`<a href="../club/${i.slug}.html">${esc(n)}</a>`).join('')}</div>`:'');
 
   // 作り込み済みクラブ（data/clubs/<slug>.html）はリッチ版で出す：ヒーロー＋動画（ページ上部）＋文中イラスト＋既存の試合一覧/関連。
   const richFile = `data/clubs/${slug}.html`;
@@ -2511,6 +2519,13 @@ const GUIDES = [
     h1:'UEFAネーションズリーグ 完全ガイド',
     dek:'リーグA〜Dの仕組み、昇格・降格、決勝ラウンド（準々決勝〜決勝）、開催時期、W杯予選との関係、そして日本から公式ハイライトを観る方法まで、ネーションズリーグのすべてを1ページに整理しました。',
     desc:'UEFAネーションズリーグ（UNL）とは何か、仕組みをわかりやすく解説。欧州代表が実力別のリーグA/B/C/Dで戦う公式戦で、昇格・降格、決勝ラウンド、歴代優勝国、W杯予選との関係、日本から公式ハイライトを観る方法まで。公式映像のみ・ネタバレ防止。',
+    faq:[
+      { q:'ネーションズリーグとは何ですか？', a:'欧州各国代表が実力の近いチーム同士で真剣勝負を行えるようにUEFAが創設した公式の国際大会です。中身の薄くなりがちな親善試合に代わる公式戦として、2018-19シーズンに始まりました。' },
+      { q:'ネーションズリーグはいつ開催されますか？', a:'2年に一度のサイクルで開催されます。偶数年の秋にグループステージ、翌奇数年（春〜初夏）に決勝ラウンドが行われます。' },
+      { q:'リーグA・B・C・Dの違いは？', a:'参加する欧州各国代表を実力別に4階層へ分けたものです。リーグAが最上位で大会の優勝を争い、各階層はさらに複数グループに分かれます。成績に応じて上位リーグへの昇格・下位リーグへの降格があります。' },
+      { q:'優勝国はどうやって決まりますか？', a:'最上位リーグAのグループ首位国などが決勝ラウンド（準々決勝〜決勝）に進み、ノックアウト方式で優勝を争います。' },
+      { q:'ネーションズリーグは日本から観られますか？', a:'日本国内のライブ・見逃し配信はDAZNが中心です。当サイトは公式・権利元が公開するハイライトのみを、スコアを隠したネタバレ防止表示でまとめています。' },
+    ],
     body(){
       const rec = (LEAGUE_RECENT['nations']||[]).filter(r=>r.ms).slice(0,12);
       const natPicks = ['ポルトガル','スペイン','フランス','イングランド','ドイツ','イタリア','オランダ','ベルギー','クロアチア'].filter(n=>PAGE_OF[n]);
@@ -3343,6 +3358,20 @@ try {
     jpn:"Japan national team fixtures and friendlies.",
     carabao:"England's EFL Cup (Carabao Cup)."
   };
+  // 英語ハブ上部の編集リード（1文のheroに加え、競技を2〜3文で解説する本文を置く＝ページの実質を増やし
+  // 「<league> highlights」系クエリで page2〜3 の順位を押し上げる。JA側 HUB_INTRO の英語版）。code→HTML。
+  const EN_HUB_ABOUT = {
+    pl:"The Premier League is the top tier of English football, where 20 clubs play a 38-game season from August to May. Backed by huge global broadcast revenue, it is the most-watched league in the world, known for its pace, physicality and remarkable strength in depth.",
+    laliga:"La Liga is the top division of Spanish football, contested by 20 clubs over a 38-match campaign. It is defined by Real Madrid, Barcelona and their El Clásico rivalry, and by a technical, tactical style that has shaped many of the world's finest players.",
+    sa:"Serie A is the top division of Italian football, played by 20 clubs across 38 rounds. Home to historic names such as Juventus, Milan, Inter, Napoli and Roma, it is renowned for its tactical sophistication and a proud defensive tradition.",
+    bl:"The Bundesliga is Germany's top football division, contested by 18 clubs across 34 matchdays. It is famous for high-scoring, attacking football, some of the biggest crowds in Europe and the fan-friendly 50+1 ownership rule.",
+    ligue1:"Ligue 1 is the top flight of French football. Trimmed to 18 clubs (34 matchdays) from 2023-24, it is a renowned talent factory led by Paris Saint-Germain that regularly exports future stars to Europe's biggest clubs.",
+    eredivisie:"The Eredivisie is the top division of Dutch football, celebrated worldwide for youth development and bold, attacking play. Clubs such as Ajax, PSV and Feyenoord have long served as a springboard for emerging talent.",
+    nations:"The UEFA Nations League is an official competition in which European national teams face similarly ranked opponents in meaningful matches rather than friendlies. Teams are split into Leagues A–D with promotion and relegation, and League A decides the overall champion.",
+    cl:"The UEFA Champions League is Europe's elite club competition, bringing together the strongest teams from each domestic league. Since 2024-25 it uses a 36-team league phase that feeds a knockout bracket, culminating in a single-venue final.",
+    el:"The UEFA Europa League is Europe's second-tier club competition, ranked below the Champions League. Its winner earns a place in the following season's Champions League, making it a high-value route to the top table.",
+    conference:"The UEFA Conference League is Europe's third-tier club competition, launched in 2021-22 to open continental football to more clubs and associations. Its winner qualifies for the following season's Europa League.",
+  };
   const EN_STYLE = `
   .en-wrap{max-width:1040px;margin:0 auto;padding:16px 16px 70px}
   .en-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 18px;flex-wrap:wrap}
@@ -3740,6 +3769,7 @@ ${jsonld?`<script type="application/ld+json">${JSON.stringify(ld(jsonld))}</scri
     <p>${esc(blurb)} We gather only <strong>official and rights-holder</strong> highlight videos, with scores hidden by default so you can catch up spoiler-free.</p>
     <div class="en-cta"><a class="primary" href="../../search.html">🔍 Search clubs &amp; players</a><a class="ghost" href="#latest">Latest highlights ↓</a></div>
   </div>
+  ${EN_HUB_ABOUT[h.code]?`<p class="en-about">${EN_HUB_ABOUT[h.code]}</p>`:''}
   <h2 class="en-sec" id="latest">Latest ${esc(name)} highlights</h2>
   ${cards?`<div class="engrid">${cards}</div>`:'<p class="en-leagues">New highlights are added as matches are played.</p>'}
   ${standHtml}
