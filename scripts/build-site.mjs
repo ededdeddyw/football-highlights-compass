@@ -3455,8 +3455,13 @@ ${jsonld?`<script type="application/ld+json">${JSON.stringify(ld(jsonld))}</scri
     const path = `en/club/${info.slug}.html`;
     const canonical = `${DOMAIN}/en/club/${info.slug}.html`;
     const jaAlt = `${DOMAIN}/club/${info.slug}.html`;
-    const title = `${enName} Highlights｜Official, Spoiler-Free Videos`;
-    const desc = `Official, spoiler-free ${enName} highlights${leagueEn?` from ${leagueEn}`:''}. Only official/rights-holder videos, with scores hidden by default.`;
+    // GSC: /en/club/real-madrid が平均9.8位・383表示でCTR約0.5%。シーズン・出場大会・本数を出してSERPでの具体性を上げる。
+    const compsEn = [...new Set(hl.map(r => LEAGUE_EN[String(r.ms).split('-')[0]]).filter(Boolean))];
+    if(leagueEn){ const i=compsEn.indexOf(leagueEn); if(i>=0) compsEn.splice(i,1); compsEn.unshift(leagueEn); }   // 国内リーグを先頭に
+    const compsTxt = compsEn.slice(0,2).join(' & ');
+    const seasonEn = /^j[123]$/.test(code||'') ? '2026' : '2025-26';
+    const title = `${enName} Highlights ${seasonEn}${compsTxt?` – ${compsTxt}`:''} | Spoiler-Free`;
+    const desc = `Watch ${hl.length>=3?`${hl.length} `:''}official ${enName} match highlights from ${compsEn.length?compsEn.slice(0,3).join(', '):'this season'} (${seasonEn}). Rights-holder videos only, scores hidden until you choose to reveal them.`;
     const crumbItems = [{"@type":"ListItem","position":1,"name":"Home (EN)","item":DOMAIN+"/en/"}];
     if(hubSlug) crumbItems.push({"@type":"ListItem","position":2,"name":leagueEn,"item":`${DOMAIN}/en/league/${hubSlug}.html`});
     crumbItems.push({"@type":"ListItem","position":hubSlug?3:2,"name":enName,"item":canonical});
