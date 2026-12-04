@@ -1,5 +1,17 @@
 [
   {
+    "id": "VEYulQsLTTM",
+    "teams": [
+      "トッテナム",
+      "フラム"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第13節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "9LONBGAxy4c",
     "teams": [
       "バルセロナ",
@@ -9,7 +21,7 @@
     "leagueName": "ラ・リーガ",
     "meta": "ラ・リーガ 第23節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "VgTCa9rU8t0",
@@ -21,7 +33,7 @@
     "leagueName": "ラ・リーガ",
     "meta": "ラ・リーガ 第23節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "ebM0BnyKnJ4",
@@ -33,7 +45,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "1bSmoy0Rhqs",
@@ -45,7 +57,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "DNV_tQSSS_8",
@@ -57,7 +69,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "FyQM7uqAkqQ",
@@ -69,7 +81,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "umA0CEcMtWM",
@@ -81,7 +93,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "fT7GUTNOjZI",
@@ -93,7 +105,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "hWB7p-151EQ",
@@ -105,7 +117,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "r2IpjFrdmjU",
@@ -117,7 +129,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "XStqDzdJLN8",
@@ -129,7 +141,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "HHGZU690Nr0",
@@ -940,18 +952,6 @@
     "teams": [
       "マルセイユ",
       "ルマン"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "リーグアン 第11節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "QV_d5sRCf3o",
-    "teams": [
-      "ロリアン",
-      "レンヌ"
     ],
     "league": "ligue1",
     "leagueName": "リーグアン",
@@ -4687,6 +4687,18 @@
     "league": "acl",
     "leagueName": "AFCチャンピオンズリーグ",
     "meta": "第5節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "acl-2526-md6-machida-x-タンピネスローバ",
+    "teams": [
+      "FC町田ゼルビア",
+      "タンピネス・ローバーズ"
+    ],
+    "league": "acl",
+    "leagueName": "AFCチャンピオンズリーグ",
+    "meta": "第6節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
@@ -19712,7 +19724,7 @@
     "leagueName": "J1リーグ",
     "meta": "第17節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "j2-2526-md5-iwata-toyama",
@@ -21536,7 +21548,7 @@
     "leagueName": "J2リーグ",
     "meta": "第20節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "j2-2526-md20-sendai-yamagata",
@@ -39320,7 +39332,7 @@
     "leagueName": "UEFAネーションズリーグ",
     "meta": "第5節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nations-2526-md5-italy-france",
@@ -39800,7 +39812,7 @@
     "leagueName": "UEFAネーションズリーグ",
     "meta": "第6節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nations-2526-md6-faroe-islands-moldova",
