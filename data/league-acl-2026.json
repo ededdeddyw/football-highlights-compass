@@ -337,6 +337,17 @@
     {
       "matchday": 6,
       "dateUTC": "",
+      "home": "FC町田ゼルビア",
+      "away": "タンピネス・ローバーズ",
+      "homeSlug": "machida",
+      "awaySlug": "x-タンピネスローバ",
+      "finished": true,
+      "score": "",
+      "videoId": "U2-hTvk9klg"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
       "home": "ヴィッセル神戸",
       "away": "ニューカッスル・ジェッツ",
       "homeSlug": "kobe",
