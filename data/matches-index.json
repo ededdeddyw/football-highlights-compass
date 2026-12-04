@@ -28127,18 +28127,6 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md17-getafe-levante",
-    "teams": [
-      "ヘタフェ",
-      "レバンテ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第17節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
     "id": "laliga-2526-md17-rayo-vallecano-malaga",
     "teams": [
       "ラーヨ・バジェカーノ",
@@ -28155,6 +28143,18 @@
     "teams": [
       "セルタ",
       "アトレティコ・マドリード"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第17節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md17-getafe-levante",
+    "teams": [
+      "ヘタフェ",
+      "レバンテ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",

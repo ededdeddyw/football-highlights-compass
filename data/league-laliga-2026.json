@@ -1810,17 +1810,6 @@
     },
     {
       "matchday": 17,
-      "dateUTC": "2026-12-20T00:00:00Z",
-      "home": "ヘタフェ",
-      "away": "レバンテ",
-      "homeSlug": "getafe",
-      "awaySlug": "levante",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 17,
       "dateUTC": "2026-12-20T13:00:00Z",
       "home": "ラーヨ・バジェカーノ",
       "away": "マラガ",
@@ -1837,6 +1826,17 @@
       "away": "アトレティコ・マドリード",
       "homeSlug": "celta",
       "awaySlug": "atleti",
+      "finished": false,
+      "score": "",
+      "videoId": ""
+    },
+    {
+      "matchday": 17,
+      "dateUTC": "2026-12-20T17:30:00Z",
+      "home": "ヘタフェ",
+      "away": "レバンテ",
+      "homeSlug": "getafe",
+      "awaySlug": "levante",
       "finished": false,
       "score": "",
       "videoId": ""
