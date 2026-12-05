@@ -1199,8 +1199,8 @@
       "away": "パリ・サンジェルマン",
       "homeSlug": "toulouse",
       "awaySlug": "psg",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-2",
       "videoId": "yWpV8mzmuio"
     },
     {

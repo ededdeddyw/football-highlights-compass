@@ -1100,8 +1100,8 @@
       "away": "パーダーボルン",
       "homeSlug": "fc-bayern-munchen",
       "awaySlug": "sc-paderborn-07",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-0",
       "videoId": "bBx4ALTCsio"
     },
     {

@@ -2,7 +2,7 @@
   "code": "laliga",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "scorers": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "goals": 12,
       "assists": null,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Morocco"
     },
     {
@@ -56,6 +56,16 @@
     },
     {
       "rank": 6,
+      "name": "Roberto Fernández",
+      "team": "エスパニョール",
+      "goals": 8,
+      "assists": null,
+      "pens": null,
+      "apps": 15,
+      "nat": "Spain"
+    },
+    {
+      "rank": 7,
       "name": "Fermín López",
       "team": "バルセロナ",
       "goals": 8,
@@ -65,17 +75,17 @@
       "nat": "Spain"
     },
     {
-      "rank": 7,
-      "name": "Roberto Fernández",
-      "team": "エスパニョール",
+      "rank": 8,
+      "name": "Pierre-Emerick Aubameyang",
+      "team": "デポルティボ",
       "goals": 7,
-      "assists": null,
+      "assists": 2,
       "pens": null,
-      "apps": 14,
-      "nat": "Spain"
+      "apps": 12,
+      "nat": "Gabon"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Sergio Camello",
       "team": "ラーヨ・バジェカーノ",
       "goals": 7,
@@ -85,7 +95,17 @@
       "nat": "Spain"
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "name": "Lucas Boyé",
+      "team": "アラベス",
+      "goals": 7,
+      "assists": 1,
+      "pens": 2,
+      "apps": 14,
+      "nat": "Argentina"
+    },
+    {
+      "rank": 11,
       "name": "Adrián",
       "team": "マラガ",
       "goals": 7,
@@ -95,17 +115,7 @@
       "nat": "Spain"
     },
     {
-      "rank": 10,
-      "name": "Pierre-Emerick Aubameyang",
-      "team": "デポルティボ",
-      "goals": 6,
-      "assists": 2,
-      "pens": null,
-      "apps": 11,
-      "nat": "Gabon"
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "name": "Álex Baena",
       "team": "アトレティコ・マドリード",
       "goals": 6,
@@ -115,7 +125,7 @@
       "nat": "Spain"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Fer Niño",
       "team": "エルチェ",
       "goals": 6,
@@ -123,16 +133,6 @@
       "pens": 1,
       "apps": 14,
       "nat": "Spain"
-    },
-    {
-      "rank": 13,
-      "name": "Lucas Boyé",
-      "team": "アラベス",
-      "goals": 6,
-      "assists": 1,
-      "pens": 1,
-      "apps": 13,
-      "nat": "Argentina"
     },
     {
       "rank": 14,

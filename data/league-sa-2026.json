@@ -1441,8 +1441,8 @@
       "away": "ローマ",
       "homeSlug": "bologna",
       "awaySlug": "roma",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-0",
       "videoId": "7DYg8H_zxyU"
     },
     {

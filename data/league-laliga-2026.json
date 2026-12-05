@@ -1551,8 +1551,8 @@
       "away": "エスパニョール",
       "homeSlug": "alaves",
       "awaySlug": "espanyol",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-2",
       "videoId": "SXHRuxZWrAM"
     },
     {
@@ -1562,8 +1562,8 @@
       "away": "デポルティボ",
       "homeSlug": "santander",
       "awaySlug": "deportivo",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": ""
     },
     {

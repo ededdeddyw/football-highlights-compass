@@ -1441,8 +1441,8 @@
       "away": "リバプール",
       "homeSlug": "chelsea",
       "awaySlug": "liverpool",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-0",
       "videoId": ""
     },
     {
