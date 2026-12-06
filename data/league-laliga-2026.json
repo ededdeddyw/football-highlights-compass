@@ -1564,7 +1564,7 @@
       "awaySlug": "deportivo",
       "finished": true,
       "score": "1-2",
-      "videoId": ""
+      "videoId": "Mih4pstpJcw"
     },
     {
       "matchday": 15,
@@ -1573,9 +1573,9 @@
       "away": "レバンテ",
       "homeSlug": "rayo-vallecano",
       "awaySlug": "levante",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "2-1",
+      "videoId": "nVIz5gIplm0"
     },
     {
       "matchday": 15,
@@ -1584,8 +1584,8 @@
       "away": "レアル・ソシエダ",
       "homeSlug": "villarreal",
       "awaySlug": "real-sociedad",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-1",
       "videoId": "Kal-pcCPAmg"
     },
     {
@@ -1595,8 +1595,8 @@
       "away": "セルタ",
       "homeSlug": "barca",
       "awaySlug": "celta",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-1",
       "videoId": "GSxutDF0AYY"
     },
     {
@@ -1606,8 +1606,8 @@
       "away": "エルチェ",
       "homeSlug": "osasuna",
       "awaySlug": "elche",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": ""
     },
     {
@@ -1876,29 +1876,18 @@
     },
     {
       "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
-      "home": "レアル・マドリード",
-      "away": "ヘタフェ",
-      "homeSlug": "real-madrid",
-      "awaySlug": "getafe",
+      "dateUTC": "2027-01-02T13:00:00Z",
+      "home": "ラーヨ・バジェカーノ",
+      "away": "アトレティコ・マドリード",
+      "homeSlug": "rayo-vallecano",
+      "awaySlug": "atleti",
       "finished": false,
       "score": "",
       "videoId": ""
     },
     {
       "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
-      "home": "レアル・ソシエダ",
-      "away": "オサスナ",
-      "homeSlug": "real-sociedad",
-      "awaySlug": "osasuna",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
+      "dateUTC": "2027-01-02T15:15:00Z",
       "home": "レバンテ",
       "away": "バレンシア",
       "homeSlug": "levante",
@@ -1909,51 +1898,18 @@
     },
     {
       "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
-      "home": "ラシン・サンタンデール",
-      "away": "アスレティック・ビルバオ",
-      "homeSlug": "santander",
-      "awaySlug": "athletic",
+      "dateUTC": "2027-01-02T17:30:00Z",
+      "home": "レアル・ソシエダ",
+      "away": "オサスナ",
+      "homeSlug": "real-sociedad",
+      "awaySlug": "osasuna",
       "finished": false,
       "score": "",
       "videoId": ""
     },
     {
       "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
-      "home": "マラガ",
-      "away": "エルチェ",
-      "homeSlug": "malaga",
-      "awaySlug": "elche",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
-      "home": "ベティス",
-      "away": "アラベス",
-      "homeSlug": "real-betis",
-      "awaySlug": "alaves",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
-      "home": "セルタ",
-      "away": "デポルティボ",
-      "homeSlug": "celta",
-      "awaySlug": "deportivo",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
+      "dateUTC": "2027-01-02T20:00:00Z",
       "home": "エスパニョール",
       "away": "バルセロナ",
       "homeSlug": "espanyol",
@@ -1964,7 +1920,7 @@
     },
     {
       "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
+      "dateUTC": "2027-01-03T13:00:00Z",
       "home": "ビジャレアル",
       "away": "セビージャ",
       "homeSlug": "villarreal",
@@ -1975,11 +1931,55 @@
     },
     {
       "matchday": 18,
-      "dateUTC": "2027-01-03T00:00:00Z",
-      "home": "ラーヨ・バジェカーノ",
-      "away": "アトレティコ・マドリード",
-      "homeSlug": "rayo-vallecano",
-      "awaySlug": "atleti",
+      "dateUTC": "2027-01-03T15:15:00Z",
+      "home": "レアル・マドリード",
+      "away": "ヘタフェ",
+      "homeSlug": "real-madrid",
+      "awaySlug": "getafe",
+      "finished": false,
+      "score": "",
+      "videoId": ""
+    },
+    {
+      "matchday": 18,
+      "dateUTC": "2027-01-03T17:30:00Z",
+      "home": "ラシン・サンタンデール",
+      "away": "アスレティック・ビルバオ",
+      "homeSlug": "santander",
+      "awaySlug": "athletic",
+      "finished": false,
+      "score": "",
+      "videoId": ""
+    },
+    {
+      "matchday": 18,
+      "dateUTC": "2027-01-03T17:30:00Z",
+      "home": "マラガ",
+      "away": "エルチェ",
+      "homeSlug": "malaga",
+      "awaySlug": "elche",
+      "finished": false,
+      "score": "",
+      "videoId": ""
+    },
+    {
+      "matchday": 18,
+      "dateUTC": "2027-01-03T20:00:00Z",
+      "home": "セルタ",
+      "away": "デポルティボ",
+      "homeSlug": "celta",
+      "awaySlug": "deportivo",
+      "finished": false,
+      "score": "",
+      "videoId": ""
+    },
+    {
+      "matchday": 18,
+      "dateUTC": "2027-01-04T20:00:00Z",
+      "home": "ベティス",
+      "away": "アラベス",
+      "homeSlug": "real-betis",
+      "awaySlug": "alaves",
       "finished": false,
       "score": "",
       "videoId": ""

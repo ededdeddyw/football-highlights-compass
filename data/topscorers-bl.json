@@ -2,27 +2,27 @@
   "code": "bl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "scorers": [
     {
       "rank": 1,
+      "name": "Patrik Schick",
+      "team": "レバークーゼン",
+      "goals": 13,
+      "assists": 2,
+      "pens": 2,
+      "apps": 12,
+      "nat": "Czech Republic"
+    },
+    {
+      "rank": 2,
       "name": "Niclas Füllkrug",
       "team": "ブレーメン",
       "goals": 11,
       "assists": 1,
       "pens": 3,
-      "apps": 11,
-      "nat": "Germany"
-    },
-    {
-      "rank": 2,
-      "name": "Patrik Schick",
-      "team": "レバークーゼン",
-      "goals": 10,
-      "assists": 2,
-      "pens": null,
       "apps": 12,
-      "nat": "Czech Republic"
+      "nat": "Germany"
     },
     {
       "rank": 3,
@@ -49,9 +49,9 @@
       "name": "Younes Ebnoutalib",
       "team": "フランクフルト",
       "goals": 7,
-      "assists": 1,
+      "assists": 2,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "Germany"
     },
     {
@@ -81,7 +81,7 @@
       "goals": 6,
       "assists": 2,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "Germany"
     },
     {
@@ -91,7 +91,7 @@
       "goals": 6,
       "assists": null,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "Germany"
     },
     {

@@ -2,20 +2,30 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "scorers": [
     {
       "rank": 1,
       "name": "Erling Haaland",
       "team": "マンチェスター・シティ",
-      "goals": 11,
+      "goals": 12,
       "assists": null,
-      "pens": null,
-      "apps": 13,
+      "pens": 1,
+      "apps": 14,
       "nat": "Norway"
     },
     {
       "rank": 2,
+      "name": "Thierno Barry",
+      "team": "エバートン",
+      "goals": 7,
+      "assists": 2,
+      "pens": null,
+      "apps": 14,
+      "nat": "France"
+    },
+    {
+      "rank": 3,
       "name": "Alexander Isak",
       "team": "リバプール",
       "goals": 7,
@@ -25,32 +35,22 @@
       "nat": "Sweden"
     },
     {
-      "rank": 3,
-      "name": "Thierno Barry",
-      "team": "エバートン",
-      "goals": 6,
-      "assists": 2,
-      "pens": null,
-      "apps": 13,
-      "nat": "France"
-    },
-    {
       "rank": 4,
-      "name": "Marcus Tavernier",
-      "team": "ボーンマス",
-      "goals": 6,
-      "assists": 1,
-      "pens": null,
+      "name": "Dominic Calvert-Lewin",
+      "team": "リーズ",
+      "goals": 7,
+      "assists": 2,
+      "pens": 1,
       "apps": 14,
       "nat": "England"
     },
     {
       "rank": 5,
-      "name": "Dominic Calvert-Lewin",
-      "team": "リーズ",
+      "name": "Marcus Tavernier",
+      "team": "ボーンマス",
       "goals": 6,
-      "assists": 2,
-      "pens": 1,
+      "assists": 1,
+      "pens": null,
       "apps": 14,
       "nat": "England"
     },
@@ -61,7 +61,7 @@
       "goals": 6,
       "assists": 2,
       "pens": 1,
-      "apps": 13,
+      "apps": 14,
       "nat": "England"
     },
     {
@@ -121,11 +121,21 @@
       "goals": 5,
       "assists": 2,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "France"
     },
     {
       "rank": 13,
+      "name": "Bruno Fernandes",
+      "team": "マンチェスター・ユナイテッド",
+      "goals": 5,
+      "assists": 4,
+      "pens": 2,
+      "apps": 14,
+      "nat": "Portugal"
+    },
+    {
+      "rank": 14,
       "name": "Kai Havertz",
       "team": "アーセナル",
       "goals": 4,
@@ -135,24 +145,14 @@
       "nat": "Germany"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Keane Lewis-Potter",
       "team": "ブレントフォード",
       "goals": 4,
       "assists": 1,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "England"
-    },
-    {
-      "rank": 15,
-      "name": "Pascal Groß",
-      "team": "ブライトン",
-      "goals": 4,
-      "assists": 4,
-      "pens": 2,
-      "apps": 13,
-      "nat": "Germany"
     }
   ]
 }

@@ -1210,8 +1210,8 @@
       "away": "オセール",
       "homeSlug": "lille",
       "awaySlug": "auxerre",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "7ZLWodNPbls"
     },
     {
@@ -1221,8 +1221,8 @@
       "away": "アンジェ",
       "homeSlug": "monaco",
       "awaySlug": "angers-sco",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "3SaHus5Iymc"
     },
     {
@@ -1232,9 +1232,9 @@
       "away": "ルアーブル",
       "homeSlug": "rc-lens",
       "awaySlug": "le-havre",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "0-1",
+      "videoId": "KxxeOxy-LvI"
     },
     {
       "matchday": 13,
@@ -1243,8 +1243,8 @@
       "away": "ロリアン",
       "homeSlug": "strasbourg",
       "awaySlug": "lorient",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-2",
       "videoId": "x8JaE3OHRlQ"
     },
     {
@@ -1254,8 +1254,8 @@
       "away": "ルマン",
       "homeSlug": "paris-fc",
       "awaySlug": "le-mans",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "FPShkRlQ-hM"
     },
     {

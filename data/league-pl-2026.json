@@ -1448,23 +1448,12 @@
     {
       "matchday": 14,
       "dateUTC": "2026-12-05T15:00:00Z",
-      "home": "マンチェスター・ユナイテッド",
-      "away": "コベントリー",
-      "homeSlug": "man-united",
-      "awaySlug": "coventry-city",
-      "finished": false,
-      "score": "",
-      "videoId": "kdYnlmmyEPE"
-    },
-    {
-      "matchday": 14,
-      "dateUTC": "2026-12-05T15:00:00Z",
       "home": "リーズ",
       "away": "イプスウィッチ",
       "homeSlug": "leeds-united",
       "awaySlug": "ipswich-town",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": ""
     },
     {
@@ -1474,8 +1463,8 @@
       "away": "ハル・シティ",
       "homeSlug": "bournemouth",
       "awaySlug": "hull-city",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-2",
       "videoId": "ZLjTn55vBcY"
     },
     {
@@ -1485,9 +1474,20 @@
       "away": "クリスタル・パレス",
       "homeSlug": "aston-villa",
       "awaySlug": "crystal-palace",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-3",
       "videoId": "LJY6ixiIabg"
+    },
+    {
+      "matchday": 14,
+      "dateUTC": "2026-12-05T16:35:00Z",
+      "home": "マンチェスター・ユナイテッド",
+      "away": "コベントリー",
+      "homeSlug": "man-united",
+      "awaySlug": "coventry-city",
+      "finished": true,
+      "score": "3-1",
+      "videoId": "kdYnlmmyEPE"
     },
     {
       "matchday": 14,
@@ -1496,8 +1496,8 @@
       "away": "ブライトン",
       "homeSlug": "nottingham",
       "awaySlug": "brighton-hove",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "_YstDkgSCe4"
     },
     {
@@ -1507,8 +1507,8 @@
       "away": "マンチェスター・シティ",
       "homeSlug": "brentford",
       "awaySlug": "man-city",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "mDZqGQUGlr8"
     },
     {

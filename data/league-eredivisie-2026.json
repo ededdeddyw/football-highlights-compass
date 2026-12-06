@@ -1408,8 +1408,8 @@
       "away": "フェイエノールト",
       "homeSlug": "willem-ii",
       "awaySlug": "feyenoord",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-0",
       "videoId": ""
     },
     {
@@ -1419,8 +1419,8 @@
       "away": "NECナイメヘン",
       "homeSlug": "sparta",
       "awaySlug": "nec",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-3",
       "videoId": ""
     },
     {
@@ -1430,8 +1430,8 @@
       "away": "PSVアイントホーフェン",
       "homeSlug": "az",
       "awaySlug": "psv",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": ""
     },
     {
@@ -1441,6 +1441,17 @@
       "away": "PECズヴォレ",
       "homeSlug": "sittard",
       "awaySlug": "zwolle",
+      "finished": true,
+      "score": "0-0",
+      "videoId": ""
+    },
+    {
+      "matchday": 15,
+      "dateUTC": "2026-12-06T00:00:00Z",
+      "home": "ADOデンハーグ",
+      "away": "エクセルシオール",
+      "homeSlug": "den-haag",
+      "awaySlug": "excelsior",
       "finished": false,
       "score": "",
       "videoId": ""
@@ -1452,8 +1463,8 @@
       "away": "カンブール",
       "homeSlug": "heerenveen",
       "awaySlug": "cambuur",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": ""
     },
     {
@@ -1474,17 +1485,6 @@
       "away": "トゥエンテ",
       "homeSlug": "go-ahead",
       "awaySlug": "twente",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 15,
-      "dateUTC": "2026-12-06T15:45:00Z",
-      "home": "ADOデンハーグ",
-      "away": "エクセルシオール",
-      "homeSlug": "den-haag",
-      "awaySlug": "excelsior",
       "finished": false,
       "score": "",
       "videoId": ""

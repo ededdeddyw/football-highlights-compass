@@ -16223,6 +16223,18 @@
     "hasPreview": true
   },
   {
+    "id": "eredivisie-2526-md15-den-haag-excelsior",
+    "teams": [
+      "ADOデンハーグ",
+      "エクセルシオール"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第15節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "eredivisie-2526-md15-heerenveen-cambuur",
     "teams": [
       "ヘーレンフェーン",
@@ -16251,18 +16263,6 @@
     "teams": [
       "ゴー・アヘッド・イーグルス",
       "トゥエンテ"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第15節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md15-den-haag-excelsior",
-    "teams": [
-      "ADOデンハーグ",
-      "エクセルシオール"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -28343,22 +28343,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md18-real-madrid-getafe",
+    "id": "laliga-2526-md18-rayo-vallecano-atleti",
     "teams": [
-      "レアル・マドリード",
-      "ヘタフェ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第18節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md18-real-sociedad-osasuna",
-    "teams": [
-      "レアル・ソシエダ",
-      "オサスナ"
+      "ラーヨ・バジェカーノ",
+      "アトレティコ・マドリード"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -28379,46 +28367,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md18-santander-athletic",
+    "id": "laliga-2526-md18-real-sociedad-osasuna",
     "teams": [
-      "ラシン・サンタンデール",
-      "アスレティック・ビルバオ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第18節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md18-malaga-elche",
-    "teams": [
-      "マラガ",
-      "エルチェ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第18節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md18-real-betis-alaves",
-    "teams": [
-      "ベティス",
-      "アラベス"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第18節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md18-celta-deportivo",
-    "teams": [
-      "セルタ",
-      "デポルティボ"
+      "レアル・ソシエダ",
+      "オサスナ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -28451,10 +28403,58 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md18-rayo-vallecano-atleti",
+    "id": "laliga-2526-md18-real-madrid-getafe",
     "teams": [
-      "ラーヨ・バジェカーノ",
-      "アトレティコ・マドリード"
+      "レアル・マドリード",
+      "ヘタフェ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第18節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md18-santander-athletic",
+    "teams": [
+      "ラシン・サンタンデール",
+      "アスレティック・ビルバオ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第18節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md18-malaga-elche",
+    "teams": [
+      "マラガ",
+      "エルチェ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第18節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md18-celta-deportivo",
+    "teams": [
+      "セルタ",
+      "デポルティボ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第18節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md18-real-betis-alaves",
+    "teams": [
+      "ベティス",
+      "アラベス"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -46199,18 +46199,6 @@
     "hasPreview": false
   },
   {
-    "id": "pl-2526-md14-man-united-coventry-city",
-    "teams": [
-      "マンチェスター・ユナイテッド",
-      "コベントリー"
-    ],
-    "league": "pl",
-    "leagueName": "プレミアリーグ",
-    "meta": "第14節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
     "id": "pl-2526-md14-leeds-united-ipswich-town",
     "teams": [
       "リーズ",
@@ -46239,6 +46227,18 @@
     "teams": [
       "アストン・ヴィラ",
       "クリスタル・パレス"
+    ],
+    "league": "pl",
+    "leagueName": "プレミアリーグ",
+    "meta": "第14節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "pl-2526-md14-man-united-coventry-city",
+    "teams": [
+      "マンチェスター・ユナイテッド",
+      "コベントリー"
     ],
     "league": "pl",
     "leagueName": "プレミアリーグ",

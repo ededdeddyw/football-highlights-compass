@@ -2,16 +2,16 @@
   "code": "laliga",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "scorers": [
     {
       "rank": 1,
       "name": "Raphinha",
       "team": "バルセロナ",
-      "goals": 19,
+      "goals": 21,
       "assists": 2,
       "pens": 4,
-      "apps": 14,
+      "apps": 15,
       "nat": "Brazil"
     },
     {
@@ -21,7 +21,7 @@
       "goals": 14,
       "assists": 3,
       "pens": 3,
-      "apps": 15,
+      "apps": 16,
       "nat": "France"
     },
     {
@@ -48,10 +48,10 @@
       "rank": 5,
       "name": "Ante Budimir",
       "team": "オサスナ",
-      "goals": 9,
+      "goals": 10,
       "assists": null,
-      "pens": 4,
-      "apps": 14,
+      "pens": 5,
+      "apps": 15,
       "nat": "Croatia"
     },
     {
@@ -69,9 +69,9 @@
       "name": "Fermín López",
       "team": "バルセロナ",
       "goals": 8,
-      "assists": 5,
+      "assists": 6,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "Spain"
     },
     {
@@ -126,33 +126,33 @@
     },
     {
       "rank": 13,
+      "name": "Georges Mikautadze",
+      "team": "ビジャレアル",
+      "goals": 6,
+      "assists": 1,
+      "pens": 2,
+      "apps": 15,
+      "nat": "Georgia"
+    },
+    {
+      "rank": 14,
+      "name": "Luka Sučić",
+      "team": "レアル・ソシエダ",
+      "goals": 6,
+      "assists": null,
+      "pens": null,
+      "apps": 16,
+      "nat": "Croatia"
+    },
+    {
+      "rank": 15,
       "name": "Fer Niño",
       "team": "エルチェ",
       "goals": 6,
       "assists": null,
       "pens": 1,
-      "apps": 14,
-      "nat": "Spain"
-    },
-    {
-      "rank": 14,
-      "name": "Alejandro Grimaldo",
-      "team": "アトレティコ・マドリード",
-      "goals": 6,
-      "assists": 2,
-      "pens": 4,
       "apps": 15,
       "nat": "Spain"
-    },
-    {
-      "rank": 15,
-      "name": "Jude Bellingham",
-      "team": "レアル・マドリード",
-      "goals": 5,
-      "assists": 4,
-      "pens": null,
-      "apps": 14,
-      "nat": "England"
     }
   ]
 }
