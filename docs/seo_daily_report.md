@@ -2,88 +2,87 @@
 
 > `scripts/fetch_seo_metrics.py`（GitHub Actions 毎朝）が自動生成。
 > Claude はこのファイルを読んで改善案を出す。手動編集は次回実行で上書きされる。
-> 最終更新: 2026-12-05
+> 最終更新: 2026-12-06
 
 ## 📌 ハイライト（前回比）
-- クリック(7日): **28** ↓4
-- 表示(7日): **3925** ↓540
-- 平均順位(7日): **17.4** →（数字が小さいほど上位）
-- CTR(7日): **0.7%**
+- クリック(7日): **26** ↓2
+- 表示(7日): **4937** ↑1012
+- 平均順位(7日): **18.1** ↑0.7（数字が小さいほど上位）
+- CTR(7日): **0.5%**
 - サイトマップ indexed: **0** / submitted 6246 →
   - ※ この`indexed`はSitemaps APIの`contents.indexed`値で、実際のインデックス状況とは無関係に0のまま張り付くことが多い既知の癖（表示/クリックが出ている＝実際は概ねインデックス済み）。実態を見るならGSCの「インデックス作成」カバレッジレポートを参照。
-- GA ユーザー(28日): **1012** / セッション 1097
+- GA ユーザー(28日): **1018** / セッション 1102
 
 ## 🔎 検索クエリ 上位（28日）
 | クエリ | クリック | 表示 | 平均順位 |
 |---|---:|---:|---:|
-| サッカーハイライト | 4 | 58 | 11.2 |
-| la liga highlights | 3 | 57 | 20.9 |
+| サッカーハイライト | 4 | 68 | 10.9 |
+| la liga highlights | 3 | 61 | 21.3 |
 | conference league highlights | 3 | 23 | 12.3 |
 | rマドリード 対 セルタ | 2 | 36 | 2.9 |
 | サッカー 代表ウィークとは | 2 | 20 | 5.3 |
 | ネーションズリーグ サッカー ハイライト | 2 | 11 | 8.9 |
 | レアル・マドリード 対 アラベス 順位 | 2 | 9 | 6.2 |
 | ネーションズリーグ サッカーハイライト | 2 | 5 | 8.6 |
-| real madrid highlights | 1 | 108 | 12.0 |
-| サッカー ハイライト | 1 | 85 | 8.6 |
-| 代表ウィークとは | 1 | 51 | 3.5 |
-| eredivisie highlights | 1 | 24 | 7.8 |
+| real madrid highlights | 1 | 110 | 12.0 |
+| サッカー ハイライト | 1 | 91 | 8.9 |
+| 代表ウィークとは | 1 | 50 | 3.4 |
+| eredivisie highlights | 1 | 22 | 7.4 |
+| プレミアリーグハイライト | 1 | 18 | 10.7 |
 | bundesliga highlights | 1 | 17 | 20.4 |
-| プレミアリーグハイライト | 1 | 15 | 9.3 |
-| リーグアン ハイライト | 1 | 12 | 14.6 |
+| 50+1ルール | 1 | 14 | 5.5 |
 
 ## 📄 表示された上位ページ（28日）
 | ページ | クリック | 表示 | 平均順位 |
 |---|---:|---:|---:|
-| / | 14 | 231 | 11.6 |
-| /league/nations-league.html | 10 | 249 | 18.8 |
-| /guide/uefa-nations-league-guide.html | 7 | 432 | 9.5 |
-| /guide/fifa-international-match-calendar.html | 7 | 368 | 6.0 |
-| /en/league/eredivisie.html | 6 | 71 | 8.0 |
-| /en/league/laliga.html | 5 | 137 | 20.6 |
-| /match/laliga-2526-md36-deportivo-alaves-barcelona.html | 4 | 65 | 13.8 |
+| / | 14 | 254 | 11.5 |
+| /league/nations-league.html | 9 | 254 | 17.8 |
+| /guide/uefa-nations-league-guide.html | 7 | 432 | 9.4 |
+| /guide/fifa-international-match-calendar.html | 6 | 361 | 6.0 |
+| /en/league/eredivisie.html | 6 | 71 | 7.8 |
+| /en/league/conference-league.html | 5 | 42 | 12.3 |
+| /guide/bundesliga-guide.html | 4 | 337 | 4.8 |
+| /en/league/laliga.html | 4 | 147 | 21.1 |
+| /match/laliga-2526-md36-deportivo-alaves-barcelona.html | 4 | 66 | 13.4 |
 | /match/cl-2526-md5-lille-bayern.html | 4 | 51 | 8.9 |
-| /en/league/conference-league.html | 4 | 40 | 12.8 |
 | /en/league/bundesliga.html | 4 | 35 | 26.3 |
-| /guide/bundesliga-guide.html | 3 | 326 | 4.6 |
-| /en/league/premier-league.html | 3 | 34 | 27.0 |
+| /matchday/pl-2025-md13.html | 3 | 110 | 6.6 |
+| /latest/ | 3 | 43 | 21.8 |
+| /league/j1-league.html | 3 | 39 | 9.4 |
 | /en/league/nations-league.html | 3 | 16 | 8.0 |
-| /en/club/real-madrid.html | 2 | 383 | 9.8 |
-| /matchday/pl-2025-md13.html | 2 | 90 | 6.6 |
 
 ## 🚪 流入チャネル（GA・28日）
 | チャネル | セッション | エンゲージ | 平均滞在(秒) |
 |---|---:|---:|---:|
-| Organic Search | 568 | 283 | 84 |
-| Direct | 454 | 56 | 15 |
-| AI Assistant | 68 | 51 | 152 |
+| Organic Search | 574 | 285 | 83 |
+| Direct | 452 | 56 | 15 |
+| AI Assistant | 68 | 51 | 153 |
 | Organic Social | 4 | 1 | 8 |
+| Unassigned | 3 | 1 | 8 |
 | Referral | 2 | 1 | 10 |
-| Unassigned | 1 | 1 | 16 |
 
 ## 👀 よく見られたページ（GA・28日）
 | ページ | 表示 | ユーザー | 合計滞在(秒) |
 |---|---:|---:|---:|
-| / | 184 | 147 | 1631 |
-| /en/latest/ | 56 | 40 | 421 |
-| /match/bl-2526-md11-hamburger-sv-fc-bayern-munchen.html | 48 | 48 | 0 |
-| /en/ | 42 | 32 | 513 |
+| / | 190 | 154 | 1648 |
+| /en/latest/ | 56 | 40 | 433 |
+| /match/bl-2526-md11-hamburger-sv-fc-bayern-munchen.html | 52 | 52 | 0 |
+| /en/ | 41 | 30 | 506 |
 | /match/cl-2526-md5-lille-bayern.html | 34 | 31 | 198 |
 | /match/I4Vh8qt2QvM.html | 31 | 27 | 196 |
 | /league/j1-league.html | 19 | 13 | 125 |
 | /league/nations-league.html | 19 | 14 | 329 |
 | /match/nations-2526-md1-england-spain.html | 19 | 17 | 175 |
-| /en/league/premier-league.html | 16 | 13 | 465 |
+| /en/league/premier-league.html | 17 | 14 | 466 |
 | /match/2raR8K6S8uQ.html | 15 | 11 | 277 |
 | /guide/football-basic-rules.html | 14 | 9 | 182 |
 | /guide/uefa-nations-league-guide.html | 14 | 13 | 1034 |
-| /league/j2-league.html | 13 | 11 | 164 |
-| /search.html | 13 | 10 | 290 |
+| /league/j2-league.html | 13 | 11 | 155 |
+| /match/cl-2526-md5-atleti-viking.html | 12 | 8 | 56 |
 
 ## 📈 推移（直近）
 | 日付 | クリック7 | 表示7 | 順位7 | indexed | GAユーザー28 |
 |---|---:|---:|---:|---:|---:|
-| 2026-11-26 | 14 | 3659 | 26.2 | 0 | 931 |
 | 2026-11-27 | 16 | 4289 | 24.5 | 0 | 965 |
 | 2026-11-28 | 18 | 4961 | 19.2 | 0 | 977 |
 | 2026-11-29 | 17 | 4485 | 18.5 | 0 | 985 |
@@ -93,16 +92,16 @@
 | 2026-12-03 | 26 | 4339 | 18.7 | 0 | 1018 |
 | 2026-12-04 | 32 | 4465 | 17.4 | 0 | 1041 |
 | 2026-12-05 | 28 | 3925 | 17.4 | 0 | 1012 |
+| 2026-12-06 | 26 | 4937 | 18.1 | 0 | 1018 |
 
 ## 🔄 クラブ/リーグ vs W杯国別ページ（7日・表示回数）
 | カテゴリ | 表示 | クリック | CTR |
 |---|---:|---:|---:|
-| クラブ/リーグ（/club/・/league/） | 1285 | 12 | 0.9% |
-| W杯国別（/country/） | 165 | 0 | 0.0% |
+| クラブ/リーグ（/club/・/league/） | 1422 | 11 | 0.8% |
+| W杯国別（/country/） | 212 | 0 | 0.0% |
 
 | 日付 | クラブ/リーグ表示7 | W杯国別表示7 |
 |---|---:|---:|
-| 2026-11-26 | 1136 | 215 |
 | 2026-11-27 | 1268 | 232 |
 | 2026-11-28 | 1250 | 181 |
 | 2026-11-29 | 1135 | 176 |
@@ -112,4 +111,5 @@
 | 2026-12-03 | 1383 | 215 |
 | 2026-12-04 | 1439 | 201 |
 | 2026-12-05 | 1285 | 165 |
+| 2026-12-06 | 1422 | 212 |
 
