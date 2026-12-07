@@ -1452,8 +1452,8 @@
       "away": "コモ",
       "homeSlug": "monza",
       "awaySlug": "como-1907",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": "p0gVChJ5770"
     },
     {
@@ -1463,8 +1463,8 @@
       "away": "インテル",
       "homeSlug": "frosinone",
       "awaySlug": "inter",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-4",
       "videoId": "MXda-ipvKKY"
     },
     {
@@ -1474,8 +1474,8 @@
       "away": "レッチェ",
       "homeSlug": "napoli",
       "awaySlug": "lecce",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-1",
       "videoId": "qQY8vcUhyJM"
     },
     {
@@ -1485,8 +1485,8 @@
       "away": "トリノ",
       "homeSlug": "genoa",
       "awaySlug": "torino",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-2",
       "videoId": "4vjT7daQuNg"
     },
     {
@@ -1496,8 +1496,8 @@
       "away": "アタランタ",
       "homeSlug": "lazio",
       "awaySlug": "atalanta",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-2",
       "videoId": "q2rXiONABUM"
     },
     {
@@ -1507,9 +1507,9 @@
       "away": "ウディネーゼ",
       "homeSlug": "juventus",
       "awaySlug": "udinese",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "4-0",
+      "videoId": "pWBcuGe6e0E"
     },
     {
       "matchday": 14,
@@ -1518,8 +1518,8 @@
       "away": "パルマ",
       "homeSlug": "milan",
       "awaySlug": "parma",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-0",
       "videoId": "1jc7zmygshE"
     },
     {

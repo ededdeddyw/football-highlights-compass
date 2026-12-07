@@ -1617,9 +1617,9 @@
       "away": "レアル・マドリード",
       "homeSlug": "athletic",
       "awaySlug": "real-madrid",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "1-1",
+      "videoId": "4g9wAIiR9yk"
     },
     {
       "matchday": 15,
@@ -1628,8 +1628,8 @@
       "away": "バレンシア",
       "homeSlug": "getafe",
       "awaySlug": "valencia",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-3",
       "videoId": "nHTGAFzqq1A"
     },
     {
@@ -1639,8 +1639,8 @@
       "away": "ベティス",
       "homeSlug": "atleti",
       "awaySlug": "real-betis",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "5-6",
       "videoId": "pzM_E5Zz7VY"
     },
     {

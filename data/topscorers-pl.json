@@ -2,7 +2,7 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "scorers": [
     {
       "rank": 1,
@@ -141,13 +141,13 @@
       "goals": 4,
       "assists": 1,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "Germany"
     },
     {
       "rank": 15,
-      "name": "Keane Lewis-Potter",
-      "team": "ブレントフォード",
+      "name": "Kiernan Dewsbury Hall",
+      "team": "エバートン",
       "goals": 4,
       "assists": 1,
       "pens": null,
