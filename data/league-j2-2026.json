@@ -1723,6 +1723,39 @@
     {
       "matchday": 21,
       "dateUTC": "",
+      "home": "カターレ富山",
+      "away": "ＲＢ大宮アルディージャ",
+      "homeSlug": "toyama",
+      "awaySlug": "omiya",
+      "finished": true,
+      "score": "",
+      "videoId": "2_2quxJy6mo"
+    },
+    {
+      "matchday": 21,
+      "dateUTC": "",
+      "home": "ベガルタ仙台",
+      "away": "湘南ベルマーレ",
+      "homeSlug": "sendai",
+      "awaySlug": "shonan",
+      "finished": true,
+      "score": "",
+      "videoId": "3Awu8_rLjt4"
+    },
+    {
+      "matchday": 21,
+      "dateUTC": "",
+      "home": "モンテディオ山形",
+      "away": "いわきFC",
+      "homeSlug": "yamagata",
+      "awaySlug": "iwaki",
+      "finished": true,
+      "score": "",
+      "videoId": "OFvXtx6uSog"
+    },
+    {
+      "matchday": 21,
+      "dateUTC": "",
       "home": "横浜FC",
       "away": "ヴァンラーレ八戸",
       "homeSlug": "yokohama-fc",

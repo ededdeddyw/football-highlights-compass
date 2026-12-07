@@ -1294,6 +1294,17 @@
     {
       "matchday": 18,
       "dateUTC": "",
+      "home": "FC町田ゼルビア",
+      "away": "ファジアーノ岡山",
+      "homeSlug": "machida",
+      "awaySlug": "okayama",
+      "finished": true,
+      "score": "",
+      "videoId": "oSBM6MOdWRA"
+    },
+    {
+      "matchday": 18,
+      "dateUTC": "",
       "home": "FC東京",
       "away": "川崎フロンターレ",
       "homeSlug": "fc-tokyo",
@@ -1312,6 +1323,28 @@
       "finished": true,
       "score": "",
       "videoId": "dcXCnOa28jI"
+    },
+    {
+      "matchday": 18,
+      "dateUTC": "",
+      "home": "ガンバ大阪",
+      "away": "横浜F・マリノス",
+      "homeSlug": "gamba-osaka",
+      "awaySlug": "yokohama-fm",
+      "finished": true,
+      "score": "",
+      "videoId": "v3VVypRnZsc"
+    },
+    {
+      "matchday": 18,
+      "dateUTC": "",
+      "home": "サンフレッチェ広島",
+      "away": "ヴィッセル神戸",
+      "homeSlug": "hiroshima",
+      "awaySlug": "kobe",
+      "finished": true,
+      "score": "",
+      "videoId": "UrIOskqt7dQ"
     },
     {
       "matchday": 18,
@@ -1356,6 +1389,17 @@
       "finished": true,
       "score": "",
       "videoId": "GtRY0LgGLz0"
+    },
+    {
+      "matchday": 18,
+      "dateUTC": "",
+      "home": "柏レイソル",
+      "away": "アビスパ福岡",
+      "homeSlug": "kashiwa",
+      "awaySlug": "fukuoka",
+      "finished": true,
+      "score": "",
+      "videoId": "LKtpfVDjeRs"
     }
   ]
 }
