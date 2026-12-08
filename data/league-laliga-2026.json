@@ -1650,8 +1650,8 @@
       "away": "マラガ",
       "homeSlug": "sevilla-fc",
       "awaySlug": "malaga",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "6-1",
       "videoId": "VlStcmUzo4U"
     },
     {
