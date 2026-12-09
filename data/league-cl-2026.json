@@ -1001,8 +1001,8 @@
       "away": "サバフ",
       "homeSlug": "villarreal",
       "awaySlug": "sabah-fk",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-2",
       "videoId": ""
     },
     {
@@ -1012,8 +1012,8 @@
       "away": "フェイエノールト",
       "homeSlug": "viking",
       "awaySlug": "feyenoord",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-2",
       "videoId": "QuZ2rq_aoLQ"
     },
     {
@@ -1023,8 +1023,8 @@
       "away": "マンチェスター・シティ",
       "homeSlug": "barca",
       "awaySlug": "man-city",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "Pq5ZZdQL5Rk"
     },
     {
@@ -1034,8 +1034,8 @@
       "away": "パリ・サンジェルマン",
       "homeSlug": "aston-villa",
       "awaySlug": "psg",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "bILzIQpuorw"
     },
     {
@@ -1045,8 +1045,8 @@
       "away": "スラヴィア・プラハ",
       "homeSlug": "bayern",
       "awaySlug": "slavia-praha",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-5",
       "videoId": "bzs4d6t781c"
     },
     {
@@ -1056,8 +1056,8 @@
       "away": "クラブ・ブルッヘ",
       "homeSlug": "napoli",
       "awaySlug": "club-brugge",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": ""
     },
     {
@@ -1067,8 +1067,8 @@
       "away": "スポルティングCP",
       "homeSlug": "roma",
       "awaySlug": "sporting-cp",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "wMmomBJWPNM"
     },
     {
@@ -1078,8 +1078,8 @@
       "away": "ライプツィヒ",
       "homeSlug": "man-united",
       "awaySlug": "rb-leipzig",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "Odedhvv717A"
     },
     {
@@ -1089,8 +1089,8 @@
       "away": "ガラタサライ",
       "homeSlug": "pae-aek",
       "awaySlug": "galatasaray",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-3",
       "videoId": ""
     },
     {
@@ -1100,8 +1100,8 @@
       "away": "コモ",
       "homeSlug": "real-betis",
       "awaySlug": "como-1907",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": ""
     },
     {
@@ -1111,8 +1111,8 @@
       "away": "シャフタール・ドネツク",
       "homeSlug": "sl-bratislava",
       "awaySlug": "shaktar",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-3",
       "videoId": ""
     },
     {
