@@ -1,5 +1,77 @@
 [
   {
+    "id": "Pq5ZZdQL5Rk",
+    "teams": [
+      "バルセロナ",
+      "マンチェスター・シティ"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "bILzIQpuorw",
+    "teams": [
+      "アストン・ヴィラ",
+      "パリ・サンジェルマン"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "bzs4d6t781c",
+    "teams": [
+      "バイエルン",
+      "スラヴィア・プラハ"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "wMmomBJWPNM",
+    "teams": [
+      "ローマ",
+      "スポルティングCP"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "Odedhvv717A",
+    "teams": [
+      "マンチェスター・ユナイテッド",
+      "ライプツィヒ"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "QuZ2rq_aoLQ",
+    "teams": [
+      "ヴァイキング",
+      "フェイエノールト"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "VlStcmUzo4U",
     "teams": [
       "セビージャ",
@@ -9,7 +81,7 @@
     "leagueName": "ラ・リーガ",
     "meta": "ラ・リーガ 第15節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "s26ZIFqU-CM",
@@ -21,7 +93,7 @@
     "leagueName": "セリエA",
     "meta": "セリエA 第14節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "2pKYjKP2Zp0",
@@ -33,7 +105,7 @@
     "leagueName": "セリエA",
     "meta": "セリエA 第14節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "6uzznwsFAYw",
@@ -501,7 +573,7 @@
     "leagueName": "セリエA",
     "meta": "セリエA 第14節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "p0gVChJ5770",
@@ -884,78 +956,6 @@
     "league": "other",
     "leagueName": "",
     "meta": "プレミアリーグ 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "0i35xXckdhY",
-    "teams": [
-      "ブライトン",
-      "ニューカッスル"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "H70Gc9at7Vg",
-    "teams": [
-      "サンダーランド",
-      "トッテナム"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "j1lPgmKQp_k",
-    "teams": [
-      "クリスタル・パレス",
-      "ハル・シティ"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "hgequDeitJw",
-    "teams": [
-      "エバートン",
-      "リバプール"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "2anjAgq_ajE",
-    "teams": [
-      "コモ",
-      "ユベントス"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "9SHjSgaS5cQ",
-    "teams": [
-      "ローマ",
-      "モンツァ"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第13節",
     "players": [],
     "hasPreview": true
   },
@@ -19760,7 +19760,7 @@
     "leagueName": "J1リーグ",
     "meta": "第18節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "j1-2526-md18-gamba-osaka-yokohama-fm",
@@ -19832,7 +19832,7 @@
     "leagueName": "J1リーグ",
     "meta": "第18節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "j1-2526-md18-kashiwa-fukuoka",
@@ -40136,7 +40136,7 @@
     "leagueName": "UEFAネーションズリーグ",
     "meta": "第6節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nations-2526-md6-north-macedonia-slovenia",
