@@ -1,5 +1,65 @@
 [
   {
+    "id": "kPiJXDr9rDg",
+    "teams": [
+      "アーセナル",
+      "レアル・マドリード"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "MejQNy_2U1k",
+    "teams": [
+      "ドルトムント",
+      "インテル"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "FT6uJ7fyQ3I",
+    "teams": [
+      "PSVアイントホーフェン",
+      "アトレティコ・マドリード"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "Dcv8OxNK-w4",
+    "teams": [
+      "リバプール",
+      "ポルト"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "cduV9QZOBz4",
+    "teams": [
+      "ベティス",
+      "コモ"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "チャンピオンズリーグ 第6節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "Pq5ZZdQL5Rk",
     "teams": [
       "バルセロナ",
@@ -9,7 +69,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "bILzIQpuorw",
@@ -21,7 +81,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "bzs4d6t781c",
@@ -33,7 +93,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "wMmomBJWPNM",
@@ -45,7 +105,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "Odedhvv717A",
@@ -57,7 +117,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "QuZ2rq_aoLQ",
@@ -69,7 +129,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "VlStcmUzo4U",
@@ -896,66 +956,6 @@
     "league": "laliga",
     "leagueName": "ラ・リーガ",
     "meta": "ラ・リーガ 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "TOPBz-JFUPU",
-    "teams": [
-      "リヨン",
-      "モナコ"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "リーグアン 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "n7Dg1YZQ-3Q",
-    "teams": [
-      "トゥールーズ",
-      "レンヌ"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "リーグアン 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "CjTCmCSRTR4",
-    "teams": [
-      "オセール",
-      "マルセイユ"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "リーグアン 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "7Pv-dQ3ORoI",
-    "teams": [
-      "アーセナル",
-      "マンチェスター・シティ"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "qyh-eWbfOPM",
-    "teams": [
-      "フラム",
-      "ボーンマス"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第12節",
     "players": [],
     "hasPreview": true
   },
@@ -14636,7 +14636,7 @@
     "leagueName": "UEFAヨーロッパリーグ",
     "meta": "第5節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "el-2526-md5-olympique-lyonnais-x-リレストロム",
@@ -39884,7 +39884,7 @@
     "leagueName": "UEFAネーションズリーグ",
     "meta": "第6節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nations-2526-md6-ukraine-georgia",
