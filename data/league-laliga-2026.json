@@ -880,9 +880,9 @@
       "away": "アスレティック・ビルバオ",
       "homeSlug": "rayo-vallecano",
       "awaySlug": "athletic",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "0-5",
+      "videoId": "Nr88QY81XCA"
     },
     {
       "matchday": 9,
