@@ -9,7 +9,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "MejQNy_2U1k",
@@ -21,7 +21,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "FT6uJ7fyQ3I",
@@ -33,7 +33,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "Dcv8OxNK-w4",
@@ -45,7 +45,7 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "cduV9QZOBz4",
@@ -57,7 +57,19 @@
     "leagueName": "",
     "meta": "チャンピオンズリーグ 第6節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
+  },
+  {
+    "id": "Nr88QY81XCA",
+    "teams": [
+      "ラーヨ・バジェカーノ",
+      "アスレティック・ビルバオ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "ラ・リーガ 第8節",
+    "players": [],
+    "hasPreview": true
   },
   {
     "id": "Pq5ZZdQL5Rk",
@@ -940,18 +952,6 @@
     "teams": [
       "デポルティボ",
       "バルセロナ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "ラ・リーガ 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "45rDogooRAo",
-    "teams": [
-      "バレンシア",
-      "オサスナ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -4676,7 +4676,7 @@
     "leagueName": "AFCチャンピオンズリーグ",
     "meta": "第5節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "acl-2526-md5-kashima-jeonbuk",
@@ -12524,7 +12524,7 @@
     "leagueName": "EFLカップ（カラバオ）",
     "meta": "2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "carabao-2526-manchester-united-brighton-and-hove-albion",
@@ -14411,6 +14411,42 @@
     "hasPreview": true
   },
   {
+    "id": "conference-2526-md5-sint-truiden-x-アヤックス",
+    "teams": [
+      "シント＝トロイデン",
+      "アヤックス"
+    ],
+    "league": "conference",
+    "leagueName": "UEFAカンファレンスリーグ",
+    "meta": "第5節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "conference-2526-md5-brighton-and-hove-albion-as-monaco",
+    "teams": [
+      "ブライトン",
+      "モナコ"
+    ],
+    "league": "conference",
+    "leagueName": "UEFAカンファレンスリーグ",
+    "meta": "第5節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "conference-2526-md5-freiburg-x-パナシナイコス",
+    "teams": [
+      "フライブルク",
+      "パナシナイコス"
+    ],
+    "league": "conference",
+    "leagueName": "UEFAカンファレンスリーグ",
+    "meta": "第5節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "el-2526-md1-anderlecht-olympique-lyonnais",
     "teams": [
       "アンデルレヒト",
@@ -14647,6 +14683,54 @@
     "league": "el",
     "leagueName": "UEFAヨーロッパリーグ",
     "meta": "第5節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "el-2526-md6-ac-milan-sunderland",
+    "teams": [
+      "ミラン",
+      "サンダーランド"
+    ],
+    "league": "el",
+    "leagueName": "UEFAヨーロッパリーグ",
+    "meta": "第6節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "el-2526-md6-x-ヤギエロニア-crystal-palace",
+    "teams": [
+      "ヤギエロニア",
+      "クリスタル・パレス"
+    ],
+    "league": "el",
+    "leagueName": "UEFAヨーロッパリーグ",
+    "meta": "第6節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "el-2526-md6-olympique-lyonnais-union-sg",
+    "teams": [
+      "リヨン",
+      "ユニオン・サン=ジロワーズ"
+    ],
+    "league": "el",
+    "leagueName": "UEFAヨーロッパリーグ",
+    "meta": "第6節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "el-2526-md6-real-sociedad-x-トレエンセ",
+    "teams": [
+      "レアル・ソシエダ",
+      "トレエンセ"
+    ],
+    "league": "el",
+    "leagueName": "UEFAヨーロッパリーグ",
+    "meta": "第6節 / 2026-27",
     "players": [],
     "hasPreview": false
   },
