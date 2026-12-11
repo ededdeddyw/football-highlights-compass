@@ -113,6 +113,39 @@
       "finished": true,
       "score": "",
       "videoId": "gJep7iyp9oQ"
+    },
+    {
+      "matchday": 5,
+      "dateUTC": "",
+      "home": "シント＝トロイデン",
+      "away": "アヤックス",
+      "homeSlug": "sint-truiden",
+      "awaySlug": "x-アヤックス",
+      "finished": true,
+      "score": "",
+      "videoId": "bLCUbWHBvCM"
+    },
+    {
+      "matchday": 5,
+      "dateUTC": "",
+      "home": "ブライトン",
+      "away": "モナコ",
+      "homeSlug": "brighton-and-hove-albion",
+      "awaySlug": "as-monaco",
+      "finished": true,
+      "score": "",
+      "videoId": "_RU-NPNqI8w"
+    },
+    {
+      "matchday": 5,
+      "dateUTC": "",
+      "home": "フライブルク",
+      "away": "パナシナイコス",
+      "homeSlug": "freiburg",
+      "awaySlug": "x-パナシナイコス",
+      "finished": true,
+      "score": "",
+      "videoId": "Rm-spDQ6Yo8"
     }
   ]
 }

@@ -223,6 +223,50 @@
       "finished": true,
       "score": "",
       "videoId": "3B-qHIL5mkk"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "ミラン",
+      "away": "サンダーランド",
+      "homeSlug": "ac-milan",
+      "awaySlug": "sunderland",
+      "finished": true,
+      "score": "",
+      "videoId": "MfQCFa2YH5Q"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "ヤギエロニア",
+      "away": "クリスタル・パレス",
+      "homeSlug": "x-ヤギエロニア",
+      "awaySlug": "crystal-palace",
+      "finished": true,
+      "score": "",
+      "videoId": "NRn4W_wCSf4"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "リヨン",
+      "away": "ユニオン・サン=ジロワーズ",
+      "homeSlug": "olympique-lyonnais",
+      "awaySlug": "union-sg",
+      "finished": true,
+      "score": "",
+      "videoId": "aqWljSg6F_w"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "レアル・ソシエダ",
+      "away": "トレエンセ",
+      "homeSlug": "real-sociedad",
+      "awaySlug": "x-トレエンセ",
+      "finished": true,
+      "score": "",
+      "videoId": "nDFZ8Ap9jhg"
     }
   ]
 }
