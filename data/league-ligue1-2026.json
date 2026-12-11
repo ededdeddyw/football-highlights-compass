@@ -1298,8 +1298,8 @@
       "away": "トゥールーズ",
       "homeSlug": "auxerre",
       "awaySlug": "toulouse",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": ""
     },
     {

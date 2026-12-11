@@ -2,7 +2,7 @@
   "code": "sa",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "scorers": [
     {
       "rank": 1,
@@ -61,7 +61,7 @@
       "goals": 8,
       "assists": null,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "Italy"
     },
     {

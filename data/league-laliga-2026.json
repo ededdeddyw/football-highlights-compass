@@ -1661,9 +1661,9 @@
       "away": "セビージャ",
       "homeSlug": "elche",
       "awaySlug": "sevilla-fc",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "0-0",
+      "videoId": "XS_EM9guYuM"
     },
     {
       "matchday": 16,
