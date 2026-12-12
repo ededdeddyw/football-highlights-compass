@@ -2,7 +2,7 @@
   "code": "sa",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "scorers": [
     {
       "rank": 1,
@@ -69,9 +69,9 @@
       "name": "Anastasios Douvikas",
       "team": "コモ",
       "goals": 7,
-      "assists": null,
+      "assists": 1,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Greece"
     },
     {

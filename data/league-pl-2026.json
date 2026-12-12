@@ -1551,8 +1551,8 @@
       "away": "ニューカッスル",
       "homeSlug": "ipswich-town",
       "awaySlug": "newcastle",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-3",
       "videoId": ""
     },
     {
@@ -1562,8 +1562,8 @@
       "away": "リーズ",
       "homeSlug": "liverpool",
       "awaySlug": "leeds-united",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "6J-XFGxtax4"
     },
     {
@@ -1573,8 +1573,8 @@
       "away": "ブレントフォード",
       "homeSlug": "fulham",
       "awaySlug": "brentford",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-2",
       "videoId": "wBRvJ6SIRSc"
     },
     {
@@ -1584,8 +1584,8 @@
       "away": "チェルシー",
       "homeSlug": "man-city",
       "awaySlug": "chelsea",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-3",
       "videoId": ""
     },
     {

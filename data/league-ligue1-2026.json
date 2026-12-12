@@ -1298,8 +1298,8 @@
       "away": "トゥールーズ",
       "homeSlug": "auxerre",
       "awaySlug": "toulouse",
-      "finished": true,
-      "score": "1-1",
+      "finished": false,
+      "score": "",
       "videoId": "uTc18k-MM54"
     },
     {
@@ -1309,8 +1309,8 @@
       "away": "パリFC",
       "homeSlug": "psg",
       "awaySlug": "paris-fc",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": ""
     },
     {
@@ -1320,8 +1320,8 @@
       "away": "ランス",
       "homeSlug": "nice",
       "awaySlug": "rc-lens",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": ""
     },
     {
@@ -1353,8 +1353,8 @@
       "away": "ルマン",
       "homeSlug": "le-havre",
       "awaySlug": "le-mans",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": ""
     },
     {

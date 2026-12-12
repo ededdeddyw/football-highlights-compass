@@ -1562,8 +1562,8 @@
       "away": "ヴェネツィア",
       "homeSlug": "cagliari",
       "awaySlug": "venezia-fc",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "F2WpSa7K09s"
     },
     {
@@ -1573,9 +1573,9 @@
       "away": "サッスオーロ",
       "homeSlug": "lecce",
       "awaySlug": "sassuolo",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "0-1",
+      "videoId": "B4tcXvn7CPk"
     },
     {
       "matchday": 15,
@@ -1584,8 +1584,8 @@
       "away": "ボローニャ",
       "homeSlug": "como-1907",
       "awaySlug": "bologna",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": ""
     },
     {

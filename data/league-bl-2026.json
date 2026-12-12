@@ -1210,9 +1210,9 @@
       "away": "アウクスブルク",
       "homeSlug": "borussia-dortmund",
       "awaySlug": "fc-augsburg",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "4-2",
+      "videoId": "IO8AQt8GMF0"
     },
     {
       "matchday": 13,
@@ -1221,8 +1221,8 @@
       "away": "ウニオン・ベルリン",
       "homeSlug": "vfb-stuttgart",
       "awaySlug": "1-fc-union-berlin",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": ""
     },
     {
@@ -1232,8 +1232,8 @@
       "away": "ライプツィヒ",
       "homeSlug": "1-fc-koln",
       "awaySlug": "rb-leipzig",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-1",
       "videoId": "_wW7QPm7CPo"
     },
     {
@@ -1243,8 +1243,8 @@
       "away": "エルファースベルク",
       "homeSlug": "sc-paderborn-07",
       "awaySlug": "sv-07-elversberg",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-4",
       "videoId": ""
     },
     {
@@ -1254,9 +1254,9 @@
       "away": "フランクフルト",
       "homeSlug": "borussia-monchengladbach",
       "awaySlug": "eintracht-frankfurt",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "2-2",
+      "videoId": "7RBRmlnKu3I"
     },
     {
       "matchday": 13,
@@ -1579,7 +1579,7 @@
     },
     {
       "matchday": 16,
-      "dateUTC": "2027-01-13T19:30:00Z",
+      "dateUTC": "2027-01-14T19:30:00Z",
       "home": "シャルケ",
       "away": "ブレーメン",
       "homeSlug": "fc-schalke-04",

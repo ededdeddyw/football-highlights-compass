@@ -1661,8 +1661,8 @@
       "away": "セビージャ",
       "homeSlug": "elche",
       "awaySlug": "sevilla-fc",
-      "finished": true,
-      "score": "0-0",
+      "finished": false,
+      "score": "",
       "videoId": "4ZEvNnG0XPk"
     },
     {
@@ -1672,8 +1672,8 @@
       "away": "アラベス",
       "homeSlug": "levante",
       "awaySlug": "alaves",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-3",
       "videoId": "96-TMZnsNl4"
     },
     {
@@ -1683,8 +1683,8 @@
       "away": "ラーヨ・バジェカーノ",
       "homeSlug": "villarreal",
       "awaySlug": "rayo-vallecano",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": ""
     },
     {
@@ -1694,8 +1694,8 @@
       "away": "バルセロナ",
       "homeSlug": "malaga",
       "awaySlug": "barca",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-6",
       "videoId": ""
     },
     {

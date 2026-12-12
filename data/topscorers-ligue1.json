@@ -2,7 +2,7 @@
   "code": "ligue1",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "scorers": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "goals": 9,
       "assists": 5,
       "pens": 3,
-      "apps": 13,
+      "apps": 14,
       "nat": "Mali"
     },
     {
@@ -41,7 +41,7 @@
       "goals": 9,
       "assists": 2,
       "pens": 2,
-      "apps": 12,
+      "apps": 13,
       "nat": "Ivory Coast"
     },
     {
@@ -51,7 +51,7 @@
       "goals": 7,
       "assists": null,
       "pens": null,
-      "apps": 11,
+      "apps": 12,
       "nat": "England"
     },
     {
@@ -61,7 +61,7 @@
       "goals": 6,
       "assists": null,
       "pens": 1,
-      "apps": 13,
+      "apps": 14,
       "nat": "Central African Republic"
     },
     {
@@ -69,43 +69,63 @@
       "name": "Ferrán Torres",
       "team": "パリ・サンジェルマン",
       "goals": 6,
-      "assists": 1,
+      "assists": 2,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "Spain"
     },
     {
       "rank": 8,
+      "name": "Amine El Ouazzani",
+      "team": "アンジェ",
+      "goals": 6,
+      "assists": 1,
+      "pens": 1,
+      "apps": 12,
+      "nat": "France"
+    },
+    {
+      "rank": 9,
       "name": "Ludovic Ajorque",
       "team": "ブレスト",
       "goals": 6,
       "assists": 2,
       "pens": 1,
-      "apps": 13,
+      "apps": 14,
       "nat": "France"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Casper Tengstedt",
       "team": "トゥールーズ",
       "goals": 6,
       "assists": 2,
       "pens": 3,
-      "apps": 11,
+      "apps": 12,
       "nat": "Denmark"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Abdallah Sima",
       "team": "ランス",
       "goals": 6,
       "assists": 1,
       "pens": null,
-      "apps": 8,
+      "apps": 9,
       "nat": "Senegal"
     },
     {
-      "rank": 11,
+      "rank": 12,
+      "name": "Josh Maja",
+      "team": "ルアーブル",
+      "goals": 6,
+      "assists": null,
+      "pens": 1,
+      "apps": 14,
+      "nat": "Nigeria"
+    },
+    {
+      "rank": 13,
       "name": "Boulaye Dia",
       "team": "レンヌ",
       "goals": 6,
@@ -115,34 +135,14 @@
       "nat": "Senegal"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "name": "Florian Thauvin",
       "team": "ランス",
       "goals": 5,
-      "assists": 9,
+      "assists": 10,
       "pens": 3,
-      "apps": 13,
+      "apps": 14,
       "nat": "France"
-    },
-    {
-      "rank": 13,
-      "name": "Amine El Ouazzani",
-      "team": "アンジェ",
-      "goals": 5,
-      "assists": 1,
-      "pens": 1,
-      "apps": 11,
-      "nat": "France"
-    },
-    {
-      "rank": 14,
-      "name": "Josh Maja",
-      "team": "ルアーブル",
-      "goals": 5,
-      "assists": null,
-      "pens": 1,
-      "apps": 13,
-      "nat": "Nigeria"
     },
     {
       "rank": 15,
@@ -151,7 +151,7 @@
       "goals": 4,
       "assists": 3,
       "pens": 1,
-      "apps": 12,
+      "apps": 13,
       "nat": "Mali"
     }
   ]
