@@ -1400,6 +1400,39 @@
       "finished": true,
       "score": "",
       "videoId": "LKtpfVDjeRs"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
+      "home": "ガンバ大阪",
+      "away": "東京ヴェルディ",
+      "homeSlug": "gamba-osaka",
+      "awaySlug": "tokyo-verdy",
+      "finished": true,
+      "score": "",
+      "videoId": "HXLjUIprRyk"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
+      "home": "セレッソ大阪",
+      "away": "FC町田ゼルビア",
+      "homeSlug": "cerezo-osaka",
+      "awaySlug": "machida",
+      "finished": true,
+      "score": "",
+      "videoId": "W7jMlqc9gug"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
+      "home": "清水エスパルス",
+      "away": "ヴィッセル神戸",
+      "homeSlug": "shimizu",
+      "awaySlug": "kobe",
+      "finished": true,
+      "score": "",
+      "videoId": "iYJR6fINzug"
     }
   ]
 }
