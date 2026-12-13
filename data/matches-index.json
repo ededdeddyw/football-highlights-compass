@@ -1,5 +1,137 @@
 [
   {
+    "id": "6yFXCw5MEOo",
+    "teams": [
+      "マインツ",
+      "フライブルク"
+    ],
+    "league": "bundes",
+    "leagueName": "ブンデスリーガ",
+    "meta": "ブンデスリーガ 第13節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "kZHvFunuqTk",
+    "teams": [
+      "PSVアイントホーフェン",
+      "テルスター"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "エールディヴィジ 第16節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "rtgitoUtxcI",
+    "teams": [
+      "アトレティコ・マドリード",
+      "バレンシア"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "ラ・リーガ 第16節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "b7eeXRlpGnQ",
+    "teams": [
+      "ロリアン",
+      "リール"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "リーグアン 第14節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "aZPULU9hVDE",
+    "teams": [
+      "サンダーランド",
+      "ノッティンガム・フォレスト"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第15節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "P_j_jgwk_iw",
+    "teams": [
+      "ブライトン",
+      "エバートン"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第15節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "k-LCyXdeMvQ",
+    "teams": [
+      "アーセナル",
+      "ボーンマス"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第15節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "STtwQ7jCp2k",
+    "teams": [
+      "インテル",
+      "トリノ"
+    ],
+    "league": "seriea",
+    "leagueName": "セリエA",
+    "meta": "セリエA 第15節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "IL9eb7472Qw",
+    "teams": [
+      "ラツィオ",
+      "ローマ"
+    ],
+    "league": "seriea",
+    "leagueName": "セリエA",
+    "meta": "セリエA 第15節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "73J3BUHYsKE",
+    "teams": [
+      "ボルシアMG",
+      "フランクフルト"
+    ],
+    "league": "bundes",
+    "leagueName": "ブンデスリーガ",
+    "meta": "ブンデスリーガ 第13節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "MO5_W-PZXn4",
+    "teams": [
+      "ドルトムント",
+      "アウクスブルク"
+    ],
+    "league": "bundes",
+    "leagueName": "ブンデスリーガ",
+    "meta": "ブンデスリーガ 第13節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "_wW7QPm7CPo",
     "teams": [
       "ケルン",
@@ -8,6 +140,30 @@
     "league": "bundes",
     "leagueName": "ブンデスリーガ",
     "meta": "ブンデスリーガ 第13節",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "pmYAPN48KGU",
+    "teams": [
+      "ベティス",
+      "ラシン・サンタンデール"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "ラ・リーガ 第16節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "8meRMLriadk",
+    "teams": [
+      "マラガ",
+      "バルセロナ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "ラ・リーガ 第16節",
     "players": [],
     "hasPreview": false
   },
@@ -21,6 +177,78 @@
     "leagueName": "ラ・リーガ",
     "meta": "ラ・リーガ 第16節",
     "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "-QTU1XjdK4A",
+    "teams": [
+      "ニース",
+      "ランス"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "リーグアン 第14節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "6tMma1Oj-V0",
+    "teams": [
+      "アンジェ",
+      "ストラスブール"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "リーグアン 第14節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "qOQeFXeAgt0",
+    "teams": [
+      "ブレスト",
+      "トロワ"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "リーグアン 第14節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "lBIFZAO8L2g",
+    "teams": [
+      "パリ・サンジェルマン",
+      "パリFC"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "リーグアン 第14節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "5fZw_1kRiQM",
+    "teams": [
+      "マンチェスター・シティ",
+      "チェルシー"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第15節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "oTtAZRhtHyA",
+    "teams": [
+      "イプスウィッチ",
+      "ニューカッスル"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第15節",
+    "players": [],
     "hasPreview": false
   },
   {
@@ -33,7 +261,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第15節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "wBRvJ6SIRSc",
@@ -44,6 +272,30 @@
     "league": "other",
     "leagueName": "",
     "meta": "プレミアリーグ 第15節",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "qM83jS5_dTY",
+    "teams": [
+      "コモ",
+      "ボローニャ"
+    ],
+    "league": "seriea",
+    "leagueName": "セリエA",
+    "meta": "セリエA 第15節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "WJuAieKvEys",
+    "teams": [
+      "レッチェ",
+      "サッスオーロ"
+    ],
+    "league": "seriea",
+    "leagueName": "セリエA",
+    "meta": "セリエA 第15節",
     "players": [],
     "hasPreview": false
   },
@@ -57,7 +309,7 @@
     "leagueName": "セリエA",
     "meta": "セリエA 第15節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "OgE8O0woKZQ",
@@ -69,7 +321,7 @@
     "leagueName": "ブンデスリーガ",
     "meta": "ブンデスリーガ 第13節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "4ZEvNnG0XPk",
@@ -81,7 +333,7 @@
     "leagueName": "ラ・リーガ",
     "meta": "ラ・リーガ 第16節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "uTc18k-MM54",
@@ -93,7 +345,7 @@
     "leagueName": "リーグアン",
     "meta": "リーグアン 第14節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "Lmme2_eJ_3E",
@@ -105,7 +357,7 @@
     "leagueName": "セリエA",
     "meta": "セリエA 第15節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "kPiJXDr9rDg",
@@ -704,258 +956,6 @@
     "league": "other",
     "leagueName": "",
     "meta": "プレミアリーグ 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "LJY6ixiIabg",
-    "teams": [
-      "アストン・ヴィラ",
-      "クリスタル・パレス"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "ke7VfSchYDw",
-    "teams": [
-      "チェルシー",
-      "リバプール"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "qQY8vcUhyJM",
-    "teams": [
-      "ナポリ",
-      "レッチェ"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "MXda-ipvKKY",
-    "teams": [
-      "フロジノーネ",
-      "インテル"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "p0gVChJ5770",
-    "teams": [
-      "モンツァ",
-      "コモ"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bBx4ALTCsio",
-    "teams": [
-      "バイエルン",
-      "パーダーボルン"
-    ],
-    "league": "bundes",
-    "leagueName": "ブンデスリーガ",
-    "meta": "ブンデスリーガ 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "SXHRuxZWrAM",
-    "teams": [
-      "アラベス",
-      "エスパニョール"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "ラ・リーガ 第15節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "yWpV8mzmuio",
-    "teams": [
-      "トゥールーズ",
-      "パリ・サンジェルマン"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "リーグアン 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "7DYg8H_zxyU",
-    "teams": [
-      "ボローニャ",
-      "ローマ"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "VEYulQsLTTM",
-    "teams": [
-      "トッテナム",
-      "フラム"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "9LONBGAxy4c",
-    "teams": [
-      "バルセロナ",
-      "アトレティコ・マドリード"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "ラ・リーガ 第23節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "VgTCa9rU8t0",
-    "teams": [
-      "レアル・ソシエダ",
-      "レアル・マドリード"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "ラ・リーガ 第23節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "ebM0BnyKnJ4",
-    "teams": [
-      "アストン・ヴィラ",
-      "エバートン"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "1bSmoy0Rhqs",
-    "teams": [
-      "ブレントフォード",
-      "アーセナル"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "DNV_tQSSS_8",
-    "teams": [
-      "ニューカッスル",
-      "マンチェスター・ユナイテッド"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "FyQM7uqAkqQ",
-    "teams": [
-      "ボーンマス",
-      "ブライトン"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "umA0CEcMtWM",
-    "teams": [
-      "リバプール",
-      "サンダーランド"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "fT7GUTNOjZI",
-    "teams": [
-      "ハル・シティ",
-      "ノッティンガム・フォレスト"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "hWB7p-151EQ",
-    "teams": [
-      "チェルシー",
-      "クリスタル・パレス"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "r2IpjFrdmjU",
-    "teams": [
-      "マンチェスター・シティ",
-      "リーズ"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "XStqDzdJLN8",
-    "teams": [
-      "コベントリー",
-      "イプスウィッチ"
-    ],
-    "league": "other",
-    "leagueName": "",
-    "meta": "プレミアリーグ 第13節",
     "players": [],
     "hasPreview": true
   },
@@ -5048,7 +5048,7 @@
     "leagueName": "ベルギー・プロリーグ",
     "meta": "第12節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "belgium-2526-md12-genk-la-louviere",
@@ -5099,6 +5099,18 @@
     "hasPreview": true
   },
   {
+    "id": "belgium-2526-md14-club-brugge-westerlo",
+    "teams": [
+      "クルブ・ブルッヘ",
+      "ウェステルロー"
+    ],
+    "league": "belgium",
+    "leagueName": "ベルギー・プロリーグ",
+    "meta": "第14節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "belgium-2526-md14-genk-oh-leuven",
     "teams": [
       "ヘンク",
@@ -5108,7 +5120,7 @@
     "leagueName": "ベルギー・プロリーグ",
     "meta": "第14節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "bl-2526-md1-bayern-leipzig",
@@ -19943,6 +19955,18 @@
     "hasPreview": true
   },
   {
+    "id": "j1-2526-md19-fukuoka-fc-tokyo",
+    "teams": [
+      "アビスパ福岡",
+      "FC東京"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "j1-2526-md19-gamba-osaka-tokyo-verdy",
     "teams": [
       "ガンバ大阪",
@@ -19952,13 +19976,73 @@
     "leagueName": "J1リーグ",
     "meta": "第19節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
+  },
+  {
+    "id": "j1-2526-md19-hiroshima-kashima",
+    "teams": [
+      "サンフレッチェ広島",
+      "鹿島アントラーズ"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
   },
   {
     "id": "j1-2526-md19-cerezo-osaka-machida",
     "teams": [
       "セレッソ大阪",
       "FC町田ゼルビア"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "j1-2526-md19-okayama-kashiwa",
+    "teams": [
+      "ファジアーノ岡山",
+      "柏レイソル"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "j1-2526-md19-urawa-kawasaki",
+    "teams": [
+      "浦和レッズ",
+      "川崎フロンターレ"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "j1-2526-md19-yokohama-fm-nagasaki",
+    "teams": [
+      "横浜F・マリノス",
+      "V・ファーレン長崎"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "j1-2526-md19-kyoto-sanga-chiba",
+    "teams": [
+      "京都サンガF.C.",
+      "ジェフユナイテッド千葉"
     ],
     "league": "j1",
     "leagueName": "J1リーグ",
@@ -19977,6 +20061,18 @@
     "meta": "第19節 / 2026-27",
     "players": [],
     "hasPreview": true
+  },
+  {
+    "id": "j1-2526-md19-nagoya-mito",
+    "teams": [
+      "名古屋グランパス",
+      "水戸ホーリーホック"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": false
   },
   {
     "id": "j2-2526-md5-iwata-toyama",
@@ -21987,6 +22083,42 @@
     "teams": [
       "サガン鳥栖",
       "横浜FC"
+    ],
+    "league": "j2",
+    "leagueName": "J2リーグ",
+    "meta": "第22節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "j2-2526-md22-iwata-niigata",
+    "teams": [
+      "ジュビロ磐田",
+      "アルビレックス新潟"
+    ],
+    "league": "j2",
+    "leagueName": "J2リーグ",
+    "meta": "第22節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "j2-2526-md22-yamagata-hachinohe",
+    "teams": [
+      "モンテディオ山形",
+      "ヴァンラーレ八戸"
+    ],
+    "league": "j2",
+    "leagueName": "J2リーグ",
+    "meta": "第22節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "j2-2526-md22-shonan-imabari",
+    "teams": [
+      "湘南ベルマーレ",
+      "FC今治"
     ],
     "league": "j2",
     "leagueName": "J2リーグ",
