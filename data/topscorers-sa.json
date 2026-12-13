@@ -2,16 +2,16 @@
   "code": "sa",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "scorers": [
     {
       "rank": 1,
       "name": "Donyell Malen",
       "team": "ローマ",
-      "goals": 13,
+      "goals": 14,
       "assists": 3,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "Netherlands"
     },
     {
@@ -41,7 +41,7 @@
       "goals": 9,
       "assists": 3,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "France"
     },
     {
@@ -51,7 +51,7 @@
       "goals": 8,
       "assists": 1,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Italy"
     },
     {
@@ -76,16 +76,36 @@
     },
     {
       "rank": 8,
+      "name": "Lautaro Martínez",
+      "team": "インテル",
+      "goals": 7,
+      "assists": 3,
+      "pens": null,
+      "apps": 10,
+      "nat": "Argentina"
+    },
+    {
+      "rank": 9,
+      "name": "Tijjani Noslin",
+      "team": "ラツィオ",
+      "goals": 7,
+      "assists": 5,
+      "pens": null,
+      "apps": 15,
+      "nat": "Netherlands"
+    },
+    {
+      "rank": 10,
       "name": "Alphadjo Cisse",
       "team": "ミラン",
       "goals": 6,
       "assists": null,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Italy"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "name": "Adrien Rabiot",
       "team": "ミラン",
       "goals": 6,
@@ -95,7 +115,17 @@
       "nat": "France"
     },
     {
-      "rank": 10,
+      "rank": 12,
+      "name": "Che Adams",
+      "team": "トリノ",
+      "goals": 6,
+      "assists": null,
+      "pens": null,
+      "apps": 13,
+      "nat": "Scotland"
+    },
+    {
+      "rank": 13,
       "name": "Milutin Osmajić",
       "team": "ジェノア",
       "goals": 6,
@@ -105,54 +135,24 @@
       "nat": "Montenegro"
     },
     {
-      "rank": 11,
+      "rank": 14,
       "name": "Mateo Pellegrino",
       "team": "フィオレンティーナ",
       "goals": 6,
       "assists": null,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Argentina"
-    },
-    {
-      "rank": 12,
-      "name": "Tijjani Noslin",
-      "team": "ラツィオ",
-      "goals": 6,
-      "assists": 5,
-      "pens": null,
-      "apps": 14,
-      "nat": "Netherlands"
-    },
-    {
-      "rank": 13,
-      "name": "Che Adams",
-      "team": "トリノ",
-      "goals": 5,
-      "assists": null,
-      "pens": null,
-      "apps": 12,
-      "nat": "Scotland"
-    },
-    {
-      "rank": 14,
-      "name": "Davide Frattesi",
-      "team": "ラツィオ",
-      "goals": 5,
-      "assists": null,
-      "pens": null,
-      "apps": 14,
-      "nat": "Italy"
     },
     {
       "rank": 15,
-      "name": "Matias Soule",
-      "team": "ローマ",
-      "goals": 5,
-      "assists": 3,
+      "name": "Christian Pulisic",
+      "team": "ミラン",
+      "goals": 6,
+      "assists": 1,
       "pens": null,
-      "apps": 14,
-      "nat": "Argentina"
+      "apps": 15,
+      "nat": "USA"
     }
   ]
 }

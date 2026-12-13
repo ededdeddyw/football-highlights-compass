@@ -1661,8 +1661,8 @@
       "away": "セビージャ",
       "homeSlug": "elche",
       "awaySlug": "sevilla-fc",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "4ZEvNnG0XPk"
     },
     {
@@ -1685,7 +1685,7 @@
       "awaySlug": "rayo-vallecano",
       "finished": true,
       "score": "2-0",
-      "videoId": ""
+      "videoId": "2uSy7GLnBSg"
     },
     {
       "matchday": 16,
@@ -1705,8 +1705,8 @@
       "away": "ラシン・サンタンデール",
       "homeSlug": "real-betis",
       "awaySlug": "santander",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "pmYAPN48KGU"
     },
     {
@@ -1716,8 +1716,8 @@
       "away": "バレンシア",
       "homeSlug": "atleti",
       "awaySlug": "valencia",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-2",
       "videoId": "rtgitoUtxcI"
     },
     {
@@ -1727,8 +1727,8 @@
       "away": "アスレティック・ビルバオ",
       "homeSlug": "deportivo",
       "awaySlug": "athletic",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": ""
     },
     {
@@ -1738,9 +1738,9 @@
       "away": "ヘタフェ",
       "homeSlug": "real-sociedad",
       "awaySlug": "getafe",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "2-0",
+      "videoId": "PXBq5g0HHJg"
     },
     {
       "matchday": 16,

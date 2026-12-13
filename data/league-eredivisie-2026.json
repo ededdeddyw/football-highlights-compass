@@ -1518,8 +1518,8 @@
       "away": "エクセルシオール",
       "homeSlug": "zwolle",
       "awaySlug": "excelsior",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-2",
       "videoId": ""
     },
     {
@@ -1529,8 +1529,8 @@
       "away": "テルスター",
       "homeSlug": "psv",
       "awaySlug": "telstar",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-1",
       "videoId": "kZHvFunuqTk"
     },
     {
@@ -1540,8 +1540,8 @@
       "away": "フェイエノールト",
       "homeSlug": "groningen",
       "awaySlug": "feyenoord",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "6-5",
       "videoId": ""
     },
     {
@@ -1551,8 +1551,8 @@
       "away": "ADOデンハーグ",
       "homeSlug": "willem-ii",
       "awaySlug": "den-haag",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": ""
     },
     {
@@ -1562,8 +1562,8 @@
       "away": "NECナイメヘン",
       "homeSlug": "az",
       "awaySlug": "nec",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-1",
       "videoId": ""
     },
     {
@@ -1573,8 +1573,8 @@
       "away": "カンブール",
       "homeSlug": "ajax",
       "awaySlug": "cambuur",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": ""
     },
     {

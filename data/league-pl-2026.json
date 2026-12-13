@@ -1595,8 +1595,8 @@
       "away": "ノッティンガム・フォレスト",
       "homeSlug": "sunderland",
       "awaySlug": "nottingham",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-2",
       "videoId": "aZPULU9hVDE"
     },
     {
@@ -1606,8 +1606,8 @@
       "away": "エバートン",
       "homeSlug": "brighton-hove",
       "awaySlug": "everton",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "P_j_jgwk_iw"
     },
     {
@@ -1617,8 +1617,8 @@
       "away": "ボーンマス",
       "homeSlug": "arsenal",
       "awaySlug": "bournemouth",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-1",
       "videoId": "k-LCyXdeMvQ"
     },
     {
@@ -1628,8 +1628,8 @@
       "away": "アストン・ヴィラ",
       "homeSlug": "coventry-city",
       "awaySlug": "aston-villa",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-6",
       "videoId": ""
     },
     {
@@ -1639,8 +1639,8 @@
       "away": "マンチェスター・ユナイテッド",
       "homeSlug": "crystal-palace",
       "awaySlug": "man-united",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": ""
     },
     {

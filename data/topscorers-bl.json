@@ -2,7 +2,7 @@
   "code": "bl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "scorers": [
     {
       "rank": 1,
@@ -11,7 +11,7 @@
       "goals": 13,
       "assists": 2,
       "pens": 2,
-      "apps": 12,
+      "apps": 13,
       "nat": "Czech Republic"
     },
     {
@@ -21,7 +21,7 @@
       "goals": 11,
       "assists": 1,
       "pens": 3,
-      "apps": 12,
+      "apps": 13,
       "nat": "Germany"
     },
     {
@@ -36,16 +36,26 @@
     },
     {
       "rank": 4,
+      "name": "Igor Matanovic",
+      "team": "フライブルク",
+      "goals": 8,
+      "assists": 1,
+      "pens": null,
+      "apps": 13,
+      "nat": "Croatia"
+    },
+    {
+      "rank": 5,
       "name": "Phillip Tietz",
       "team": "マインツ",
       "goals": 8,
       "assists": null,
       "pens": null,
-      "apps": 12,
+      "apps": 13,
       "nat": "Germany"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Michael Olise",
       "team": "バイエルン",
       "goals": 7,
@@ -55,7 +65,7 @@
       "nat": "France"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Michael Gregoritsch",
       "team": "アウクスブルク",
       "goals": 7,
@@ -65,7 +75,7 @@
       "nat": "Austria"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Felix Kalu Nmecha",
       "team": "ドルトムント",
       "goals": 7,
@@ -75,7 +85,7 @@
       "nat": "Germany"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Said El Mala",
       "team": "ケルン",
       "goals": 6,
@@ -85,17 +95,17 @@
       "nat": "Germany"
     },
     {
-      "rank": 9,
-      "name": "Igor Matanovic",
+      "rank": 10,
+      "name": "Yuito Suzuki",
       "team": "フライブルク",
       "goals": 6,
-      "assists": 1,
+      "assists": null,
       "pens": null,
       "apps": 12,
-      "nat": "Croatia"
+      "nat": "Japan"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Jonathan Burkardt",
       "team": "フランクフルト",
       "goals": 6,
@@ -105,7 +115,7 @@
       "nat": "Germany"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Christopher Nkunku",
       "team": "ライプツィヒ",
       "goals": 6,
@@ -115,7 +125,7 @@
       "nat": "France"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Romulo Cruz",
       "team": "ライプツィヒ",
       "goals": 6,
@@ -125,7 +135,7 @@
       "nat": "Brazil"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Antonio Nusa",
       "team": "ライプツィヒ",
       "goals": 5,
@@ -135,7 +145,7 @@
       "nat": "Norway"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Sehrou Guirassy",
       "team": "ドルトムント",
       "goals": 5,
@@ -143,16 +153,6 @@
       "pens": null,
       "apps": 11,
       "nat": "Guinea"
-    },
-    {
-      "rank": 15,
-      "name": "Yuito Suzuki",
-      "team": "フライブルク",
-      "goals": 5,
-      "assists": null,
-      "pens": null,
-      "apps": 11,
-      "nat": "Japan"
     }
   ]
 }

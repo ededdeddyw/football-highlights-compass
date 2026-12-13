@@ -1298,8 +1298,8 @@
       "away": "トゥールーズ",
       "homeSlug": "auxerre",
       "awaySlug": "toulouse",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "uTc18k-MM54"
     },
     {
@@ -1331,8 +1331,8 @@
       "away": "ストラスブール",
       "homeSlug": "angers-sco",
       "awaySlug": "strasbourg",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-0",
       "videoId": "6tMma1Oj-V0"
     },
     {
@@ -1342,8 +1342,8 @@
       "away": "トロワ",
       "homeSlug": "brest",
       "awaySlug": "troyes",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-1",
       "videoId": "qOQeFXeAgt0"
     },
     {
@@ -1364,8 +1364,8 @@
       "away": "リール",
       "homeSlug": "lorient",
       "awaySlug": "lille",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": "b7eeXRlpGnQ"
     },
     {
@@ -1375,8 +1375,8 @@
       "away": "モナコ",
       "homeSlug": "stade-rennais",
       "awaySlug": "monaco",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-2",
       "videoId": ""
     },
     {
