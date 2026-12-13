@@ -1404,6 +1404,17 @@
     {
       "matchday": 19,
       "dateUTC": "",
+      "home": "アビスパ福岡",
+      "away": "FC東京",
+      "homeSlug": "fukuoka",
+      "awaySlug": "fc-tokyo",
+      "finished": true,
+      "score": "",
+      "videoId": "3UgvNUUv0Hk"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
       "home": "ガンバ大阪",
       "away": "東京ヴェルディ",
       "homeSlug": "gamba-osaka",
@@ -1411,6 +1422,17 @@
       "finished": true,
       "score": "",
       "videoId": "HXLjUIprRyk"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
+      "home": "サンフレッチェ広島",
+      "away": "鹿島アントラーズ",
+      "homeSlug": "hiroshima",
+      "awaySlug": "kashima",
+      "finished": true,
+      "score": "",
+      "videoId": "NJkQxTeDxSg"
     },
     {
       "matchday": 19,
@@ -1426,6 +1448,50 @@
     {
       "matchday": 19,
       "dateUTC": "",
+      "home": "ファジアーノ岡山",
+      "away": "柏レイソル",
+      "homeSlug": "okayama",
+      "awaySlug": "kashiwa",
+      "finished": true,
+      "score": "",
+      "videoId": "5RNAlCaQPmQ"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
+      "home": "浦和レッズ",
+      "away": "川崎フロンターレ",
+      "homeSlug": "urawa",
+      "awaySlug": "kawasaki",
+      "finished": true,
+      "score": "",
+      "videoId": "BNxNVK7Eurw"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
+      "home": "横浜F・マリノス",
+      "away": "V・ファーレン長崎",
+      "homeSlug": "yokohama-fm",
+      "awaySlug": "nagasaki",
+      "finished": true,
+      "score": "",
+      "videoId": "n_n3Me4Gokc"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
+      "home": "京都サンガF.C.",
+      "away": "ジェフユナイテッド千葉",
+      "homeSlug": "kyoto-sanga",
+      "awaySlug": "chiba",
+      "finished": true,
+      "score": "",
+      "videoId": "q8NEhYQh3Ow"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
       "home": "清水エスパルス",
       "away": "ヴィッセル神戸",
       "homeSlug": "shimizu",
@@ -1433,6 +1499,17 @@
       "finished": true,
       "score": "",
       "videoId": "iYJR6fINzug"
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "",
+      "home": "名古屋グランパス",
+      "away": "水戸ホーリーホック",
+      "homeSlug": "nagoya",
+      "awaySlug": "mito",
+      "finished": true,
+      "score": "",
+      "videoId": "oleBYo1af3s"
     }
   ]
 }

@@ -315,6 +315,17 @@
     {
       "matchday": 14,
       "dateUTC": "",
+      "home": "クルブ・ブルッヘ",
+      "away": "ウェステルロー",
+      "homeSlug": "club-brugge",
+      "awaySlug": "westerlo",
+      "finished": true,
+      "score": "",
+      "videoId": "j0ZWTgDS3RE"
+    },
+    {
+      "matchday": 14,
+      "dateUTC": "",
       "home": "ヘンク",
       "away": "ルーヴェン",
       "homeSlug": "genk",

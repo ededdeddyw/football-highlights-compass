@@ -1855,6 +1855,39 @@
     {
       "matchday": 22,
       "dateUTC": "",
+      "home": "ジュビロ磐田",
+      "away": "アルビレックス新潟",
+      "homeSlug": "iwata",
+      "awaySlug": "niigata",
+      "finished": true,
+      "score": "",
+      "videoId": "teVWUVrGAN8"
+    },
+    {
+      "matchday": 22,
+      "dateUTC": "",
+      "home": "モンテディオ山形",
+      "away": "ヴァンラーレ八戸",
+      "homeSlug": "yamagata",
+      "awaySlug": "hachinohe",
+      "finished": true,
+      "score": "",
+      "videoId": "qrC151lVC-4"
+    },
+    {
+      "matchday": 22,
+      "dateUTC": "",
+      "home": "湘南ベルマーレ",
+      "away": "FC今治",
+      "homeSlug": "shonan",
+      "awaySlug": "imabari",
+      "finished": true,
+      "score": "",
+      "videoId": "HyYLJx_S8vk"
+    },
+    {
+      "matchday": 22,
+      "dateUTC": "",
       "home": "大分トリニータ",
       "away": "テゲバジャーロ宮崎",
       "homeSlug": "oita",
