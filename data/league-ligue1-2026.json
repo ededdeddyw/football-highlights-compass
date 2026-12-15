@@ -1386,8 +1386,8 @@
       "away": "マルセイユ",
       "homeSlug": "olympique-lyon",
       "awaySlug": "marseille",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": "rKkxtwWqkIo"
     },
     {

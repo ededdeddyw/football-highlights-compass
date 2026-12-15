@@ -2,7 +2,7 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "scorers": [
     {
       "rank": 1,
@@ -56,6 +56,16 @@
     },
     {
       "rank": 6,
+      "name": "Oliver McBurnie",
+      "team": "ハル・シティ",
+      "goals": 7,
+      "assists": 3,
+      "pens": 3,
+      "apps": 14,
+      "nat": "Scotland"
+    },
+    {
+      "rank": 7,
       "name": "Marcus Tavernier",
       "team": "ボーンマス",
       "goals": 6,
@@ -65,7 +75,7 @@
       "nat": "England"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Morgan Rogers",
       "team": "チェルシー",
       "goals": 6,
@@ -75,7 +85,7 @@
       "nat": "England"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Harvey Barnes",
       "team": "ニューカッスル",
       "goals": 6,
@@ -85,7 +95,7 @@
       "nat": "England"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Alysson",
       "team": "アストン・ヴィラ",
       "goals": 6,
@@ -95,7 +105,7 @@
       "nat": "Brazil"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Evanilson",
       "team": "ボーンマス",
       "goals": 6,
@@ -103,16 +113,6 @@
       "pens": null,
       "apps": 15,
       "nat": "Brazil"
-    },
-    {
-      "rank": 11,
-      "name": "Oliver McBurnie",
-      "team": "ハル・シティ",
-      "goals": 6,
-      "assists": 3,
-      "pens": 2,
-      "apps": 13,
-      "nat": "Scotland"
     },
     {
       "rank": 12,

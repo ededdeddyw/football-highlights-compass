@@ -1628,8 +1628,8 @@
       "away": "ミラン",
       "homeSlug": "napoli",
       "awaySlug": "milan",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "9RQXQMZ02r4"
     },
     {

@@ -1729,7 +1729,7 @@
       "awaySlug": "athletic",
       "finished": true,
       "score": "1-1",
-      "videoId": ""
+      "videoId": "K3Mgvzhjaqg"
     },
     {
       "matchday": 16,
@@ -1749,8 +1749,8 @@
       "away": "オサスナ",
       "homeSlug": "real-madrid",
       "awaySlug": "osasuna",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "5-0",
       "videoId": "u3OH0LhcaP4"
     },
     {
@@ -1760,9 +1760,9 @@
       "away": "セルタ",
       "homeSlug": "espanyol",
       "awaySlug": "celta",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "1-1",
+      "videoId": "juKx5iKW-Hg"
     },
     {
       "matchday": 17,

@@ -2,7 +2,7 @@
   "code": "sa",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "scorers": [
     {
       "rank": 1,
@@ -21,17 +21,17 @@
       "goals": 12,
       "assists": 1,
       "pens": 3,
-      "apps": 13,
+      "apps": 14,
       "nat": "Portugal"
     },
     {
       "rank": 3,
       "name": "Nikola Krstović",
       "team": "アタランタ",
-      "goals": 9,
+      "goals": 10,
       "assists": 2,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Montenegro"
     },
     {
@@ -131,7 +131,7 @@
       "goals": 6,
       "assists": 1,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "Montenegro"
     },
     {

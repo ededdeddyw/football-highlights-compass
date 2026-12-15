@@ -2,7 +2,7 @@
   "code": "laliga",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "scorers": [
     {
       "rank": 1,
@@ -69,9 +69,9 @@
       "name": "Roberto Fernández",
       "team": "エスパニョール",
       "goals": 8,
-      "assists": null,
+      "assists": 1,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "Spain"
     },
     {

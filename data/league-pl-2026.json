@@ -1650,8 +1650,8 @@
       "away": "トッテナム",
       "homeSlug": "hull-city",
       "awaySlug": "tottenham",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": ""
     },
     {
