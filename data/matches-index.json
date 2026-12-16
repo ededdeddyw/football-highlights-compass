@@ -28943,58 +28943,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md19-athletic-villarreal",
-    "teams": [
-      "アスレティック・ビルバオ",
-      "ビジャレアル"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
     "id": "laliga-2526-md19-elche-getafe",
     "teams": [
       "エルチェ",
       "ヘタフェ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md19-real-madrid-levante",
-    "teams": [
-      "レアル・マドリード",
-      "レバンテ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md19-osasuna-barca",
-    "teams": [
-      "オサスナ",
-      "バルセロナ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md19-deportivo-rayo-vallecano",
-    "teams": [
-      "デポルティボ",
-      "ラーヨ・バジェカーノ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -29015,10 +28967,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md19-alaves-real-sociedad",
+    "id": "laliga-2526-md19-deportivo-rayo-vallecano",
     "teams": [
-      "アラベス",
-      "レアル・ソシエダ"
+      "デポルティボ",
+      "ラーヨ・バジェカーノ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -29027,10 +28979,34 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md19-sevilla-fc-celta",
+    "id": "laliga-2526-md19-valencia-malaga",
     "teams": [
-      "セビージャ",
-      "セルタ"
+      "バレンシア",
+      "マラガ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md19-real-madrid-levante",
+    "teams": [
+      "レアル・マドリード",
+      "レバンテ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md19-alaves-real-sociedad",
+    "teams": [
+      "アラベス",
+      "レアル・ソシエダ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -29051,10 +29027,34 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md19-valencia-malaga",
+    "id": "laliga-2526-md19-athletic-villarreal",
     "teams": [
-      "バレンシア",
-      "マラガ"
+      "アスレティック・ビルバオ",
+      "ビジャレアル"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md19-osasuna-barca",
+    "teams": [
+      "オサスナ",
+      "バルセロナ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md19-sevilla-fc-celta",
+    "teams": [
+      "セビージャ",
+      "セルタ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -56459,106 +56459,10 @@
     "hasPreview": false
   },
   {
-    "id": "sa-2526-md20-milan-torino",
-    "teams": [
-      "ミラン",
-      "トリノ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
     "id": "sa-2526-md20-parma-inter",
     "teams": [
       "パルマ",
       "インテル"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md20-juventus-genoa",
-    "teams": [
-      "ユベントス",
-      "ジェノア"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md20-lecce-udinese",
-    "teams": [
-      "レッチェ",
-      "ウディネーゼ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md20-cagliari-como-1907",
-    "teams": [
-      "カリアリ",
-      "コモ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md20-sassuolo-monza",
-    "teams": [
-      "サッスオーロ",
-      "モンツァ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md20-napoli-fiorentina",
-    "teams": [
-      "ナポリ",
-      "フィオレンティーナ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md20-lazio-bologna",
-    "teams": [
-      "ラツィオ",
-      "ボローニャ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md20-venezia-fc-frosinone",
-    "teams": [
-      "ヴェネツィア",
-      "フロジノーネ"
     ],
     "league": "sa",
     "leagueName": "セリエA",
@@ -56579,74 +56483,98 @@
     "hasPreview": false
   },
   {
-    "id": "sa-2526-md21-lecce-torino",
+    "id": "sa-2526-md20-cagliari-como-1907",
+    "teams": [
+      "カリアリ",
+      "コモ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md20-lazio-bologna",
+    "teams": [
+      "ラツィオ",
+      "ボローニャ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md20-napoli-fiorentina",
+    "teams": [
+      "ナポリ",
+      "フィオレンティーナ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md20-lecce-udinese",
     "teams": [
       "レッチェ",
-      "トリノ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第21節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md21-juventus-cagliari",
-    "teams": [
-      "ユベントス",
-      "カリアリ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第21節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md21-inter-venezia-fc",
-    "teams": [
-      "インテル",
-      "ヴェネツィア"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第21節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md21-fiorentina-sassuolo",
-    "teams": [
-      "フィオレンティーナ",
-      "サッスオーロ"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第21節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md21-frosinone-milan",
-    "teams": [
-      "フロジノーネ",
-      "ミラン"
-    ],
-    "league": "sa",
-    "leagueName": "セリエA",
-    "meta": "第21節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "sa-2526-md21-roma-udinese",
-    "teams": [
-      "ローマ",
       "ウディネーゼ"
     ],
     "league": "sa",
     "leagueName": "セリエA",
-    "meta": "第21節 / 2026-27",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md20-sassuolo-monza",
+    "teams": [
+      "サッスオーロ",
+      "モンツァ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md20-milan-torino",
+    "teams": [
+      "ミラン",
+      "トリノ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md20-juventus-genoa",
+    "teams": [
+      "ユベントス",
+      "ジェノア"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md20-venezia-fc-frosinone",
+    "teams": [
+      "ヴェネツィア",
+      "フロジノーネ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第20節 / 2026-27",
     "players": [],
     "hasPreview": false
   },
@@ -56655,6 +56583,18 @@
     "teams": [
       "ボローニャ",
       "アタランタ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第21節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md21-lecce-torino",
+    "teams": [
+      "レッチェ",
+      "トリノ"
     ],
     "league": "sa",
     "leagueName": "セリエA",
@@ -56675,10 +56615,70 @@
     "hasPreview": false
   },
   {
+    "id": "sa-2526-md21-inter-venezia-fc",
+    "teams": [
+      "インテル",
+      "ヴェネツィア"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第21節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md21-roma-udinese",
+    "teams": [
+      "ローマ",
+      "ウディネーゼ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第21節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md21-fiorentina-sassuolo",
+    "teams": [
+      "フィオレンティーナ",
+      "サッスオーロ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第21節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "sa-2526-md21-como-1907-napoli",
     "teams": [
       "コモ",
       "ナポリ"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第21節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md21-frosinone-milan",
+    "teams": [
+      "フロジノーネ",
+      "ミラン"
+    ],
+    "league": "sa",
+    "leagueName": "セリエA",
+    "meta": "第21節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "sa-2526-md21-juventus-cagliari",
+    "teams": [
+      "ユベントス",
+      "カリアリ"
     ],
     "league": "sa",
     "leagueName": "セリエA",
