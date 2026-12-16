@@ -9,7 +9,7 @@
     "leagueName": "ラ・リーガ",
     "meta": "ラ・リーガ 第16節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "WEMclzYUDJs",
@@ -21,7 +21,19 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第15節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
+  },
+  {
+    "id": "irTuvFKMtnk",
+    "teams": [
+      "ユベントス",
+      "モンツァ"
+    ],
+    "league": "seriea",
+    "leagueName": "セリエA",
+    "meta": "セリエA 第15節",
+    "players": [],
+    "hasPreview": true
   },
   {
     "id": "_mwXVAqSdGQ",
@@ -940,18 +952,6 @@
     "teams": [
       "ライプツィヒ",
       "マインツ"
-    ],
-    "league": "bundes",
-    "leagueName": "ブンデスリーガ",
-    "meta": "ブンデスリーガ 第12節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "rWlWhgSneTs",
-    "teams": [
-      "レバークーゼン",
-      "ボルシアMG"
     ],
     "league": "bundes",
     "leagueName": "ブンデスリーガ",
@@ -19691,6 +19691,18 @@
     "hasPreview": true
   },
   {
+    "id": "j1-2526-md16-gamba-osaka-kashiwa",
+    "teams": [
+      "ガンバ大阪",
+      "柏レイソル"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第16節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "j1-2526-md16-chiba-nagoya",
     "teams": [
       "ジェフユナイテッド千葉",
@@ -19725,6 +19737,18 @@
     "meta": "第16節 / 2026-27",
     "players": [],
     "hasPreview": true
+  },
+  {
+    "id": "j1-2526-md16-kashima-machida",
+    "teams": [
+      "鹿島アントラーズ",
+      "FC町田ゼルビア"
+    ],
+    "league": "j1",
+    "leagueName": "J1リーグ",
+    "meta": "第16節 / 2026-27",
+    "players": [],
+    "hasPreview": false
   },
   {
     "id": "j1-2526-md16-mito-tokyo-verdy",
@@ -39944,7 +39968,7 @@
     "leagueName": "UEFAネーションズリーグ",
     "meta": "第5節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nations-2526-md5-england-croatia",
@@ -40148,7 +40172,7 @@
     "leagueName": "UEFAネーションズリーグ",
     "meta": "第5節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nations-2526-md5-montenegro-latvia",
