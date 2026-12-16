@@ -1140,6 +1140,17 @@
     {
       "matchday": 16,
       "dateUTC": "",
+      "home": "ガンバ大阪",
+      "away": "柏レイソル",
+      "homeSlug": "gamba-osaka",
+      "awaySlug": "kashiwa",
+      "finished": true,
+      "score": "",
+      "videoId": "tClIGFPpOeU"
+    },
+    {
+      "matchday": 16,
+      "dateUTC": "",
       "home": "ジェフユナイテッド千葉",
       "away": "名古屋グランパス",
       "homeSlug": "chiba",
@@ -1169,6 +1180,17 @@
       "finished": true,
       "score": "",
       "videoId": "NAhsEVwKfmk"
+    },
+    {
+      "matchday": 16,
+      "dateUTC": "",
+      "home": "鹿島アントラーズ",
+      "away": "FC町田ゼルビア",
+      "homeSlug": "kashima",
+      "awaySlug": "machida",
+      "finished": true,
+      "score": "",
+      "videoId": "6sHdtei3Uyo"
     },
     {
       "matchday": 16,
