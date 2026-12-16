@@ -84,6 +84,17 @@
     {
       "matchday": null,
       "dateUTC": "",
+      "home": "マンチェスター・シティ",
+      "away": "ブラッドフォード",
+      "homeSlug": "manchester-city",
+      "awaySlug": "x-ブラッドフォート",
+      "finished": true,
+      "score": "",
+      "videoId": "eUi_l9_0x24"
+    },
+    {
+      "matchday": null,
+      "dateUTC": "",
       "home": "マンチェスター・ユナイテッド",
       "away": "ブライトン",
       "homeSlug": "manchester-united",
