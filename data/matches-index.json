@@ -45,7 +45,7 @@
     "leagueName": "セリエA",
     "meta": "セリエA 第15節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "Aw18JRIHk30",
@@ -12491,6 +12491,18 @@
     "hasPreview": true
   },
   {
+    "id": "carabao-2526-crystal-palace-sunderland",
+    "teams": [
+      "クリスタル・パレス",
+      "サンダーランド"
+    ],
+    "league": "carabao",
+    "leagueName": "EFLカップ（カラバオ）",
+    "meta": "2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "carabao-2526-coventry-city-aston-villa",
     "teams": [
       "コヴェントリー",
@@ -12603,6 +12615,18 @@
     "teams": [
       "リヴァプール",
       "チェルシー"
+    ],
+    "league": "carabao",
+    "leagueName": "EFLカップ（カラバオ）",
+    "meta": "2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "carabao-2526-liverpool-bournemouth",
+    "teams": [
+      "リヴァプール",
+      "ボーンマス"
     ],
     "league": "carabao",
     "leagueName": "EFLカップ（カラバオ）",
@@ -19748,7 +19772,7 @@
     "leagueName": "J1リーグ",
     "meta": "第16節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "j1-2526-md16-mito-tokyo-verdy",
@@ -40508,7 +40532,7 @@
     "leagueName": "UEFAネーションズリーグ",
     "meta": "第6節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nations-2526-md6-latvia-armenia",
