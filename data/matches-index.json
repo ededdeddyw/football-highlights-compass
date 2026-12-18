@@ -12539,6 +12539,18 @@
     "hasPreview": true
   },
   {
+    "id": "carabao-2526-x-フリートウッド-x-エヴァートン",
+    "teams": [
+      "フリートウッド",
+      "エヴァートン"
+    ],
+    "league": "carabao",
+    "leagueName": "EFLカップ（カラバオ）",
+    "meta": "2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "carabao-2526-bournemouth-aston-villa",
     "teams": [
       "ボーンマス",
@@ -14517,6 +14529,42 @@
     "meta": "第5節 / 2026-27",
     "players": [],
     "hasPreview": true
+  },
+  {
+    "id": "conference-2526-md6-x-カウノジャルギリ-freiburg",
+    "teams": [
+      "カウノ・ジャルギリス",
+      "フライブルク"
+    ],
+    "league": "conference",
+    "leagueName": "UEFAカンファレンスリーグ",
+    "meta": "第6節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "conference-2526-md6-x-パナシナイコス-brighton-and-hove-albion",
+    "teams": [
+      "パナシナイコス",
+      "ブライトン"
+    ],
+    "league": "conference",
+    "leagueName": "UEFAカンファレンスリーグ",
+    "meta": "第6節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "conference-2526-md6-as-monaco-x-リンカーンレッドイ",
+    "teams": [
+      "モナコ",
+      "リンカーン・レッド・インプス"
+    ],
+    "league": "conference",
+    "leagueName": "UEFAカンファレンスリーグ",
+    "meta": "第6節 / 2026-27",
+    "players": [],
+    "hasPreview": false
   },
   {
     "id": "el-2526-md1-anderlecht-olympique-lyonnais",
@@ -40268,7 +40316,7 @@
     "leagueName": "UEFAネーションズリーグ",
     "meta": "第6節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nations-2526-md6-ireland-kosovo",
