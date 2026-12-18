@@ -146,6 +146,39 @@
       "finished": true,
       "score": "",
       "videoId": "Rm-spDQ6Yo8"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "カウノ・ジャルギリス",
+      "away": "フライブルク",
+      "homeSlug": "x-カウノジャルギリ",
+      "awaySlug": "freiburg",
+      "finished": true,
+      "score": "",
+      "videoId": "g3pctK7ym_o"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "パナシナイコス",
+      "away": "ブライトン",
+      "homeSlug": "x-パナシナイコス",
+      "awaySlug": "brighton-and-hove-albion",
+      "finished": true,
+      "score": "",
+      "videoId": "BkxZpM5Ft5w"
+    },
+    {
+      "matchday": 6,
+      "dateUTC": "",
+      "home": "モナコ",
+      "away": "リンカーン・レッド・インプス",
+      "homeSlug": "as-monaco",
+      "awaySlug": "x-リンカーンレッドイ",
+      "finished": true,
+      "score": "",
+      "videoId": "i0sSq7F677E"
     }
   ]
 }

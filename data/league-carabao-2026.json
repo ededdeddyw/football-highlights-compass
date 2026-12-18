@@ -62,6 +62,17 @@
     {
       "matchday": null,
       "dateUTC": "",
+      "home": "フリートウッド",
+      "away": "エヴァートン",
+      "homeSlug": "x-フリートウッド",
+      "awaySlug": "x-エヴァートン",
+      "finished": true,
+      "score": "",
+      "videoId": "XSl3eReakZw"
+    },
+    {
+      "matchday": null,
+      "dateUTC": "",
       "home": "ボーンマス",
       "away": "アストンヴィラ",
       "homeSlug": "bournemouth",
