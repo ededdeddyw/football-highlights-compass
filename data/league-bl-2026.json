@@ -1298,8 +1298,8 @@
       "away": "ブレーメン",
       "homeSlug": "fc-bayern-munchen",
       "awaySlug": "sv-werder-bremen",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": "LqCaqc0MJiQ"
     },
     {
