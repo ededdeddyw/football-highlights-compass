@@ -1661,8 +1661,8 @@
       "away": "ラツィオ",
       "homeSlug": "frosinone",
       "awaySlug": "lazio",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-6",
       "videoId": "oAJAeB8sy60"
     },
     {
@@ -1672,8 +1672,8 @@
       "away": "インテル",
       "homeSlug": "lecce",
       "awaySlug": "inter",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-5",
       "videoId": "oD9jfdNG4ho"
     },
     {
@@ -1683,8 +1683,8 @@
       "away": "パルマ",
       "homeSlug": "sassuolo",
       "awaySlug": "parma",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-1",
       "videoId": "OLVEUNzJywI"
     },
     {
@@ -1694,8 +1694,8 @@
       "away": "コモ",
       "homeSlug": "milan",
       "awaySlug": "como-1907",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "0VMS6840W1s"
     },
     {
@@ -1705,9 +1705,9 @@
       "away": "ユベントス",
       "homeSlug": "roma",
       "awaySlug": "juventus",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "0-3",
+      "videoId": "Ra8aiwdMw6A"
     },
     {
       "matchday": 16,

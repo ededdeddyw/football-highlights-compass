@@ -2,7 +2,7 @@
   "code": "sa",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "scorers": [
     {
       "rank": 1,
@@ -11,7 +11,7 @@
       "goals": 14,
       "assists": 3,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Netherlands"
     },
     {
@@ -71,11 +71,21 @@
       "goals": 7,
       "assists": 1,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "Greece"
     },
     {
       "rank": 8,
+      "name": "Mateo Pellegrino",
+      "team": "フィオレンティーナ",
+      "goals": 7,
+      "assists": null,
+      "pens": null,
+      "apps": 16,
+      "nat": "Argentina"
+    },
+    {
+      "rank": 9,
       "name": "Lautaro Martínez",
       "team": "インテル",
       "goals": 7,
@@ -85,7 +95,7 @@
       "nat": "Argentina"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Tijjani Noslin",
       "team": "ラツィオ",
       "goals": 7,
@@ -95,17 +105,27 @@
       "nat": "Netherlands"
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "name": "Christian Pulisic",
+      "team": "ミラン",
+      "goals": 7,
+      "assists": 1,
+      "pens": null,
+      "apps": 16,
+      "nat": "USA"
+    },
+    {
+      "rank": 12,
       "name": "Alphadjo Cisse",
       "team": "ミラン",
       "goals": 6,
       "assists": null,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "Italy"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "name": "Adrien Rabiot",
       "team": "ミラン",
       "goals": 6,
@@ -115,7 +135,7 @@
       "nat": "France"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "name": "Che Adams",
       "team": "トリノ",
       "goals": 6,
@@ -125,7 +145,7 @@
       "nat": "Scotland"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "name": "Davide Frattesi",
       "team": "ラツィオ",
       "goals": 6,
@@ -133,26 +153,6 @@
       "pens": null,
       "apps": 16,
       "nat": "Italy"
-    },
-    {
-      "rank": 14,
-      "name": "Milutin Osmajić",
-      "team": "ジェノア",
-      "goals": 6,
-      "assists": 1,
-      "pens": null,
-      "apps": 14,
-      "nat": "Montenegro"
-    },
-    {
-      "rank": 15,
-      "name": "Mateo Pellegrino",
-      "team": "フィオレンティーナ",
-      "goals": 6,
-      "assists": null,
-      "pens": null,
-      "apps": 15,
-      "nat": "Argentina"
     }
   ]
 }

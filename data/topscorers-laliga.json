@@ -2,16 +2,16 @@
   "code": "laliga",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "scorers": [
     {
       "rank": 1,
       "name": "Raphinha",
       "team": "バルセロナ",
-      "goals": 22,
-      "assists": 3,
+      "goals": 24,
+      "assists": 4,
       "pens": 5,
-      "apps": 16,
+      "apps": 17,
       "nat": "Brazil"
     },
     {
@@ -31,7 +31,7 @@
       "goals": 13,
       "assists": null,
       "pens": null,
-      "apps": 16,
+      "apps": 17,
       "nat": "Morocco"
     },
     {
@@ -51,7 +51,7 @@
       "goals": 10,
       "assists": 6,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "Spain"
     },
     {
@@ -61,21 +61,31 @@
       "goals": 10,
       "assists": null,
       "pens": 5,
-      "apps": 16,
+      "apps": 17,
       "nat": "Croatia"
     },
     {
       "rank": 7,
       "name": "Roberto Fernández",
       "team": "エスパニョール",
-      "goals": 8,
+      "goals": 9,
       "assists": 1,
       "pens": null,
-      "apps": 16,
+      "apps": 17,
       "nat": "Spain"
     },
     {
       "rank": 8,
+      "name": "Georges Mikautadze",
+      "team": "ビジャレアル",
+      "goals": 8,
+      "assists": 1,
+      "pens": 2,
+      "apps": 17,
+      "nat": "Georgia"
+    },
+    {
+      "rank": 9,
       "name": "Alejandro Grimaldo",
       "team": "アトレティコ・マドリード",
       "goals": 8,
@@ -85,7 +95,7 @@
       "nat": "Spain"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Pierre-Emerick Aubameyang",
       "team": "デポルティボ",
       "goals": 7,
@@ -95,7 +105,7 @@
       "nat": "Gabon"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Álex Baena",
       "team": "アトレティコ・マドリード",
       "goals": 7,
@@ -105,7 +115,7 @@
       "nat": "Spain"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Sergio Camello",
       "team": "ラーヨ・バジェカーノ",
       "goals": 7,
@@ -115,7 +125,7 @@
       "nat": "Spain"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Lucas Boyé",
       "team": "アラベス",
       "goals": 7,
@@ -125,7 +135,7 @@
       "nat": "Argentina"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Adrián",
       "team": "マラガ",
       "goals": 7,
@@ -135,23 +145,13 @@
       "nat": "Spain"
     },
     {
-      "rank": 14,
-      "name": "Georges Mikautadze",
-      "team": "ビジャレアル",
-      "goals": 6,
-      "assists": 1,
-      "pens": 2,
-      "apps": 16,
-      "nat": "Georgia"
-    },
-    {
       "rank": 15,
       "name": "Luka Sučić",
       "team": "レアル・ソシエダ",
       "goals": 6,
       "assists": null,
       "pens": null,
-      "apps": 17,
+      "apps": 18,
       "nat": "Croatia"
     }
   ]

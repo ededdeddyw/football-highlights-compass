@@ -2,20 +2,30 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "scorers": [
     {
       "rank": 1,
       "name": "Erling Haaland",
       "team": "マンチェスター・シティ",
-      "goals": 13,
+      "goals": 15,
       "assists": null,
       "pens": 1,
-      "apps": 15,
+      "apps": 16,
       "nat": "Norway"
     },
     {
       "rank": 2,
+      "name": "Dominic Calvert-Lewin",
+      "team": "リーズ",
+      "goals": 9,
+      "assists": 2,
+      "pens": 1,
+      "apps": 16,
+      "nat": "England"
+    },
+    {
+      "rank": 3,
       "name": "Nicolas Jackson",
       "team": "アストン・ヴィラ",
       "goals": 9,
@@ -25,7 +35,17 @@
       "nat": "Senegal"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "name": "Harvey Barnes",
+      "team": "ニューカッスル",
+      "goals": 8,
+      "assists": 3,
+      "pens": 1,
+      "apps": 16,
+      "nat": "England"
+    },
+    {
+      "rank": 5,
       "name": "Thierno Barry",
       "team": "エバートン",
       "goals": 7,
@@ -35,27 +55,17 @@
       "nat": "France"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "name": "Alexander Isak",
       "team": "リバプール",
       "goals": 7,
       "assists": null,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Sweden"
     },
     {
-      "rank": 5,
-      "name": "Dominic Calvert-Lewin",
-      "team": "リーズ",
-      "goals": 7,
-      "assists": 2,
-      "pens": 1,
-      "apps": 15,
-      "nat": "England"
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "name": "Oliver McBurnie",
       "team": "ハル・シティ",
       "goals": 7,
@@ -65,33 +75,23 @@
       "nat": "Scotland"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Marcus Tavernier",
       "team": "ボーンマス",
       "goals": 6,
       "assists": 1,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "England"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Morgan Rogers",
       "team": "チェルシー",
       "goals": 6,
       "assists": 2,
       "pens": null,
       "apps": 15,
-      "nat": "England"
-    },
-    {
-      "rank": 9,
-      "name": "Harvey Barnes",
-      "team": "ニューカッスル",
-      "goals": 6,
-      "assists": 2,
-      "pens": 1,
-      "apps": 16,
       "nat": "England"
     },
     {
@@ -111,7 +111,7 @@
       "goals": 6,
       "assists": 5,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "Brazil"
     },
     {

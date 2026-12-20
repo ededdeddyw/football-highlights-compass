@@ -1447,17 +1447,6 @@
     },
     {
       "matchday": 15,
-      "dateUTC": "2026-12-06T00:00:00Z",
-      "home": "ADOデンハーグ",
-      "away": "エクセルシオール",
-      "homeSlug": "den-haag",
-      "awaySlug": "excelsior",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 15,
       "dateUTC": "2026-12-06T11:15:00Z",
       "home": "ヘーレンフェーン",
       "away": "カンブール",
@@ -1487,6 +1476,17 @@
       "awaySlug": "twente",
       "finished": true,
       "score": "3-2",
+      "videoId": ""
+    },
+    {
+      "matchday": 15,
+      "dateUTC": "2027-02-05T20:00:00Z",
+      "home": "ADOデンハーグ",
+      "away": "エクセルシオール",
+      "homeSlug": "den-haag",
+      "awaySlug": "excelsior",
+      "finished": false,
+      "score": "",
       "videoId": ""
     },
     {
@@ -1595,8 +1595,8 @@
       "away": "ウィレムII",
       "homeSlug": "telstar",
       "awaySlug": "willem-ii",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": ""
     },
     {
@@ -1606,8 +1606,8 @@
       "away": "AZアルクマール",
       "homeSlug": "excelsior",
       "awaySlug": "az",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-3",
       "videoId": ""
     },
     {
@@ -1617,8 +1617,8 @@
       "away": "スパルタ・ロッテルダム",
       "homeSlug": "sittard",
       "awaySlug": "sparta",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": ""
     },
     {
@@ -1628,8 +1628,8 @@
       "away": "ヘーレンフェーン",
       "homeSlug": "utrecht",
       "awaySlug": "heerenveen",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": ""
     },
     {
@@ -1788,17 +1788,6 @@
     },
     {
       "matchday": 19,
-      "dateUTC": "2027-01-15T19:00:00Z",
-      "home": "ヘーレンフェーン",
-      "away": "スパルタ・ロッテルダム",
-      "homeSlug": "heerenveen",
-      "awaySlug": "sparta",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 19,
       "dateUTC": "2027-01-16T15:30:00Z",
       "home": "テルスター",
       "away": "NECナイメヘン",
@@ -1815,6 +1804,17 @@
       "away": "フェイエノールト",
       "homeSlug": "excelsior",
       "awaySlug": "feyenoord",
+      "finished": false,
+      "score": "",
+      "videoId": ""
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "2027-01-16T19:00:00Z",
+      "home": "ヘーレンフェーン",
+      "away": "スパルタ・ロッテルダム",
+      "homeSlug": "heerenveen",
+      "awaySlug": "sparta",
       "finished": false,
       "score": "",
       "videoId": ""

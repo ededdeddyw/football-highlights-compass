@@ -10763,22 +10763,10 @@
     "hasPreview": true
   },
   {
-    "id": "bl-2526-md19-fc-bayern-munchen-fc-schalke-04",
+    "id": "bl-2526-md19-fc-augsburg-eintracht-frankfurt",
     "teams": [
-      "バイエルン",
-      "シャルケ"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bl-2526-md19-borussia-dortmund-tsg-hoffenheim",
-    "teams": [
-      "ドルトムント",
-      "ホッフェンハイム"
+      "アウクスブルク",
+      "フランクフルト"
     ],
     "league": "bl",
     "leagueName": "ブンデスリーガ",
@@ -10811,46 +10799,10 @@
     "hasPreview": true
   },
   {
-    "id": "bl-2526-md19-fc-augsburg-eintracht-frankfurt",
-    "teams": [
-      "アウクスブルク",
-      "フランクフルト"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "bl-2526-md19-1-fsv-mainz-05-hamburger-sv",
     "teams": [
       "マインツ",
       "ハンブルガーSV"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bl-2526-md19-1-fc-union-berlin-bayer-04-leverkusen",
-    "teams": [
-      "ウニオン・ベルリン",
-      "レバークーゼン"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bl-2526-md19-1-fc-koln-vfb-stuttgart",
-    "teams": [
-      "ケルン",
-      "シュツットガルト"
     ],
     "league": "bl",
     "leagueName": "ブンデスリーガ",
@@ -10871,10 +10823,58 @@
     "hasPreview": true
   },
   {
-    "id": "bl-2526-md20-fc-bayern-munchen-sv-07-elversberg",
+    "id": "bl-2526-md19-fc-bayern-munchen-fc-schalke-04",
     "teams": [
       "バイエルン",
-      "エルファースベルク"
+      "シャルケ"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "bl-2526-md19-1-fc-union-berlin-bayer-04-leverkusen",
+    "teams": [
+      "ウニオン・ベルリン",
+      "レバークーゼン"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "bl-2526-md19-borussia-dortmund-tsg-hoffenheim",
+    "teams": [
+      "ドルトムント",
+      "ホッフェンハイム"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "bl-2526-md19-1-fc-koln-vfb-stuttgart",
+    "teams": [
+      "ケルン",
+      "シュツットガルト"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "bl-2526-md20-sv-werder-bremen-1-fc-koln",
+    "teams": [
+      "ブレーメン",
+      "ケルン"
     ],
     "league": "bl",
     "leagueName": "ブンデスリーガ",
@@ -10931,6 +10931,18 @@
     "hasPreview": true
   },
   {
+    "id": "bl-2526-md20-fc-schalke-04-1-fc-union-berlin",
+    "teams": [
+      "シャルケ",
+      "ウニオン・ベルリン"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "bl-2526-md20-hamburger-sv-rb-leipzig",
     "teams": [
       "ハンブルガーSV",
@@ -10943,22 +10955,10 @@
     "hasPreview": true
   },
   {
-    "id": "bl-2526-md20-sv-werder-bremen-1-fc-koln",
+    "id": "bl-2526-md20-fc-bayern-munchen-sv-07-elversberg",
     "teams": [
-      "ブレーメン",
-      "ケルン"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bl-2526-md20-fc-schalke-04-1-fc-union-berlin",
-    "teams": [
-      "シャルケ",
-      "ウニオン・ベルリン"
+      "バイエルン",
+      "エルファースベルク"
     ],
     "league": "bl",
     "leagueName": "ブンデスリーガ",
@@ -10975,6 +10975,18 @@
     "league": "bl",
     "leagueName": "ブンデスリーガ",
     "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "bl-2526-md21-sv-07-elversberg-fc-schalke-04",
+    "teams": [
+      "エルファースベルク",
+      "シャルケ"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第21節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
@@ -11007,30 +11019,6 @@
     "teams": [
       "ホッフェンハイム",
       "パーダーボルン"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第21節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bl-2526-md21-sc-freiburg-eintracht-frankfurt",
-    "teams": [
-      "フライブルク",
-      "フランクフルト"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第21節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bl-2526-md21-fc-augsburg-sv-werder-bremen",
-    "teams": [
-      "アウクスブルク",
-      "ブレーメン"
     ],
     "league": "bl",
     "leagueName": "ブンデスリーガ",
@@ -11075,14 +11063,38 @@
     "hasPreview": true
   },
   {
-    "id": "bl-2526-md21-sv-07-elversberg-fc-schalke-04",
+    "id": "bl-2526-md21-fc-augsburg-sv-werder-bremen",
     "teams": [
-      "エルファースベルク",
-      "シャルケ"
+      "アウクスブルク",
+      "ブレーメン"
     ],
     "league": "bl",
     "leagueName": "ブンデスリーガ",
     "meta": "第21節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "bl-2526-md21-sc-freiburg-eintracht-frankfurt",
+    "teams": [
+      "フライブルク",
+      "フランクフルト"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第21節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "bl-2526-md22-fc-schalke-04-sc-freiburg",
+    "teams": [
+      "シャルケ",
+      "フライブルク"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第22節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
@@ -11111,10 +11123,22 @@
     "hasPreview": true
   },
   {
-    "id": "bl-2526-md22-bayer-04-leverkusen-1-fsv-mainz-05",
+    "id": "bl-2526-md22-sv-werder-bremen-borussia-dortmund",
     "teams": [
-      "レバークーゼン",
-      "マインツ"
+      "ブレーメン",
+      "ドルトムント"
+    ],
+    "league": "bl",
+    "leagueName": "ブンデスリーガ",
+    "meta": "第22節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "bl-2526-md22-sv-07-elversberg-1-fc-union-berlin",
+    "teams": [
+      "エルファースベルク",
+      "ウニオン・ベルリン"
     ],
     "league": "bl",
     "leagueName": "ブンデスリーガ",
@@ -11159,34 +11183,10 @@
     "hasPreview": true
   },
   {
-    "id": "bl-2526-md22-sv-werder-bremen-borussia-dortmund",
+    "id": "bl-2526-md22-bayer-04-leverkusen-1-fsv-mainz-05",
     "teams": [
-      "ブレーメン",
-      "ドルトムント"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第22節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bl-2526-md22-fc-schalke-04-sc-freiburg",
-    "teams": [
-      "シャルケ",
-      "フライブルク"
-    ],
-    "league": "bl",
-    "leagueName": "ブンデスリーガ",
-    "meta": "第22節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "bl-2526-md22-sv-07-elversberg-1-fc-union-berlin",
-    "teams": [
-      "エルファースベルク",
-      "ウニオン・ベルリン"
+      "レバークーゼン",
+      "マインツ"
     ],
     "league": "bl",
     "leagueName": "ブンデスリーガ",
@@ -16439,18 +16439,6 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md15-den-haag-excelsior",
-    "teams": [
-      "ADOデンハーグ",
-      "エクセルシオール"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第15節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md15-heerenveen-cambuur",
     "teams": [
       "ヘーレンフェーン",
@@ -16479,6 +16467,18 @@
     "teams": [
       "ゴー・アヘッド・イーグルス",
       "トゥエンテ"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第15節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md15-den-haag-excelsior",
+    "teams": [
+      "ADOデンハーグ",
+      "エクセルシオール"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -16811,18 +16811,6 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md19-heerenveen-sparta",
-    "teams": [
-      "ヘーレンフェーン",
-      "スパルタ・ロッテルダム"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md19-telstar-nec",
     "teams": [
       "テルスター",
@@ -16839,6 +16827,18 @@
     "teams": [
       "エクセルシオール",
       "フェイエノールト"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md19-heerenveen-sparta",
+    "teams": [
+      "ヘーレンフェーン",
+      "スパルタ・ロッテルダム"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
