@@ -326,6 +326,17 @@
     {
       "matchday": 14,
       "dateUTC": "",
+      "home": "シャルルロワ",
+      "away": "ヘンク",
+      "homeSlug": "charleroi",
+      "awaySlug": "genk",
+      "finished": true,
+      "score": "",
+      "videoId": "Jhhb6NNdfQ8"
+    },
+    {
+      "matchday": 14,
+      "dateUTC": "",
       "home": "ヘンク",
       "away": "ルーヴェン",
       "homeSlug": "genk",

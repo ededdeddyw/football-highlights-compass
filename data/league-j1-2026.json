@@ -1532,6 +1532,116 @@
       "finished": true,
       "score": "",
       "videoId": "oleBYo1af3s"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "V・ファーレン長崎",
+      "away": "浦和レッズ",
+      "homeSlug": "nagasaki",
+      "awaySlug": "urawa",
+      "finished": true,
+      "score": "",
+      "videoId": "ggHjN6yy7EE"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "アビスパ福岡",
+      "away": "清水エスパルス",
+      "homeSlug": "fukuoka",
+      "awaySlug": "shimizu",
+      "finished": true,
+      "score": "",
+      "videoId": "4M26jOwJpzs"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "ヴィッセル神戸",
+      "away": "横浜Ｆ・マリノス",
+      "homeSlug": "kobe",
+      "awaySlug": "x-横浜ｆマリノス",
+      "finished": true,
+      "score": "",
+      "videoId": "7pHIc3fjM40"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "ガンバ大阪",
+      "away": "ＦＣ町田ゼルビア",
+      "homeSlug": "gamba-osaka",
+      "awaySlug": "machida",
+      "finished": true,
+      "score": "",
+      "videoId": "vXwvamg8gCs"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "ジェフユナイテッド千葉",
+      "away": "セレッソ大阪",
+      "homeSlug": "chiba",
+      "awaySlug": "cerezo-osaka",
+      "finished": true,
+      "score": "",
+      "videoId": "522PSyWRKs8"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "京都サンガF.C.",
+      "away": "ファジアーノ岡山",
+      "homeSlug": "kyoto-sanga",
+      "awaySlug": "okayama",
+      "finished": true,
+      "score": "",
+      "videoId": "k-NVFke-QfQ"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "鹿島アントラーズ",
+      "away": "東京ヴェルディ",
+      "homeSlug": "kashima",
+      "awaySlug": "tokyo-verdy",
+      "finished": true,
+      "score": "",
+      "videoId": "Ao_LUxSJlfo"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "水戸ホーリーホック",
+      "away": "FC東京",
+      "homeSlug": "mito",
+      "awaySlug": "fc-tokyo",
+      "finished": true,
+      "score": "",
+      "videoId": "j-WPlGMTGp8"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "川崎フロンターレ",
+      "away": "柏レイソル",
+      "homeSlug": "kawasaki",
+      "awaySlug": "kashiwa",
+      "finished": true,
+      "score": "",
+      "videoId": "KEboiMeLXBg"
+    },
+    {
+      "matchday": 20,
+      "dateUTC": "",
+      "home": "名古屋グランパス",
+      "away": "サンフレッチェ広島",
+      "homeSlug": "nagoya",
+      "awaySlug": "hiroshima",
+      "finished": true,
+      "score": "",
+      "videoId": "ZLwbvOGnQK8"
     }
   ]
 }
