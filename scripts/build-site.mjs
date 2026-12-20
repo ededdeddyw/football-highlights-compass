@@ -232,6 +232,19 @@ const LEAGUE_FAQ = {
   carabao: [
     { q:'カラバオカップ（EFLカップ）とは？', a:'カラバオカップは、正式名称をEFLカップというイングランドのカップ戦です（スポンサー名からカラバオカップと呼ばれます）。プレミアリーグとEFL所属クラブが参加する一発勝負のノックアウト方式で、勝ち上がったクラブが優勝を争います。' },
   ],
+  j1: [
+    { q:'J1リーグは何クラブ・何試合ですか？', a:'J1リーグ（明治安田J1リーグ）は20クラブで構成され、ホーム・アンド・アウェーの総当たりで各クラブ全38節（38試合）を戦います。勝点制（勝利3・引き分け1）で順位を争い、成績上位のクラブや天皇杯優勝クラブには翌季のAFCチャンピオンズリーグ（ACL）エリートの出場権が与えられます。' },
+    { q:'Jリーグが「秋春制」になったのはいつから？', a:'2026-27シーズン（2026年8月開幕・2027年6月閉幕予定）から、Jリーグは欧州の主要リーグと同じ「秋春制」に移行しました。移行期にあたる2026年前半には、特別大会「明治安田J1百年構想リーグ」が開催されました。' },
+    { q:'J1・J2・J3の違いは？', a:'JリーグはJ1（1部）・J2（2部）・J3（3部）の3部制で、成績に応じた昇格・降格で各カテゴリーがつながっています。J1が国内最高峰のカテゴリーです。仕組みの詳細はJリーグ完全ガイドで解説しています。' },
+  ],
+  j2: [
+    { q:'J2リーグとは？J1との違いは？', a:'J2リーグ（明治安田J2リーグ）は、JリーグのJ1に次ぐ2部カテゴリーです。1部のJ1、3部のJ3との間で成績に応じた昇格・降格があり、シーズンを通して昇格・残留を争います。' },
+    { q:'J2からJ1へ昇格するには？', a:'J2の上位クラブがJ1へ昇格します。上位の一部は自動昇格し、続く順位のクラブは昇格プレーオフで最後の枠を争うのが基本的な仕組みです（対象順位やプレーオフ方式はシーズンの大会規定により変わることがあります）。' },
+  ],
+  jpn: [
+    { q:'日本代表が出場する主な大会は？', a:'日本代表（サッカー男子日本代表）は、FIFAワールドカップとそのアジア予選、AFCアジアカップ、キリンカップ、国際親善試合（代表ウィーク）などに出場します。なお、欧州各国代表が争うUEFAネーションズリーグには、UEFA加盟国の大会のため日本代表は出場しません。' },
+    { q:'日本代表戦のハイライトはどこで見られますか？', a:'国際親善試合やキリンカップなどは、大会・主催者によって放送・配信が異なります。当サイトでは公式・権利元が公開している日本代表戦のハイライトのみを、スコアを隠したネタバレ防止表示でまとめ、試合ページから公式映像へ移動できます。' },
+  ],
 };
 // リーグコード → 詳説ガイドの slug（ハブページから「完全ガイド」へ内部リンク）。GUIDES に対応エントリがあること。
 const LEAGUE_GUIDE = {
@@ -280,6 +293,16 @@ const LEAGUE_RELATED_GUIDES = {
     { slug:'premier-league-guide', label:'プレミアリーグ完全ガイド' },
     { slug:'premier-league-big-six', label:'プレミアリーグの「ビッグ6」とは' },
   ],
+  j1: [
+    { slug:'j-league-guide', label:'Jリーグ完全ガイド（J1・J2・J3の仕組み・秋春制）' },
+    { slug:'afc-champions-league-guide', label:'AFCチャンピオンズリーグとは（Jクラブが挑むアジア王者決定戦）' },
+  ],
+  j2: [
+    { slug:'j-league-guide', label:'Jリーグ完全ガイド（昇格・降格・昇格プレーオフ）' },
+  ],
+  bl: [
+    { slug:'bundesliga-guide', label:'ブンデスリーガ完全ガイド（昇降格・入れ替え戦・50+1ルール）' },
+  ],
 };
 // ハブ上部の編集リード（検索意図に直接応える導入文＝薄いdek一行を補強し、滞在・網羅感・順位を底上げ）。code→HTML。
 const HUB_INTRO = {
@@ -290,6 +313,14 @@ const HUB_INTRO = {
   nations: `<div class="post-body">
     <p><strong>UEFAネーションズリーグ</strong>は、欧州各国代表が<strong>実力の近い相手と公式戦でガチンコ勝負</strong>できるようUEFAが創設した国際大会です。中身の薄くなりがちな親善試合に代わる真剣勝負として、強豪国同士の好カードを2年に一度のサイクルで楽しめます。このページでは、公式・権利元がYouTube等で公開する<strong>ハイライトをネタバレ防止</strong>（スコアは既定で非表示）でまとめています。</p>
     <p>参加国は実力別に<strong>リーグA・B・C・D</strong>の4階層へ分けられ、各グループで昇格・降格を争います。下の「リーグ・グループ別で見る」から各グループの試合ハイライトへ、「歴代優勝国」から大会の歩みへたどれます。仕組みの詳細は<a href="../guide/uefa-nations-league-guide.html">UEFAネーションズリーグ完全ガイド</a>、歴代王者は<a href="../guide/nations-league-past-winners.html">歴代優勝国・決勝成績一覧</a>で解説しています。日本国内のライブ・見逃し配信はDAZNが中心です。</p>
+  </div>`,
+  j1: `<div class="post-body">
+    <p><strong>J1リーグ</strong>（明治安田J1リーグ）は、日本サッカーの最高峰カテゴリーです。20クラブがホーム・アンド・アウェーの総当たりで各クラブ全38節を戦い、<strong>2026-27シーズンからは欧州と同じ「秋春制」</strong>（8月開幕・翌年6月閉幕）に移行しました。このページでは、公式・権利元がYouTube等で公開する<strong>ハイライトをネタバレ防止</strong>（スコアは既定で非表示）でまとめています。</p>
+    <p>日本国内のライブ・見逃し配信は<strong>DAZN</strong>が中心です。Jリーグの仕組みは<a href="../guide/j-league-guide.html">Jリーグ完全ガイド</a>、Jクラブが挑むアジアの大会は<a href="../league/afc-champions-league.html">AFCチャンピオンズリーグ</a>でも扱っています。</p>
+  </div>`,
+  jpn: `<div class="post-body">
+    <p><strong>日本代表</strong>（サッカー男子日本代表）は、FIFAワールドカップやAFCアジアカップ、キリンカップ、国際親善試合（代表ウィーク）などで世界と戦う日本のナショナルチームです。このページでは、公式・権利元が公開する日本代表戦の<strong>ハイライトをネタバレ防止</strong>（スコアは既定で非表示）でまとめています。</p>
+    <p>欧州各国代表が争う<a href="../league/nations-league.html">UEFAネーションズリーグ</a>には、UEFA加盟国の大会のため日本代表は出場しません。日本代表の歩みは<a href="../guide/japan-world-cup-history.html">日本代表 ワールドカップの歴史</a>で振り返れます。</p>
   </div>`,
 };
 // ハブtitleの末尾に足す大会固有の語（「ハイライト動画」系クエリに加え、大会特有の検索語との一致度を上げる）。
@@ -3372,6 +3403,39 @@ try {
     el:"The UEFA Europa League is Europe's second-tier club competition, ranked below the Champions League. Its winner earns a place in the following season's Champions League, making it a high-value route to the top table.",
     conference:"The UEFA Conference League is Europe's third-tier club competition, launched in 2021-22 to open continental football to more clubs and associations. Its winner qualifies for the following season's Europa League.",
   };
+  // 英語ハブの大会固有FAQ（汎用FAQに追記）。「which teams / how does it work / when」など検索意図の濃いQ&Aで
+  // トピックの網羅性を上げ、laliga/premier など page2〜3のハブを押し上げる。可視FAQ＋FAQPageの両方に効く。code→[{q,a}]。
+  const EN_HUB_FAQ_EXTRA = {
+    pl:[
+      { q:"Which teams play in the Premier League?", a:'The Premier League features 20 clubs, including the traditional "Big Six" of Arsenal, Chelsea, Liverpool, Manchester City, Manchester United and Tottenham Hotspur. Three clubs are relegated to the Championship each season and replaced by three promoted sides.' },
+      { q:"When does the Premier League season run?", a:"The season runs from August to May, with each club playing 38 matches — home and away against all 19 rivals. Games are concentrated on weekends, with midweek rounds and a famously busy schedule over the festive period." },
+    ],
+    laliga:[
+      { q:"Which teams play in La Liga?", a:"La Liga is contested by 20 clubs. Real Madrid and Barcelona are its dominant forces, and their meeting — El Clásico — is one of the most-watched club fixtures in world football, with Atlético Madrid completing the traditional top three." },
+      { q:"When does the La Liga season run?", a:"La Liga runs from August to May, with each of the 20 clubs playing 38 games. The bottom three are relegated to the Segunda División and replaced by three promoted clubs." },
+    ],
+    sa:[
+      { q:"Which teams play in Serie A?", a:"Serie A features 20 clubs, including historic names such as Juventus, Inter, AC Milan, Napoli and Roma. Each club plays 38 matches, and the bottom three are relegated to Serie B." },
+    ],
+    bl:[
+      { q:"How does the Bundesliga work?", a:"The Bundesliga is played by 18 clubs over 34 matchdays. The bottom two are relegated automatically, while the 16th-placed club enters a two-legged play-off against the third-placed team in the second division." },
+    ],
+    ligue1:[
+      { q:"How does Ligue 1 work?", a:"Ligue 1 was trimmed to 18 clubs (34 matchdays) from 2023-24. Paris Saint-Germain are the dominant force, and the league is renowned for developing young talent for Europe's biggest clubs." },
+    ],
+    eredivisie:[
+      { q:"Which teams play in the Eredivisie?", a:"The Eredivisie features 18 clubs, led historically by Ajax, PSV Eindhoven and Feyenoord. It is renowned worldwide as a development league that launches young talent toward Europe's top sides." },
+    ],
+    cl:[
+      { q:"How does the Champions League format work?", a:"Since 2024-25 the Champions League uses a 36-team league phase: each club plays eight different opponents in one combined table. The top eight advance straight to the last 16, clubs ranked 9th–24th enter a knockout play-off round, and the rest are eliminated." },
+    ],
+    el:[
+      { q:"What is the Europa League?", a:"The UEFA Europa League is Europe's second-tier club competition, also using a 36-team league phase since 2024-25. Its winner earns a place in the following season's Champions League." },
+    ],
+    conference:[
+      { q:"What is the Conference League?", a:"The UEFA Conference League is Europe's third-tier club competition, launched in 2021-22. Its winner qualifies for the following season's Europa League." },
+    ],
+  };
   const EN_STYLE = `
   .en-wrap{max-width:1040px;margin:0 auto;padding:16px 16px 70px}
   .en-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 18px;flex-wrap:wrap}
@@ -3759,6 +3823,7 @@ ${jsonld?`<script type="application/ld+json">${JSON.stringify(ld(jsonld))}</scri
       { q:`Where can I watch official ${name} highlights?`, a:`This page collects ${name} highlight videos published on the official YouTube channels of the competition, clubs and rights holders. Open any match card to play the embedded official video — this site does not host or re-upload any footage.` },
       { q:`Can I watch ${name} highlights without seeing the score?`, a:`Yes. Scores and results are hidden by default on every page so you can watch spoiler-free. You can reveal the score with a toggle on the match page whenever you want.` },
       { q:`How often are ${name} highlights updated?`, a:`The list is updated automatically every day as official videos are published, with the most recent matches shown first${lastDate?` (latest match: ${lastDate})`:''}.` },
+      ...(EN_HUB_FAQ_EXTRA[h.code]||[]),
     ];
     const faqHtml = `<h2 class="en-sec">${esc(name)} highlights FAQ</h2><div class="en-faq">${hubFaq.map(f=>`<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</div>`;
     const jsonld = [
