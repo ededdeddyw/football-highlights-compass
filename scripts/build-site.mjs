@@ -3402,7 +3402,7 @@ try {
     cl:"The UEFA Champions League is Europe's elite club competition, bringing together the strongest teams from each domestic league. Since 2024-25 it uses a 36-team league phase that feeds a knockout bracket, culminating in a single-venue final.",
     el:"The UEFA Europa League is Europe's second-tier club competition, ranked below the Champions League. Its winner earns a place in the following season's Champions League, making it a high-value route to the top table.",
     conference:"The UEFA Conference League is Europe's third-tier club competition, launched in 2021-22 to open continental football to more clubs and associations. Its winner qualifies for the following season's Europa League.",
-    carabao:"The Carabao Cup (officially the EFL Cup) is England's secondary domestic knockout competition, open to all 92 clubs from the Premier League and the English Football League. It is a straight single-elimination tournament, and the winners qualify for the following season's UEFA Europa League.",
+    carabao:"The Carabao Cup (officially the EFL Cup) is England's secondary domestic knockout competition, open to all 92 clubs from the Premier League and the English Football League. It is a straight single-elimination tournament, and the winners earn a place in the following season's UEFA Conference League play-off round.",
     j1:"The J1 League (Meiji Yasuda J1 League) is the top tier of Japanese professional football, contested by 20 clubs over 38 matchdays. From the 2026-27 season it shifted to an autumn-to-spring calendar in line with Europe's major leagues, with a winter break built into the schedule.",
     j2:"The J2 League is the second tier of Japanese professional football, sitting below J1 and above J3 in the J.League pyramid. Clubs compete through the season for promotion to J1 via automatic places and a promotion play-off.",
     j3:"The J3 League is the third tier of Japanese professional football and the base of the J.League's three-division pyramid. It showcases emerging clubs and young talent pushing for promotion toward J2 and J1.",
@@ -3448,7 +3448,7 @@ try {
     ],
     carabao:[
       { q:"What is the Carabao Cup?", a:"The Carabao Cup is the sponsored name of the EFL Cup, England's secondary domestic knockout competition. All 92 clubs from the Premier League and the English Football League take part in a single-elimination format, with the final played at Wembley." },
-      { q:"What do Carabao Cup winners get?", a:"The winners qualify for the following season's UEFA Europa League, so the Carabao Cup is both a major piece of domestic silverware and a route into European competition." },
+      { q:"What do Carabao Cup winners get?", a:"The winners earn a place in the following season's UEFA Conference League play-off round. If they have already qualified for Europe another way, the place passes to the next highest-placed Premier League club that has not." },
     ],
     j1:[
       { q:"How does the J1 League work?", a:"The J1 League is contested by 20 clubs who play each other home and away across 38 matchdays. From 2026-27 it moved to an autumn-to-spring season (August to June) with a winter break, aligning with Europe's major leagues." },
