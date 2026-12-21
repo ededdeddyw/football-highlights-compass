@@ -3402,6 +3402,14 @@ try {
     cl:"The UEFA Champions League is Europe's elite club competition, bringing together the strongest teams from each domestic league. Since 2024-25 it uses a 36-team league phase that feeds a knockout bracket, culminating in a single-venue final.",
     el:"The UEFA Europa League is Europe's second-tier club competition, ranked below the Champions League. Its winner earns a place in the following season's Champions League, making it a high-value route to the top table.",
     conference:"The UEFA Conference League is Europe's third-tier club competition, launched in 2021-22 to open continental football to more clubs and associations. Its winner qualifies for the following season's Europa League.",
+    carabao:"The Carabao Cup (officially the EFL Cup) is England's secondary domestic knockout competition, open to all 92 clubs from the Premier League and the English Football League. It is a straight single-elimination tournament, and the winners qualify for the following season's UEFA Europa League.",
+    j1:"The J1 League (Meiji Yasuda J1 League) is the top tier of Japanese professional football, contested by 20 clubs over 38 matchdays. From the 2026-27 season it shifted to an autumn-to-spring calendar in line with Europe's major leagues, with a winter break built into the schedule.",
+    j2:"The J2 League is the second tier of Japanese professional football, sitting below J1 and above J3 in the J.League pyramid. Clubs compete through the season for promotion to J1 via automatic places and a promotion play-off.",
+    j3:"The J3 League is the third tier of Japanese professional football and the base of the J.League's three-division pyramid. It showcases emerging clubs and young talent pushing for promotion toward J2 and J1.",
+    acl:"The AFC Champions League Elite is Asia's premier club competition, run by the Asian Football Confederation. Rebranded and reformatted for 2024-25, it brings together the continent's strongest clubs, including entrants from Japan's J.League.",
+    jpn:"The Japan national team (Samurai Blue) represents Japan in international football at the FIFA World Cup and its Asian qualifiers, the AFC Asian Cup, the Kirin Cup and international friendlies. One of Asia's strongest sides, Japan is a regular presence at the World Cup.",
+    belgium:"The Belgian Pro League (Jupiler Pro League) is the top division of Belgian football. Known as a strong development and stepping-stone league with a number of Japanese players, it uses an end-of-season play-off format to decide its champion.",
+    primeira:"The Primeira Liga is the top division of Portuguese football, led historically by Benfica, Porto and Sporting CP. It is renowned as a selling league that develops and exports talent to Europe's biggest clubs.",
   };
   // 英語ハブの大会固有FAQ（汎用FAQに追記）。「which teams / how does it work / when」など検索意図の濃いQ&Aで
   // トピックの網羅性を上げ、laliga/premier など page2〜3のハブを押し上げる。可視FAQ＋FAQPageの両方に効く。code→[{q,a}]。
@@ -3434,6 +3442,35 @@ try {
     ],
     conference:[
       { q:"What is the Conference League?", a:"The UEFA Conference League is Europe's third-tier club competition, launched in 2021-22. Its winner qualifies for the following season's Europa League." },
+    ],
+    nations:[
+      { q:"How does the Nations League format work?", a:"National teams are divided into Leagues A to D by strength and play mini-league groups within their tier. Group results drive promotion and relegation between leagues, while the top teams in League A contest the finals to crown the overall champion." },
+    ],
+    carabao:[
+      { q:"What is the Carabao Cup?", a:"The Carabao Cup is the sponsored name of the EFL Cup, England's secondary domestic knockout competition. All 92 clubs from the Premier League and the English Football League take part in a single-elimination format, with the final played at Wembley." },
+      { q:"What do Carabao Cup winners get?", a:"The winners qualify for the following season's UEFA Europa League, so the Carabao Cup is both a major piece of domestic silverware and a route into European competition." },
+    ],
+    j1:[
+      { q:"How does the J1 League work?", a:"The J1 League is contested by 20 clubs who play each other home and away across 38 matchdays. From 2026-27 it moved to an autumn-to-spring season (August to June) with a winter break, aligning with Europe's major leagues." },
+      { q:"Where can I watch J.League highlights?", a:"This page collects official J.League highlight videos published by the rights holders, with scores hidden by default. In Japan, live and on-demand coverage is carried mainly by DAZN." },
+    ],
+    j2:[
+      { q:"What is the J2 League?", a:"The J2 League is the second tier of Japan's professional football pyramid, below J1 and above J3. Clubs compete across the season for promotion to J1 via automatic places and a promotion play-off." },
+    ],
+    j3:[
+      { q:"What is the J3 League?", a:"The J3 League is the third tier of Japanese professional football and the base of the J.League's three-division structure, featuring emerging clubs building toward promotion to J2 and J1." },
+    ],
+    acl:[
+      { q:"What is the AFC Champions League Elite?", a:"The AFC Champions League Elite (ACLE) is Asia's top club competition, reformatted for 2024-25. It gathers the strongest clubs across Asia — including J.League sides — in a league stage followed by knockout rounds." },
+    ],
+    jpn:[
+      { q:"Which competitions does the Japan national team play in?", a:"Japan competes at the FIFA World Cup and its Asian qualifiers, the AFC Asian Cup, the Kirin Cup and international friendlies. The UEFA Nations League is a European competition and does not include Japan." },
+    ],
+    belgium:[
+      { q:"How does the Belgian Pro League work?", a:"The Belgian Pro League (Jupiler Pro League) is Belgium's top flight and uses a play-off system: after the regular season the leading clubs enter championship play-offs to decide the title and European places." },
+    ],
+    primeira:[
+      { q:"Which teams play in the Primeira Liga?", a:"Portugal's Primeira Liga is led by the historic 'Três Grandes' — Benfica, Porto and Sporting CP. It is widely regarded as a selling league that develops talent for Europe's biggest clubs." },
     ],
   };
   const EN_STYLE = `
