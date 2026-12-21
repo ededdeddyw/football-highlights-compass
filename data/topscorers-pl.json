@@ -2,7 +2,7 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "scorers": [
     {
       "rank": 1,
@@ -51,7 +51,7 @@
       "goals": 7,
       "assists": 2,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "France"
     },
     {
@@ -66,6 +66,16 @@
     },
     {
       "rank": 7,
+      "name": "Bruno Fernandes",
+      "team": "マンチェスター・ユナイテッド",
+      "goals": 7,
+      "assists": 4,
+      "pens": 3,
+      "apps": 16,
+      "nat": "Portugal"
+    },
+    {
+      "rank": 8,
       "name": "Oliver McBurnie",
       "team": "ハル・シティ",
       "goals": 7,
@@ -75,7 +85,17 @@
       "nat": "Scotland"
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "name": "Kai Havertz",
+      "team": "アーセナル",
+      "goals": 6,
+      "assists": 1,
+      "pens": 1,
+      "apps": 16,
+      "nat": "Germany"
+    },
+    {
+      "rank": 10,
       "name": "Marcus Tavernier",
       "team": "ボーンマス",
       "goals": 6,
@@ -85,7 +105,7 @@
       "nat": "England"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "name": "Morgan Rogers",
       "team": "チェルシー",
       "goals": 6,
@@ -95,7 +115,17 @@
       "nat": "England"
     },
     {
-      "rank": 10,
+      "rank": 12,
+      "name": "Pascal Groß",
+      "team": "ブライトン",
+      "goals": 6,
+      "assists": 4,
+      "pens": 2,
+      "apps": 16,
+      "nat": "Germany"
+    },
+    {
+      "rank": 13,
       "name": "Alysson",
       "team": "アストン・ヴィラ",
       "goals": 6,
@@ -105,7 +135,7 @@
       "nat": "Brazil"
     },
     {
-      "rank": 11,
+      "rank": 14,
       "name": "Evanilson",
       "team": "ボーンマス",
       "goals": 6,
@@ -115,44 +145,14 @@
       "nat": "Brazil"
     },
     {
-      "rank": 12,
-      "name": "Kai Havertz",
-      "team": "アーセナル",
-      "goals": 5,
-      "assists": 1,
-      "pens": 1,
-      "apps": 15,
-      "nat": "Germany"
-    },
-    {
-      "rank": 13,
+      "rank": 15,
       "name": "Martin Ødegaard",
       "team": "アーセナル",
       "goals": 5,
       "assists": 1,
       "pens": 1,
-      "apps": 15,
-      "nat": "Norway"
-    },
-    {
-      "rank": 14,
-      "name": "Keane Lewis-Potter",
-      "team": "ブレントフォード",
-      "goals": 5,
-      "assists": 1,
-      "pens": null,
       "apps": 16,
-      "nat": "England"
-    },
-    {
-      "rank": 15,
-      "name": "João Pedro",
-      "team": "チェルシー",
-      "goals": 5,
-      "assists": 3,
-      "pens": null,
-      "apps": 6,
-      "nat": "Brazil"
+      "nat": "Norway"
     }
   ]
 }

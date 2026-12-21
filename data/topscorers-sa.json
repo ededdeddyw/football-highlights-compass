@@ -2,7 +2,7 @@
   "code": "sa",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "scorers": [
     {
       "rank": 1,
@@ -18,20 +18,20 @@
       "rank": 2,
       "name": "Gustavo Varela",
       "team": "モンツァ",
-      "goals": 12,
+      "goals": 13,
       "assists": 1,
       "pens": 3,
-      "apps": 14,
+      "apps": 15,
       "nat": "Portugal"
     },
     {
       "rank": 3,
       "name": "Nikola Krstović",
       "team": "アタランタ",
-      "goals": 10,
+      "goals": 11,
       "assists": 2,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "Montenegro"
     },
     {
@@ -141,7 +141,7 @@
       "goals": 6,
       "assists": null,
       "pens": null,
-      "apps": 13,
+      "apps": 14,
       "nat": "Scotland"
     },
     {

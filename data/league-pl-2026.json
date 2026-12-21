@@ -1716,8 +1716,8 @@
       "away": "イプスウィッチ",
       "homeSlug": "brighton-hove",
       "awaySlug": "ipswich-town",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "4-0",
       "videoId": "HzbMts8YIyk"
     },
     {
@@ -1727,8 +1727,8 @@
       "away": "エバートン",
       "homeSlug": "nottingham",
       "awaySlug": "everton",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-1",
       "videoId": "mVi2DPi8iiw"
     },
     {
@@ -1738,8 +1738,8 @@
       "away": "クリスタル・パレス",
       "homeSlug": "sunderland",
       "awaySlug": "crystal-palace",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-2",
       "videoId": "kdhECtEvbIA"
     },
     {
@@ -1749,8 +1749,8 @@
       "away": "マンチェスター・ユナイテッド",
       "homeSlug": "arsenal",
       "awaySlug": "man-united",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "3-2",
       "videoId": "Bm_-JdWF5SI"
     },
     {
