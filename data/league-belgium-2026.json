@@ -355,6 +355,39 @@
       "finished": true,
       "score": "",
       "videoId": "sggrdan61Zs"
+    },
+    {
+      "matchday": 15,
+      "dateUTC": "",
+      "home": "シャルルロワ",
+      "away": "ヘンク",
+      "homeSlug": "charleroi",
+      "awaySlug": "genk",
+      "finished": true,
+      "score": "",
+      "videoId": "Jhhb6NNdfQ8"
+    },
+    {
+      "matchday": 15,
+      "dateUTC": "",
+      "home": "シント＝トロイデン",
+      "away": "コルトレイク",
+      "homeSlug": "sint-truiden",
+      "awaySlug": "x-コルトレイク",
+      "finished": true,
+      "score": "",
+      "videoId": "A7o8k6jYo7w"
+    },
+    {
+      "matchday": 15,
+      "dateUTC": "",
+      "home": "リエージュ",
+      "away": "アンデルレヒト",
+      "homeSlug": "x-リエージュ",
+      "awaySlug": "anderlecht",
+      "finished": true,
+      "score": "",
+      "videoId": "kS3NJKsrTbo"
     }
   ]
 }
