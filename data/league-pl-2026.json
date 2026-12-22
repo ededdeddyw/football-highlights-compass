@@ -1760,8 +1760,8 @@
       "away": "アストン・ヴィラ",
       "homeSlug": "chelsea",
       "awaySlug": "aston-villa",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-2",
       "videoId": "y0uylvBOs-0"
     },
     {

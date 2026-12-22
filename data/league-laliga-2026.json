@@ -1870,9 +1870,9 @@
       "away": "ベティス",
       "homeSlug": "athletic",
       "awaySlug": "real-betis",
-      "finished": false,
-      "score": "",
-      "videoId": ""
+      "finished": true,
+      "score": "2-1",
+      "videoId": "4Xh2J4SzQk8"
     },
     {
       "matchday": 18,

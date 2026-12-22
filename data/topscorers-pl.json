@@ -2,7 +2,7 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "scorers": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "goals": 9,
       "assists": 1,
       "pens": null,
-      "apps": 14,
+      "apps": 15,
       "nat": "Senegal"
     },
     {
@@ -46,6 +46,16 @@
     },
     {
       "rank": 5,
+      "name": "Alysson",
+      "team": "アストン・ヴィラ",
+      "goals": 8,
+      "assists": null,
+      "pens": null,
+      "apps": 15,
+      "nat": "Brazil"
+    },
+    {
+      "rank": 6,
       "name": "Thierno Barry",
       "team": "エバートン",
       "goals": 7,
@@ -55,7 +65,7 @@
       "nat": "France"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Alexander Isak",
       "team": "リバプール",
       "goals": 7,
@@ -65,7 +75,7 @@
       "nat": "Sweden"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Bruno Fernandes",
       "team": "マンチェスター・ユナイテッド",
       "goals": 7,
@@ -75,7 +85,7 @@
       "nat": "Portugal"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Oliver McBurnie",
       "team": "ハル・シティ",
       "goals": 7,
@@ -85,7 +95,7 @@
       "nat": "Scotland"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Kai Havertz",
       "team": "アーセナル",
       "goals": 6,
@@ -95,7 +105,7 @@
       "nat": "Germany"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Marcus Tavernier",
       "team": "ボーンマス",
       "goals": 6,
@@ -105,17 +115,17 @@
       "nat": "England"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Morgan Rogers",
       "team": "チェルシー",
       "goals": 6,
       "assists": 2,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "England"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Pascal Groß",
       "team": "ブライトン",
       "goals": 6,
@@ -123,16 +133,6 @@
       "pens": 2,
       "apps": 16,
       "nat": "Germany"
-    },
-    {
-      "rank": 13,
-      "name": "Alysson",
-      "team": "アストン・ヴィラ",
-      "goals": 6,
-      "assists": null,
-      "pens": null,
-      "apps": 14,
-      "nat": "Brazil"
     },
     {
       "rank": 14,
