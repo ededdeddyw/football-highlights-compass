@@ -2019,17 +2019,6 @@
     },
     {
       "matchday": 19,
-      "dateUTC": "2027-01-09T17:30:00Z",
-      "home": "バレンシア",
-      "away": "マラガ",
-      "homeSlug": "valencia",
-      "awaySlug": "malaga",
-      "finished": false,
-      "score": "",
-      "videoId": ""
-    },
-    {
-      "matchday": 19,
       "dateUTC": "2027-01-09T20:00:00Z",
       "home": "レアル・マドリード",
       "away": "レバンテ",
@@ -2057,6 +2046,17 @@
       "away": "ベティス",
       "homeSlug": "espanyol",
       "awaySlug": "real-betis",
+      "finished": false,
+      "score": "",
+      "videoId": ""
+    },
+    {
+      "matchday": 19,
+      "dateUTC": "2027-01-10T15:15:00Z",
+      "home": "バレンシア",
+      "away": "マラガ",
+      "homeSlug": "valencia",
+      "awaySlug": "malaga",
       "finished": false,
       "score": "",
       "videoId": ""

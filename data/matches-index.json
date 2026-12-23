@@ -16979,34 +16979,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md20-feyenoord-zwolle",
-    "teams": [
-      "フェイエノールト",
-      "PECズヴォレ"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md20-twente-heerenveen",
     "teams": [
       "トゥエンテ",
       "ヘーレンフェーン"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md20-psv-den-haag",
-    "teams": [
-      "PSVアイントホーフェン",
-      "ADOデンハーグ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17027,18 +17003,6 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md20-nec-willem-ii",
-    "teams": [
-      "NECナイメヘン",
-      "ウィレムII"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md20-sparta-groningen",
     "teams": [
       "スパルタ・ロッテルダム",
@@ -17051,10 +17015,46 @@
     "hasPreview": true
   },
   {
+    "id": "eredivisie-2526-md20-nec-willem-ii",
+    "teams": [
+      "NECナイメヘン",
+      "ウィレムII"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md20-feyenoord-zwolle",
+    "teams": [
+      "フェイエノールト",
+      "PECズヴォレ"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "eredivisie-2526-md20-az-utrecht",
     "teams": [
       "AZアルクマール",
       "ユトレヒト"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md20-psv-den-haag",
+    "teams": [
+      "PSVアイントホーフェン",
+      "ADOデンハーグ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17171,22 +17171,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md22-telstar-heerenveen",
+    "id": "eredivisie-2526-md22-cambuur-utrecht",
     "teams": [
-      "テルスター",
-      "ヘーレンフェーン"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第22節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md22-sittard-den-haag",
-    "teams": [
-      "フォルトゥナ・シッタート",
-      "ADOデンハーグ"
+      "カンブール",
+      "ユトレヒト"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17207,10 +17195,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md22-cambuur-utrecht",
+    "id": "eredivisie-2526-md22-groningen-az",
     "teams": [
-      "カンブール",
-      "ユトレヒト"
+      "フローニンゲン",
+      "AZアルクマール"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17231,10 +17219,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md22-groningen-az",
+    "id": "eredivisie-2526-md22-sittard-den-haag",
     "teams": [
-      "フローニンゲン",
-      "AZアルクマール"
+      "フォルトゥナ・シッタート",
+      "ADOデンハーグ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17279,58 +17267,22 @@
     "hasPreview": true
   },
   {
+    "id": "eredivisie-2526-md22-telstar-heerenveen",
+    "teams": [
+      "テルスター",
+      "ヘーレンフェーン"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第22節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "eredivisie-2526-md23-nec-sparta",
     "teams": [
       "NECナイメヘン",
       "スパルタ・ロッテルダム"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第23節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md23-feyenoord-telstar",
-    "teams": [
-      "フェイエノールト",
-      "テルスター"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第23節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md23-utrecht-den-haag",
-    "teams": [
-      "ユトレヒト",
-      "ADOデンハーグ"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第23節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md23-az-sittard",
-    "teams": [
-      "AZアルクマール",
-      "フォルトゥナ・シッタート"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第23節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md23-heerenveen-willem-ii",
-    "teams": [
-      "ヘーレンフェーン",
-      "ウィレムII"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17351,10 +17303,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md23-ajax-go-ahead",
+    "id": "eredivisie-2526-md23-psv-cambuur",
     "teams": [
-      "アヤックス",
-      "ゴー・アヘッド・イーグルス"
+      "PSVアイントホーフェン",
+      "カンブール"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17363,10 +17315,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md23-psv-cambuur",
+    "id": "eredivisie-2526-md23-feyenoord-telstar",
     "teams": [
-      "PSVアイントホーフェン",
-      "カンブール"
+      "フェイエノールト",
+      "テルスター"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17387,34 +17339,58 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md24-sparta-psv",
+    "id": "eredivisie-2526-md23-heerenveen-willem-ii",
     "teams": [
-      "スパルタ・ロッテルダム",
-      "PSVアイントホーフェン"
+      "ヘーレンフェーン",
+      "ウィレムII"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
-    "meta": "第24節 / 2026-27",
+    "meta": "第23節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md24-nec-az",
+    "id": "eredivisie-2526-md23-utrecht-den-haag",
     "teams": [
-      "NECナイメヘン",
-      "AZアルクマール"
+      "ユトレヒト",
+      "ADOデンハーグ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
-    "meta": "第24節 / 2026-27",
+    "meta": "第23節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md24-cambuur-zwolle",
+    "id": "eredivisie-2526-md23-ajax-go-ahead",
     "teams": [
-      "カンブール",
-      "PECズヴォレ"
+      "アヤックス",
+      "ゴー・アヘッド・イーグルス"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第23節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md23-az-sittard",
+    "teams": [
+      "AZアルクマール",
+      "フォルトゥナ・シッタート"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第23節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md24-sittard-utrecht",
+    "teams": [
+      "フォルトゥナ・シッタート",
+      "ユトレヒト"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17435,10 +17411,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md24-den-haag-twente",
+    "id": "eredivisie-2526-md24-telstar-go-ahead",
     "teams": [
-      "ADOデンハーグ",
-      "トゥエンテ"
+      "テルスター",
+      "ゴー・アヘッド・イーグルス"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17447,10 +17423,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md24-ajax-feyenoord",
+    "id": "eredivisie-2526-md24-den-haag-twente",
     "teams": [
-      "アヤックス",
-      "フェイエノールト"
+      "ADOデンハーグ",
+      "トゥエンテ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17471,10 +17447,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md24-sittard-utrecht",
+    "id": "eredivisie-2526-md24-sparta-psv",
     "teams": [
-      "フォルトゥナ・シッタート",
-      "ユトレヒト"
+      "スパルタ・ロッテルダム",
+      "PSVアイントホーフェン"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17483,10 +17459,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md24-telstar-go-ahead",
+    "id": "eredivisie-2526-md24-cambuur-zwolle",
     "teams": [
-      "テルスター",
-      "ゴー・アヘッド・イーグルス"
+      "カンブール",
+      "PECズヴォレ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17495,26 +17471,26 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md25-twente-az",
+    "id": "eredivisie-2526-md24-ajax-feyenoord",
     "teams": [
-      "トゥエンテ",
+      "アヤックス",
+      "フェイエノールト"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第24節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md24-nec-az",
+    "teams": [
+      "NECナイメヘン",
       "AZアルクマール"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
-    "meta": "第25節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md25-feyenoord-heerenveen",
-    "teams": [
-      "フェイエノールト",
-      "ヘーレンフェーン"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第25節 / 2026-27",
+    "meta": "第24節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
@@ -17543,10 +17519,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md25-den-haag-ajax",
+    "id": "eredivisie-2526-md25-twente-az",
     "teams": [
-      "ADOデンハーグ",
-      "アヤックス"
+      "トゥエンテ",
+      "AZアルクマール"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17567,10 +17543,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md25-zwolle-willem-ii",
+    "id": "eredivisie-2526-md25-feyenoord-heerenveen",
     "teams": [
-      "PECズヴォレ",
-      "ウィレムII"
+      "フェイエノールト",
+      "ヘーレンフェーン"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17579,10 +17555,22 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md25-sittard-nec",
+    "id": "eredivisie-2526-md25-den-haag-ajax",
     "teams": [
-      "フォルトゥナ・シッタート",
-      "NECナイメヘン"
+      "ADOデンハーグ",
+      "アヤックス"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第25節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md25-zwolle-willem-ii",
+    "teams": [
+      "PECズヴォレ",
+      "ウィレムII"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17603,34 +17591,34 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md26-ajax-zwolle",
+    "id": "eredivisie-2526-md25-sittard-nec",
     "teams": [
-      "アヤックス",
-      "PECズヴォレ"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第26節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md26-cambuur-den-haag",
-    "teams": [
-      "カンブール",
-      "ADOデンハーグ"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第26節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md26-excelsior-nec",
-    "teams": [
-      "エクセルシオール",
+      "フォルトゥナ・シッタート",
       "NECナイメヘン"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第25節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md26-heerenveen-sittard",
+    "teams": [
+      "ヘーレンフェーン",
+      "フォルトゥナ・シッタート"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第26節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md26-utrecht-groningen",
+    "teams": [
+      "ユトレヒト",
+      "フローニンゲン"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17663,10 +17651,46 @@
     "hasPreview": true
   },
   {
+    "id": "eredivisie-2526-md26-cambuur-den-haag",
+    "teams": [
+      "カンブール",
+      "ADOデンハーグ"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第26節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md26-excelsior-nec",
+    "teams": [
+      "エクセルシオール",
+      "NECナイメヘン"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第26節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "eredivisie-2526-md26-az-sparta",
     "teams": [
       "AZアルクマール",
       "スパルタ・ロッテルダム"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第26節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md26-ajax-zwolle",
+    "teams": [
+      "アヤックス",
+      "PECズヴォレ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17687,34 +17711,58 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md26-utrecht-groningen",
-    "teams": [
-      "ユトレヒト",
-      "フローニンゲン"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第26節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md26-heerenveen-sittard",
-    "teams": [
-      "ヘーレンフェーン",
-      "フォルトゥナ・シッタート"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第26節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md27-utrecht-sparta",
     "teams": [
       "ユトレヒト",
       "スパルタ・ロッテルダム"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第27節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md27-den-haag-willem-ii",
+    "teams": [
+      "ADOデンハーグ",
+      "ウィレムII"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第27節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md27-telstar-sittard",
+    "teams": [
+      "テルスター",
+      "フォルトゥナ・シッタート"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第27節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md27-groningen-psv",
+    "teams": [
+      "フローニンゲン",
+      "PSVアイントホーフェン"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第27節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md27-zwolle-heerenveen",
+    "teams": [
+      "PECズヴォレ",
+      "ヘーレンフェーン"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17747,22 +17795,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md27-zwolle-heerenveen",
+    "id": "eredivisie-2526-md27-twente-go-ahead",
     "teams": [
-      "PECズヴォレ",
-      "ヘーレンフェーン"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第27節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md27-telstar-sittard",
-    "teams": [
-      "テルスター",
-      "フォルトゥナ・シッタート"
+      "トゥエンテ",
+      "ゴー・アヘッド・イーグルス"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17783,54 +17819,6 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md27-groningen-psv",
-    "teams": [
-      "フローニンゲン",
-      "PSVアイントホーフェン"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第27節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md27-den-haag-willem-ii",
-    "teams": [
-      "ADOデンハーグ",
-      "ウィレムII"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第27節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md27-twente-go-ahead",
-    "teams": [
-      "トゥエンテ",
-      "ゴー・アヘッド・イーグルス"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第27節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md28-psv-az",
-    "teams": [
-      "PSVアイントホーフェン",
-      "AZアルクマール"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第28節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md28-sittard-feyenoord",
     "teams": [
       "フォルトゥナ・シッタート",
@@ -17843,10 +17831,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md28-heerenveen-groningen",
+    "id": "eredivisie-2526-md28-go-ahead-nec",
     "teams": [
-      "ヘーレンフェーン",
-      "フローニンゲン"
+      "ゴー・アヘッド・イーグルス",
+      "NECナイメヘン"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17855,10 +17843,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md28-ajax-twente",
+    "id": "eredivisie-2526-md28-psv-az",
     "teams": [
-      "アヤックス",
-      "トゥエンテ"
+      "PSVアイントホーフェン",
+      "AZアルクマール"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -17891,30 +17879,6 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md28-sparta-den-haag",
-    "teams": [
-      "スパルタ・ロッテルダム",
-      "ADOデンハーグ"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第28節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md28-go-ahead-nec",
-    "teams": [
-      "ゴー・アヘッド・イーグルス",
-      "NECナイメヘン"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第28節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md28-willem-ii-utrecht",
     "teams": [
       "ウィレムII",
@@ -17927,38 +17891,38 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md29-den-haag-feyenoord",
+    "id": "eredivisie-2526-md28-heerenveen-groningen",
     "teams": [
-      "ADOデンハーグ",
-      "フェイエノールト"
+      "ヘーレンフェーン",
+      "フローニンゲン"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
-    "meta": "第29節 / 2026-27",
+    "meta": "第28節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md29-cambuur-sittard",
+    "id": "eredivisie-2526-md28-sparta-den-haag",
     "teams": [
-      "カンブール",
-      "フォルトゥナ・シッタート"
+      "スパルタ・ロッテルダム",
+      "ADOデンハーグ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
-    "meta": "第29節 / 2026-27",
+    "meta": "第28節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md29-nec-heerenveen",
+    "id": "eredivisie-2526-md28-ajax-twente",
     "teams": [
-      "NECナイメヘン",
-      "ヘーレンフェーン"
+      "アヤックス",
+      "トゥエンテ"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
-    "meta": "第29節 / 2026-27",
+    "meta": "第28節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
@@ -17975,34 +17939,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md29-willem-ii-az",
+    "id": "eredivisie-2526-md29-cambuur-sittard",
     "teams": [
-      "ウィレムII",
-      "AZアルクマール"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第29節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md29-utrecht-ajax",
-    "teams": [
-      "ユトレヒト",
-      "アヤックス"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第29節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md29-telstar-twente",
-    "teams": [
-      "テルスター",
-      "トゥエンテ"
+      "カンブール",
+      "フォルトゥナ・シッタート"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -18035,6 +17975,66 @@
     "hasPreview": true
   },
   {
+    "id": "eredivisie-2526-md29-den-haag-feyenoord",
+    "teams": [
+      "ADOデンハーグ",
+      "フェイエノールト"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第29節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md29-nec-heerenveen",
+    "teams": [
+      "NECナイメヘン",
+      "ヘーレンフェーン"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第29節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md29-utrecht-ajax",
+    "teams": [
+      "ユトレヒト",
+      "アヤックス"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第29節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md29-willem-ii-az",
+    "teams": [
+      "ウィレムII",
+      "AZアルクマール"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第29節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md29-telstar-twente",
+    "teams": [
+      "テルスター",
+      "トゥエンテ"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第29節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "eredivisie-2526-md30-twente-nec",
     "teams": [
       "トゥエンテ",
@@ -18047,58 +18047,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md30-heerenveen-den-haag",
-    "teams": [
-      "ヘーレンフェーン",
-      "ADOデンハーグ"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第30節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md30-excelsior-willem-ii",
-    "teams": [
-      "エクセルシオール",
-      "ウィレムII"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第30節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md30-go-ahead-utrecht",
-    "teams": [
-      "ゴー・アヘッド・イーグルス",
-      "ユトレヒト"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第30節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md30-az-cambuur",
     "teams": [
       "AZアルクマール",
       "カンブール"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第30節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md30-zwolle-telstar",
-    "teams": [
-      "PECズヴォレ",
-      "テルスター"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -18131,6 +18083,42 @@
     "hasPreview": true
   },
   {
+    "id": "eredivisie-2526-md30-zwolle-telstar",
+    "teams": [
+      "PECズヴォレ",
+      "テルスター"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第30節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md30-go-ahead-utrecht",
+    "teams": [
+      "ゴー・アヘッド・イーグルス",
+      "ユトレヒト"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第30節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md30-excelsior-willem-ii",
+    "teams": [
+      "エクセルシオール",
+      "ウィレムII"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第30節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "eredivisie-2526-md30-psv-ajax",
     "teams": [
       "PSVアイントホーフェン",
@@ -18139,6 +18127,54 @@
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
     "meta": "第30節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md30-heerenveen-den-haag",
+    "teams": [
+      "ヘーレンフェーン",
+      "ADOデンハーグ"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第30節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md31-excelsior-cambuur",
+    "teams": [
+      "エクセルシオール",
+      "カンブール"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第31節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md31-feyenoord-willem-ii",
+    "teams": [
+      "フェイエノールト",
+      "ウィレムII"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第31節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md31-heerenveen-utrecht",
+    "teams": [
+      "ヘーレンフェーン",
+      "ユトレヒト"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第31節 / 2026-27",
     "players": [],
     "hasPreview": true
   },
@@ -18155,10 +18191,22 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md31-heerenveen-utrecht",
+    "id": "eredivisie-2526-md31-nec-zwolle",
     "teams": [
-      "ヘーレンフェーン",
-      "ユトレヒト"
+      "NECナイメヘン",
+      "PECズヴォレ"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第31節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md31-telstar-az",
+    "teams": [
+      "テルスター",
+      "AZアルクマール"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -18191,18 +18239,6 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md31-nec-zwolle",
-    "teams": [
-      "NECナイメヘン",
-      "PECズヴォレ"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第31節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
     "id": "eredivisie-2526-md31-ajax-sittard",
     "teams": [
       "アヤックス",
@@ -18215,70 +18251,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md31-excelsior-cambuur",
+    "id": "eredivisie-2526-md32-den-haag-nec",
     "teams": [
-      "エクセルシオール",
-      "カンブール"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第31節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md31-telstar-az",
-    "teams": [
-      "テルスター",
-      "AZアルクマール"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第31節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md31-feyenoord-willem-ii",
-    "teams": [
-      "フェイエノールト",
-      "ウィレムII"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第31節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md32-psv-excelsior",
-    "teams": [
-      "PSVアイントホーフェン",
-      "エクセルシオール"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第32節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md32-utrecht-feyenoord",
-    "teams": [
-      "ユトレヒト",
-      "フェイエノールト"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第32節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md32-twente-groningen",
-    "teams": [
-      "トゥエンテ",
-      "フローニンゲン"
+      "ADOデンハーグ",
+      "NECナイメヘン"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -18299,10 +18275,46 @@
     "hasPreview": true
   },
   {
+    "id": "eredivisie-2526-md32-psv-excelsior",
+    "teams": [
+      "PSVアイントホーフェン",
+      "エクセルシオール"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第32節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md32-willem-ii-telstar",
+    "teams": [
+      "ウィレムII",
+      "テルスター"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第32節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "eredivisie-2526-md32-sittard-go-ahead",
     "teams": [
       "フォルトゥナ・シッタート",
       "ゴー・アヘッド・イーグルス"
+    ],
+    "league": "eredivisie",
+    "leagueName": "エールディヴィジ",
+    "meta": "第32節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "eredivisie-2526-md32-utrecht-feyenoord",
+    "teams": [
+      "ユトレヒト",
+      "フェイエノールト"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -18335,22 +18347,10 @@
     "hasPreview": true
   },
   {
-    "id": "eredivisie-2526-md32-den-haag-nec",
+    "id": "eredivisie-2526-md32-twente-groningen",
     "teams": [
-      "ADOデンハーグ",
-      "NECナイメヘン"
-    ],
-    "league": "eredivisie",
-    "leagueName": "エールディヴィジ",
-    "meta": "第32節 / 2026-27",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "eredivisie-2526-md32-willem-ii-telstar",
-    "teams": [
-      "ウィレムII",
-      "テルスター"
+      "トゥエンテ",
+      "フローニンゲン"
     ],
     "league": "eredivisie",
     "leagueName": "エールディヴィジ",
@@ -29219,18 +29219,6 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md19-valencia-malaga",
-    "teams": [
-      "バレンシア",
-      "マラガ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第19節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
     "id": "laliga-2526-md19-real-madrid-levante",
     "teams": [
       "レアル・マドリード",
@@ -29259,6 +29247,18 @@
     "teams": [
       "エスパニョール",
       "ベティス"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第19節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md19-valencia-malaga",
+    "teams": [
+      "バレンシア",
+      "マラガ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
