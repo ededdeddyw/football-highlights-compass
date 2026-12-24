@@ -2229,10 +2229,10 @@
     {
       "matchday": 21,
       "dateUTC": "2027-01-23T14:00:00Z",
-      "home": "ジェノア",
-      "away": "パルマ",
-      "homeSlug": "genoa",
-      "awaySlug": "parma",
+      "home": "フィオレンティーナ",
+      "away": "サッスオーロ",
+      "homeSlug": "fiorentina",
+      "awaySlug": "sassuolo",
       "finished": false,
       "score": "",
       "videoId": ""
@@ -2262,10 +2262,10 @@
     {
       "matchday": 21,
       "dateUTC": "2027-01-24T11:30:00Z",
-      "home": "フィオレンティーナ",
-      "away": "サッスオーロ",
-      "homeSlug": "fiorentina",
-      "awaySlug": "sassuolo",
+      "home": "ジェノア",
+      "away": "パルマ",
+      "homeSlug": "genoa",
+      "awaySlug": "parma",
       "finished": false,
       "score": "",
       "videoId": ""
