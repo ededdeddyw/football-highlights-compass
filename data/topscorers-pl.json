@@ -2,7 +2,7 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "scorers": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "goals": 9,
       "assists": 2,
       "pens": 1,
-      "apps": 16,
+      "apps": 17,
       "nat": "England"
     },
     {
@@ -31,7 +31,7 @@
       "goals": 9,
       "assists": 1,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "Senegal"
     },
     {
