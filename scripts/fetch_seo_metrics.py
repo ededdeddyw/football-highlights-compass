@@ -97,6 +97,28 @@ def _gsc_rows(service, start, end, dim, limit=15, fetch_limit=1000):
     return rows[:limit]
 
 
+def _gsc_daily(service, start, end):
+    """日別の合計。7日合計では見えない「いつ変わったか」を特定するため。"""
+    r = _gsc_query(service, start, end, dimensions=["date"], row_limit=100)
+    return sorted(r.get("rows", []), key=lambda x: x["keys"][0])
+
+
+def _gsc_compare(service, today, dim):
+    """直近7日と、その前の7日を行単位で比較する（期間は重ならない）。
+
+    GSC は直近2〜3日が未確定のため、3日前を終端にして両期間を同じ条件に揃える。
+    """
+    def period(offset):
+        end = today - datetime.timedelta(days=offset)
+        start = end - datetime.timedelta(days=6)
+        rows = _gsc_rows(service, start.isoformat(), end.isoformat(), dim, limit=None, fetch_limit=25000)
+        return {x["key"]: x for x in rows}
+
+    cur, prev = period(3), period(10)
+    zero = {"clicks": 0, "impressions": 0, "position": None}
+    return [{"key": k, "cur": cur.get(k, zero), "prev": prev.get(k, zero)} for k in cur.keys() | prev.keys()]
+
+
 def _gsc_index_counts(service):
     """サイトマップの submitted/indexed（インデックス件数の目安）。best-effort。"""
     try:
@@ -193,6 +215,48 @@ def _delta(cur, prev):
     return f"↑{d:g}" if d > 0 else f"↓{abs(d):g}"
 
 
+def _diagnostic_lines(gsc, ga):
+    """急落・急伸の原因を特定するためのセクション。"""
+    out = []
+
+    def table(title, header, rows):
+        out.append(f"## {title}")
+        if rows:
+            out.append("| " + " | ".join(header) + " |")
+            out.append("|---|" + "---:|" * (len(header) - 1))
+            out.extend("| " + " | ".join(str(c) for c in row) + " |" for row in rows)
+        else:
+            out.append("（データなし）")
+        out.append("")
+
+    def pos(x):
+        return "-" if x["position"] is None else f"{x['position']:.1f}"
+
+    def cmp_rows(rows):
+        return [[
+            (x["key"].replace(SITE.rstrip("/"), "") or "/").replace("|", "\\|"),
+            f"{x['prev']['clicks']}→{x['cur']['clicks']}",
+            f"{x['prev']['impressions']}→{x['cur']['impressions']}",
+            f"{pos(x['prev'])}→{pos(x['cur'])}",
+        ] for x in rows]
+
+    table("📅 GSC 日別（直近21日・末尾2〜3日は未確定）", ["日付", "クリック", "表示", "平均順位"], [
+        [x["keys"][0], int(x["clicks"]), int(x["impressions"]), f"{x['position']:.1f}"]
+        for x in gsc.get("daily", [])])
+    for name, key in (("ページ", "cmp_page"), ("クエリ", "cmp_query")):
+        rows = gsc.get(key, [])
+        header = [name, "クリック", "表示", "平均順位"]
+        lost = sorted((x for x in rows if x["cur"]["clicks"] < x["prev"]["clicks"]),
+                      key=lambda x: (x["cur"]["clicks"] - x["prev"]["clicks"], -x["prev"]["impressions"], x["key"]))
+        table(f"📉 クリックが減った{name}（前の7日→直近7日・3日前まで）", header, cmp_rows(lost[:15]))
+        grown = sorted((x for x in rows if x["cur"]["impressions"] > x["prev"]["impressions"]),
+                       key=lambda x: (x["prev"]["impressions"] - x["cur"]["impressions"], x["key"]))
+        table(f"📊 表示が増えた{name}（前の7日→直近7日・3日前まで）", header, cmp_rows(grown[:15]))
+    table("🤖 Direct の内訳（GA・7日）", ["国 / ブラウザ / OS", "セッション", "エンゲージ"], [
+        [" / ".join(x["dims"][1:]), x["mets"][0], x["mets"][1]] for x in ga.get("direct", [])])
+    return out
+
+
 def main():
     today = datetime.date.today()
     end = today.isoformat()
@@ -233,7 +297,18 @@ def main():
             errors.append("GSC(カテゴリ別): " + str(e))
             traceback.print_exc()
 
+    # 急変の原因調査用（日別推移・ページ/クエリの前週比較）
+    if svc is not None:
+        try:
+            gsc["daily"] = _gsc_daily(svc, (today - datetime.timedelta(days=21)).isoformat(), end)
+            gsc["cmp_page"] = _gsc_compare(svc, today, "page")
+            gsc["cmp_query"] = _gsc_compare(svc, today, "query")
+        except Exception as e:  # noqa: BLE001
+            errors.append("GSC(前週比較): " + str(e))
+            traceback.print_exc()
+
     # GA4
+    cli = None
     try:
         cli = _ga_client()
         ga["channels"] = _ga_report(
@@ -246,6 +321,18 @@ def main():
     except Exception as e:  # noqa: BLE001
         errors.append("GA4: " + str(e))
         traceback.print_exc()
+
+    # Direct の内訳（botとみられる大量アクセスの切り分け用）
+    if cli is not None:
+        try:
+            rows = _ga_report(
+                cli, ["sessionDefaultChannelGroup", "country", "browser", "operatingSystem"],
+                ["sessions", "engagedSessions"], start="7daysAgo", limit=1000)
+            ga["direct"] = sorted(
+                (x for x in rows if x["dims"][0] == "Direct"), key=lambda x: -int(x["mets"][0]))[:10]
+        except Exception as e:  # noqa: BLE001
+            errors.append("GA4(Direct内訳): " + str(e))
+            traceback.print_exc()
 
     # 履歴に追記
     t7 = gsc["t7"] or {}
@@ -379,6 +466,8 @@ def main():
     else:
         lines.append("（データなし・GSC取得に失敗した可能性）")
     lines.append("")
+
+    lines.extend(_diagnostic_lines(gsc, ga))
 
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")

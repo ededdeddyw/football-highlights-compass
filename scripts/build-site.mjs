@@ -4738,7 +4738,25 @@ function stabilizeDates(){
   const sorted = {}; for (const k of Object.keys(next).sort()) sorted[k] = next[k];
   writeFileSync('data/page-modified.json', JSON.stringify(sorted));
   console.log(`更新日安定化: 据え置き ${held} / 更新(新規・変更) ${bumped} ページ`);
+  return next;
 }
-stabilizeDates();
+// sitemap の lastmod を「そのページの内容が実際に変わった日」に揃える。試合日をそのまま入れると
+// 未来の試合で未来日になり、毎ビルドの TODAY を入れると実態とずれて、Google に lastmod を信用されなくなる。
+// 実績日が無いページは元の値を使い、未来日だけは誤りなので lastmod ごと省く。
+function fixSitemapLastmod(modified){
+  const file = 'site/sitemap.xml';
+  let fromMap = 0, dropped = 0;
+  const out = readFileSync(file, 'utf8').replace(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g, (m, loc, date) => {
+    let rel = loc.slice(DOMAIN.length + 1);
+    if (rel === '' || rel.endsWith('/')) rel += 'index.html';
+    const d = modified[rel]?.d;
+    if (d) { fromMap++; return `<loc>${loc}</loc><lastmod>${d}</lastmod>`; }
+    if (date > TODAY) { dropped++; return `<loc>${loc}</loc>`; }
+    return m;
+  });
+  writeFileSync(file, out);
+  console.log(`sitemap lastmod: 実更新日 ${fromMap} / 未来日のため省略 ${dropped}`);
+}
+fixSitemapLastmod(stabilizeDates());
 
 console.log(`試合ページ: ${slugs.length} / 国: ${nc} / クラブ: ${ncl} / sitemap URL: ${slugs.length + new Set(Object.values(ENTITY_PAGES)).size + 1}`);
