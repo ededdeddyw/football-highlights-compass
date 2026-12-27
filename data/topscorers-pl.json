@@ -2,20 +2,30 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "scorers": [
     {
       "rank": 1,
       "name": "Erling Haaland",
       "team": "マンチェスター・シティ",
-      "goals": 15,
-      "assists": null,
+      "goals": 16,
+      "assists": 1,
       "pens": 1,
-      "apps": 16,
+      "apps": 17,
       "nat": "Norway"
     },
     {
       "rank": 2,
+      "name": "Nicolas Jackson",
+      "team": "アストン・ヴィラ",
+      "goals": 10,
+      "assists": 1,
+      "pens": null,
+      "apps": 16,
+      "nat": "Senegal"
+    },
+    {
+      "rank": 3,
       "name": "Dominic Calvert-Lewin",
       "team": "リーズ",
       "goals": 9,
@@ -25,23 +35,13 @@
       "nat": "England"
     },
     {
-      "rank": 3,
-      "name": "Nicolas Jackson",
-      "team": "アストン・ヴィラ",
-      "goals": 9,
-      "assists": 1,
-      "pens": null,
-      "apps": 16,
-      "nat": "Senegal"
-    },
-    {
       "rank": 4,
       "name": "Harvey Barnes",
       "team": "ニューカッスル",
       "goals": 8,
       "assists": 3,
       "pens": 1,
-      "apps": 16,
+      "apps": 17,
       "nat": "England"
     },
     {
@@ -61,7 +61,7 @@
       "goals": 7,
       "assists": 2,
       "pens": null,
-      "apps": 16,
+      "apps": 17,
       "nat": "France"
     },
     {
@@ -71,7 +71,7 @@
       "goals": 7,
       "assists": null,
       "pens": null,
-      "apps": 15,
+      "apps": 16,
       "nat": "Sweden"
     },
     {
@@ -111,7 +111,7 @@
       "goals": 6,
       "assists": 1,
       "pens": null,
-      "apps": 16,
+      "apps": 17,
       "nat": "England"
     },
     {
@@ -131,7 +131,7 @@
       "goals": 6,
       "assists": 4,
       "pens": 2,
-      "apps": 16,
+      "apps": 17,
       "nat": "Germany"
     },
     {
@@ -141,7 +141,7 @@
       "goals": 6,
       "assists": 5,
       "pens": null,
-      "apps": 16,
+      "apps": 17,
       "nat": "Brazil"
     },
     {
