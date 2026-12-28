@@ -1,5 +1,41 @@
 [
   {
+    "id": "tJCa7hRF738",
+    "teams": [
+      "クリスタル・パレス",
+      "アーセナル"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第17節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "Sbvv4wy4wmc",
+    "teams": [
+      "マンチェスター・ユナイテッド",
+      "ノッティンガム・フォレスト"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第17節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "tl0nP8kKOog",
+    "teams": [
+      "コベントリー",
+      "チェルシー"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第17節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "EOk1ytl9YTI",
     "teams": [
       "ニューカッスル",
@@ -9,7 +45,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第17節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "LNfgMlV6SX4",
@@ -21,7 +57,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第17節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "eglEWsWUauI",
@@ -33,7 +69,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第17節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "YxQH9dh6CC0",
@@ -45,7 +81,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第17節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "UUPoqOafNts",
@@ -57,7 +93,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第17節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "aM5qJ-B5K0Y",
@@ -69,7 +105,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第17節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "x08iV1K5J34",
@@ -81,7 +117,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第17節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "4Xh2J4SzQk8",
@@ -920,42 +956,6 @@
     "league": "laliga",
     "leagueName": "ラ・リーガ",
     "meta": "ラ・リーガ 第16節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "96-TMZnsNl4",
-    "teams": [
-      "レバンテ",
-      "アラベス"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "ラ・リーガ 第16節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "-QTU1XjdK4A",
-    "teams": [
-      "ニース",
-      "ランス"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "リーグアン 第14節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "6tMma1Oj-V0",
-    "teams": [
-      "アンジェ",
-      "ストラスブール"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "リーグアン 第14節",
     "players": [],
     "hasPreview": true
   },
@@ -5183,10 +5183,46 @@
     "hasPreview": true
   },
   {
+    "id": "belgium-2526-md16-anderlecht-sint-truiden",
+    "teams": [
+      "アンデルレヒト",
+      "シント＝トロイデン"
+    ],
+    "league": "belgium",
+    "leagueName": "ベルギー・プロリーグ",
+    "meta": "第16節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
     "id": "belgium-2526-md16-club-brugge-charleroi",
     "teams": [
       "クルブ・ブルッヘ",
       "シャルルロワ"
+    ],
+    "league": "belgium",
+    "leagueName": "ベルギー・プロリーグ",
+    "meta": "第16節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "belgium-2526-md16-genk-x-ロンメル",
+    "teams": [
+      "ヘンク",
+      "ロンメル"
+    ],
+    "league": "belgium",
+    "leagueName": "ベルギー・プロリーグ",
+    "meta": "第16節 / 2026-27",
+    "players": [],
+    "hasPreview": true
+  },
+  {
+    "id": "belgium-2526-md16-gent-antwerp",
+    "teams": [
+      "ヘント",
+      "アントワープ"
     ],
     "league": "belgium",
     "leagueName": "ベルギー・プロリーグ",
