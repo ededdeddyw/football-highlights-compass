@@ -2,7 +2,7 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "scorers": [
     {
       "rank": 1,
@@ -36,6 +36,16 @@
     },
     {
       "rank": 4,
+      "name": "João Pedro",
+      "team": "チェルシー",
+      "goals": 8,
+      "assists": 3,
+      "pens": null,
+      "apps": 8,
+      "nat": "Brazil"
+    },
+    {
+      "rank": 5,
       "name": "Harvey Barnes",
       "team": "ニューカッスル",
       "goals": 8,
@@ -45,7 +55,7 @@
       "nat": "England"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Alysson",
       "team": "アストン・ヴィラ",
       "goals": 8,
@@ -55,7 +65,17 @@
       "nat": "Brazil"
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "name": "Kai Havertz",
+      "team": "アーセナル",
+      "goals": 7,
+      "assists": 1,
+      "pens": 1,
+      "apps": 17,
+      "nat": "Germany"
+    },
+    {
+      "rank": 8,
       "name": "Thierno Barry",
       "team": "エバートン",
       "goals": 7,
@@ -65,7 +85,7 @@
       "nat": "France"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "name": "Alexander Isak",
       "team": "リバプール",
       "goals": 7,
@@ -75,17 +95,17 @@
       "nat": "Sweden"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "name": "Bruno Fernandes",
       "team": "マンチェスター・ユナイテッド",
       "goals": 7,
-      "assists": 4,
+      "assists": 5,
       "pens": 3,
-      "apps": 16,
+      "apps": 17,
       "nat": "Portugal"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "name": "Oliver McBurnie",
       "team": "ハル・シティ",
       "goals": 7,
@@ -95,17 +115,7 @@
       "nat": "Scotland"
     },
     {
-      "rank": 10,
-      "name": "Kai Havertz",
-      "team": "アーセナル",
-      "goals": 6,
-      "assists": 1,
-      "pens": 1,
-      "apps": 16,
-      "nat": "Germany"
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "name": "Marcus Tavernier",
       "team": "ボーンマス",
       "goals": 6,
@@ -115,17 +125,17 @@
       "nat": "England"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Morgan Rogers",
       "team": "チェルシー",
       "goals": 6,
-      "assists": 2,
+      "assists": 3,
       "pens": null,
-      "apps": 16,
+      "apps": 17,
       "nat": "England"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Pascal Groß",
       "team": "ブライトン",
       "goals": 6,
@@ -135,7 +145,7 @@
       "nat": "Germany"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Evanilson",
       "team": "ボーンマス",
       "goals": 6,
@@ -143,16 +153,6 @@
       "pens": null,
       "apps": 17,
       "nat": "Brazil"
-    },
-    {
-      "rank": 15,
-      "name": "Martin Ødegaard",
-      "team": "アーセナル",
-      "goals": 5,
-      "assists": 1,
-      "pens": 1,
-      "apps": 16,
-      "nat": "Norway"
     }
   ]
 }

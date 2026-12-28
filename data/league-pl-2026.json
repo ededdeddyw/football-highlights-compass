@@ -1848,8 +1848,8 @@
       "away": "チェルシー",
       "homeSlug": "coventry-city",
       "awaySlug": "chelsea",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-3",
       "videoId": "tl0nP8kKOog"
     },
     {
@@ -1859,8 +1859,8 @@
       "away": "ノッティンガム・フォレスト",
       "homeSlug": "man-united",
       "awaySlug": "nottingham",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": "Sbvv4wy4wmc"
     },
     {
@@ -1870,8 +1870,8 @@
       "away": "アーセナル",
       "homeSlug": "crystal-palace",
       "awaySlug": "arsenal",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "tJCa7hRF738"
     },
     {
