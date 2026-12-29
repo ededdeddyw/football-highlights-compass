@@ -29351,22 +29351,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md20-malaga-real-madrid",
+    "id": "laliga-2526-md20-levante-espanyol",
     "teams": [
-      "マラガ",
-      "レアル・マドリード"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md20-barca-elche",
-    "teams": [
-      "バルセロナ",
-      "エルチェ"
+      "レバンテ",
+      "エスパニョール"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -29387,58 +29375,10 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md20-santander-osasuna",
+    "id": "laliga-2526-md20-atleti-real-sociedad",
     "teams": [
-      "ラシン・サンタンデール",
-      "オサスナ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md20-levante-espanyol",
-    "teams": [
-      "レバンテ",
-      "エスパニョール"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md20-celta-valencia",
-    "teams": [
-      "セルタ",
-      "バレンシア"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md20-getafe-athletic",
-    "teams": [
-      "ヘタフェ",
-      "アスレティック・ビルバオ"
-    ],
-    "league": "laliga",
-    "leagueName": "ラ・リーガ",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "laliga-2526-md20-rayo-vallecano-sevilla-fc",
-    "teams": [
-      "ラーヨ・バジェカーノ",
-      "セビージャ"
+      "アトレティコ・マドリード",
+      "レアル・ソシエダ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
@@ -29459,10 +29399,70 @@
     "hasPreview": false
   },
   {
-    "id": "laliga-2526-md20-atleti-real-sociedad",
+    "id": "laliga-2526-md20-malaga-real-madrid",
     "teams": [
-      "アトレティコ・マドリード",
-      "レアル・ソシエダ"
+      "マラガ",
+      "レアル・マドリード"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md20-getafe-athletic",
+    "teams": [
+      "ヘタフェ",
+      "アスレティック・ビルバオ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md20-barca-elche",
+    "teams": [
+      "バルセロナ",
+      "エルチェ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md20-rayo-vallecano-sevilla-fc",
+    "teams": [
+      "ラーヨ・バジェカーノ",
+      "セビージャ"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md20-celta-valencia",
+    "teams": [
+      "セルタ",
+      "バレンシア"
+    ],
+    "league": "laliga",
+    "leagueName": "ラ・リーガ",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "laliga-2526-md20-santander-osasuna",
+    "teams": [
+      "ラシン・サンタンデール",
+      "オサスナ"
     ],
     "league": "laliga",
     "leagueName": "ラ・リーガ",
