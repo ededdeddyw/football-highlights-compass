@@ -32,6 +32,17 @@ try {
 const readJson = (p, d) => { try { return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : d; } catch { return d; } };
 const INDEX = readJson(IDX_FILE, []);
 const PREVIEWS = readJson(OUT_FILE, {});
+// 選手の所属の取り違え対策: 登録選手(data/players.json)の所属クラブが対戦カードに無いのに名前が出る項目は捨てる。
+const ROSTER = (readJson('data/players.json', {}).players || []).filter(p => p.iso === 'jp' && p.club);
+const nrmTeam = s => String(s || '').replace(/ヴァ/g, 'バ').replace(/ヴィ/g, 'ビ').replace(/ヴ/g, 'ブ').replace(/[・＝=\s]/g, '');
+const NATIONAL = new Set(['wc', 'nations', 'jpn']);
+function misplacedPlayer(text, m) {
+  if (NATIONAL.has(m.league) || m.teams.includes('日本')) return '';
+  const teams = m.teams.map(nrmTeam);
+  const hit = ROSTER.find(p => text.includes(p.name) && !(m.players || []).some(n => n.includes(p.name))
+    && !teams.some(t => t.includes(nrmTeam(p.club)) || nrmTeam(p.club).includes(t)));
+  return hit ? hit.name : '';
+}
 
 // 対象: まだ記事が無く、両チームが分かる試合（文脈が書けるもの）。--ids 指定時はそれを優先。
 let pending = INDEX.filter(m => m && m.id && Array.isArray(m.teams) && m.teams.length >= 1 && !PREVIEWS[m.id]);
@@ -102,6 +113,7 @@ icon は次のキーから、そのポイントの内容に最も合うものを
 - **「下した」「制した」「勝利した」「敗れた」「破った」など勝敗を断定する動詞も、過去の試合を含めて使わない。**「互いに譲らない」「見応えのある一戦が多い」のように、勝敗を断定しない書き方にする。
 - **事実の捏造を絶対にしない**。過去の対戦成績・対戦回数・どちらが勝ったか・優勝回数・移籍先・在籍年・具体的な数字や日付は、確実に知っている場合だけ書く。少しでも不確かなら断定せず「過去にも対戦がある両国です」のように一般化し、勝者や回数を作らない。憶測で数字や勝敗を書かない。
 - **具体的な年号・在籍年・優勝回数・対戦成績・「通算◯」「◯回目」などの数字は書かない**（確実でも不要。曖昧なら尚更）。「直近の試合で決勝点をアシストした」のような特定試合の個別プレーの断定も、確認できないため書かない。選手は「広く知られた持ち味・役割」の範囲で紹介する。
+- **入力に「この試合に関係する日本人選手」が無い場合は、日本人選手の名前を一切出さない。**選手の所属クラブは移籍で変わるため、記憶を頼りに「◯◯所属の△△」と書かない。
 - 迷ったら、確実に言える一般的な特徴（プレースタイル、大会での大まかな立ち位置、広く知られた選手）に寄せる。
 - 落ち着いた紹介の筆致にし、誇張しない。
 - **同じ言い回しの使い回しを避ける。**「スタイルの対比」「見応えのある一戦」「中位争い」等のありふれた決まり文句だけで埋めない。その試合ならではの具体（注目選手、会場、順位の文脈、所属クラブの話題など確かに言えること）を優先し、書ける見どころが少なければ無理に増やさず2〜3個でよい。
@@ -166,6 +178,12 @@ for (const m of pending) {
     if (raw) pv = parsePreview(raw);
   }
   if (!pv) { console.log(`  ✗ スキップ（JSON不正/ポイント不足） ${m.id} ${m.teams.join(' vs ')}`); continue; }
+  pv.points = pv.points.filter(p => {
+    const who = misplacedPlayer(p.title + ' ' + p.body, m);
+    if (who) console.log(`  - 項目を除外（所属不一致: ${who}） ${m.id}`);
+    return !who;
+  });
+  if (pv.points.length < 2 || misplacedPlayer(pv.lead, m)) { console.log(`  ✗ スキップ（選手の所属不一致） ${m.id} ${m.teams.join(' vs ')}`); continue; }
   const combined = [pv.lead, ...pv.points.map(p => p.title + ' ' + p.body)].join(' ');
   if (looksSpoilery(combined)) { console.log(`  ✗ スキップ（ネタバレ疑い） ${m.id} ${m.teams.join(' vs ')}`); continue; }
   PREVIEWS[m.id] = { lead: pv.lead, points: pv.points, teams: m.teams, ts: process.env.RUN_DATE || '' };
