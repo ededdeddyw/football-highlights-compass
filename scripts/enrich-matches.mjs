@@ -44,6 +44,9 @@ function misplacedPlayer(text, m) {
   return hit ? hit.name : '';
 }
 
+// 文字化け・外国語の混入（キリル文字、「プレー style の対比」のような日本語文中の英単語など）がある記事は保存しない。
+const looksGarbled = text => /[\ufffd\u0400-\u04ff\u0600-\u06ff\u0e00-\u0e7f\uac00-\ud7af们这为时对战队员进还让说场]|(?<![A-Za-z])[a-z]{4,}(?![A-Za-z])/.test(text);
+
 // 対象: まだ記事が無く、両チームが分かる試合（文脈が書けるもの）。--ids 指定時はそれを優先。
 let pending = INDEX.filter(m => m && m.id && Array.isArray(m.teams) && m.teams.length >= 1 && !PREVIEWS[m.id]);
 if (ONLY_IDS) pending = INDEX.filter(m => m && ONLY_IDS.has(m.id));
@@ -185,6 +188,7 @@ for (const m of pending) {
   });
   if (pv.points.length < 2 || misplacedPlayer(pv.lead, m)) { console.log(`  ✗ スキップ（選手の所属不一致） ${m.id} ${m.teams.join(' vs ')}`); continue; }
   const combined = [pv.lead, ...pv.points.map(p => p.title + ' ' + p.body)].join(' ');
+  if (looksGarbled(combined)) { console.log(`  ✗ スキップ（文字化け・外国語混入） ${m.id} ${m.teams.join(' vs ')}`); continue; }
   if (looksSpoilery(combined)) { console.log(`  ✗ スキップ（ネタバレ疑い） ${m.id} ${m.teams.join(' vs ')}`); continue; }
   PREVIEWS[m.id] = { lead: pv.lead, points: pv.points, teams: m.teams, ts: process.env.RUN_DATE || '' };
   added.push(`${m.id}  ${m.teams.join(' vs ')}（ポイント${pv.points.length}個）`);
