@@ -1881,8 +1881,8 @@
       "away": "リーズ",
       "homeSlug": "hull-city",
       "awaySlug": "leeds-united",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-5",
       "videoId": "nFUjGCxl1F8"
     },
     {
@@ -1892,8 +1892,8 @@
       "away": "ブライトン",
       "homeSlug": "tottenham",
       "awaySlug": "brighton-hove",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-1",
       "videoId": "Mhsas3zl2Uo"
     },
     {
@@ -1903,8 +1903,8 @@
       "away": "マンチェスター・シティ",
       "homeSlug": "everton",
       "awaySlug": "man-city",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-0",
       "videoId": "v7WyxSlvblQ"
     },
     {
