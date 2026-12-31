@@ -1914,8 +1914,8 @@
       "away": "アーセナル",
       "homeSlug": "fulham",
       "awaySlug": "arsenal",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-2",
       "videoId": "YnssduqxiPk"
     },
     {
@@ -1925,8 +1925,8 @@
       "away": "ブレントフォード",
       "homeSlug": "coventry-city",
       "awaySlug": "brentford",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "1-3",
       "videoId": "w0HsdEktFCQ"
     },
     {
@@ -1936,8 +1936,8 @@
       "away": "ノッティンガム・フォレスト",
       "homeSlug": "newcastle",
       "awaySlug": "nottingham",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-2",
       "videoId": "tAwK9HQ2vJU"
     },
     {
@@ -1947,8 +1947,8 @@
       "away": "サンダーランド",
       "homeSlug": "man-united",
       "awaySlug": "sunderland",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-0",
       "videoId": "mhm-07JFdsU"
     },
     {
@@ -1958,8 +1958,8 @@
       "away": "ボーンマス",
       "homeSlug": "crystal-palace",
       "awaySlug": "bournemouth",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-2",
       "videoId": "LFA3GuESyPo"
     },
     {
@@ -1969,8 +1969,8 @@
       "away": "リバプール",
       "homeSlug": "aston-villa",
       "awaySlug": "liverpool",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "2-5",
       "videoId": "4HvMSH9sdl0"
     },
     {
@@ -1980,8 +1980,8 @@
       "away": "チェルシー",
       "homeSlug": "ipswich-town",
       "awaySlug": "chelsea",
-      "finished": false,
-      "score": "",
+      "finished": true,
+      "score": "0-4",
       "videoId": "2TcglCtfxAg"
     },
     {
