@@ -1,5 +1,89 @@
 [
   {
+    "id": "4HvMSH9sdl0",
+    "teams": [
+      "アストン・ヴィラ",
+      "リバプール"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第18節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "2TcglCtfxAg",
+    "teams": [
+      "イプスウィッチ",
+      "チェルシー"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第18節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "YnssduqxiPk",
+    "teams": [
+      "フラム",
+      "アーセナル"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第18節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "w0HsdEktFCQ",
+    "teams": [
+      "コベントリー",
+      "ブレントフォード"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第18節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "tAwK9HQ2vJU",
+    "teams": [
+      "ニューカッスル",
+      "ノッティンガム・フォレスト"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第18節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "mhm-07JFdsU",
+    "teams": [
+      "マンチェスター・ユナイテッド",
+      "サンダーランド"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第18節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "LFA3GuESyPo",
+    "teams": [
+      "クリスタル・パレス",
+      "ボーンマス"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第18節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "v7WyxSlvblQ",
     "teams": [
       "エバートン",
@@ -9,7 +93,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第18節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "nFUjGCxl1F8",
@@ -21,7 +105,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第18節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "Mhsas3zl2Uo",
@@ -33,7 +117,7 @@
     "leagueName": "",
     "meta": "プレミアリーグ 第18節",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "tJCa7hRF738",
@@ -872,90 +956,6 @@
     "league": "seriea",
     "leagueName": "セリエA",
     "meta": "セリエA 第15節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "STtwQ7jCp2k",
-    "teams": [
-      "インテル",
-      "トリノ"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第15節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "IL9eb7472Qw",
-    "teams": [
-      "ラツィオ",
-      "ローマ"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第15節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "73J3BUHYsKE",
-    "teams": [
-      "ボルシアMG",
-      "フランクフルト"
-    ],
-    "league": "bundes",
-    "leagueName": "ブンデスリーガ",
-    "meta": "ブンデスリーガ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "MO5_W-PZXn4",
-    "teams": [
-      "ドルトムント",
-      "アウクスブルク"
-    ],
-    "league": "bundes",
-    "leagueName": "ブンデスリーガ",
-    "meta": "ブンデスリーガ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "DdXBz6ev0Jo",
-    "teams": [
-      "シュツットガルト",
-      "ウニオン・ベルリン"
-    ],
-    "league": "bundes",
-    "leagueName": "ブンデスリーガ",
-    "meta": "ブンデスリーガ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "_wW7QPm7CPo",
-    "teams": [
-      "ケルン",
-      "ライプツィヒ"
-    ],
-    "league": "bundes",
-    "leagueName": "ブンデスリーガ",
-    "meta": "ブンデスリーガ 第13節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "nbFpyigAoxY",
-    "teams": [
-      "パーダーボルン",
-      "エルファースベルク"
-    ],
-    "league": "bundes",
-    "leagueName": "ブンデスリーガ",
-    "meta": "ブンデスリーガ 第13節",
     "players": [],
     "hasPreview": true
   },
@@ -12740,7 +12740,7 @@
     "leagueName": "EFLカップ（カラバオ）",
     "meta": "2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "cl-2526-md1-club-brugge-aston-villa",
@@ -27608,7 +27608,7 @@
     "leagueName": "ラ・リーガ",
     "meta": "第5節 / 2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "laliga-2526-md5-osasuna-espanyol",
