@@ -39,12 +39,16 @@ jobs:
             node scripts/fetch-unext-pl.mjs --league=$lg || echo "  ($lg はスキップ/失敗)"
           done
 
+      - name: 動画の公開日を取得（VideoObject.uploadDate 用）
+        run: node scripts/fetch-video-dates.mjs || echo "⚠ 公開日の取得に失敗（継続）"
+
       - name: 変化があればコミット
         id: commit
         run: |
           git config user.name  "Claude"
           git config user.email "noreply@anthropic.com"
           git add data/league-*.json
+          if [ -f data/video-dates.json ]; then git add data/video-dates.json; fi
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "ハイライトに変化なし。"; exit 0
           fi
