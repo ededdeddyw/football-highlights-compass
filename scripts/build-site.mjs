@@ -16,6 +16,10 @@ const DOMAIN = 'https://highlight-compass.com';
 const CANON_REDIRECT = `<script>(function(){try{if(location.hostname==='ededdeddyw.github.io'){var p=location.pathname.replace(/^\\/football-highlights-compass/,'')||'/';location.replace('https://highlight-compass.com'+p+location.search+location.hash);}}catch(e){}})();</script>\n`;
 const TODAY = new Date().toISOString().slice(0,10);   // ビルド実行日（動的）
 const html = readFileSync('site/index.html', 'utf8');
+// 動画ID→YouTubeでの実際の公開日時（scripts/fetch-video-dates.mjs が取得）。
+let VIDEO_DATES = {};
+try { if (existsSync('data/video-dates.json')) VIDEO_DATES = JSON.parse(readFileSync('data/video-dates.json','utf8')); }
+catch(e){ console.warn('video-dates読込失敗:', e.message); }
 
 // ---------- W杯スケジュール（P2でデータ投入。無くてもフォールバックで動く） ----------
 let SCHEDULE = [];
@@ -1267,14 +1271,14 @@ function buildMatch(m){
   const ogimg = m.id?`https://i.ytimg.com/vi/${m.id}/hqdefault.jpg`:`${DOMAIN}/og.png`;
   const url = `${DOMAIN}/match/${m.id}.html`;
   const catLabel = lg||'試合';
-  // 日付（スケジュール優先・無ければビルド日）
-  const upDate = sched?.koUTC || (sched?.dateLocal ? sched.dateLocal+'T12:00:00+09:00' : `${TODAY}T12:00:00+09:00`);
+  // 日付（スケジュール優先・無ければ動画の実公開日）。どちらも不明なら日付を作らず、uploadDate必須のVideoObjectごと出さない。
+  const upDate = sched?.koUTC || (sched?.dateLocal ? sched.dateLocal+'T12:00:00+09:00' : VIDEO_DATES[m.id]);
   // @graph: VideoObject ＋（W杯のみ）SportsEvent/BroadcastEvent ＋ BreadcrumbList
   const graph = [
-    {"@type":"VideoObject","name":m.ttl+"｜公式ハイライト","description":desc,"thumbnailUrl":ogimg,"uploadDate":upDate,"embedUrl":m.id?`https://www.youtube.com/embed/${m.id}`:url,"contentUrl":url,"publisher":ORG},
+    ...(upDate ? [{"@type":"VideoObject","name":m.ttl+"｜公式ハイライト","description":desc,"thumbnailUrl":ogimg,"uploadDate":upDate,"embedUrl":m.id?`https://www.youtube.com/embed/${m.id}`:url,"contentUrl":url,"publisher":ORG}] : []),
     crumbLd([{name:'トップ',url:DOMAIN+'/'},{name:catLabel,url:`${DOMAIN}/?league=${m.league}`},{name:m.mt,url}])
   ];
-  if (sched){
+  if (sched && upDate){
     const evName = `${sched.home?.ja||m.teams[0]||''} vs ${sched.away?.ja||m.teams[1]||''}`.trim();
     const start = sched.koUTC || sched.dateLocal || upDate;
     // endDate（開始+2時間・startが解釈できる時のみ）
@@ -1458,13 +1462,14 @@ function buildLeagueMatch(mt, L, seasonLbl, allMatches){
   // 「第N節まとめ」ページへの内部リンク（節の全試合・結果へ着地）
   const seasonStart = parseInt(seasonLbl, 10);
   const mdHref = (Number.isFinite(seasonStart) && mt.matchday!=null) ? `../matchday/${L.code}-${seasonStart}-md${mt.matchday}.html` : '';
+  const upDate = mt.dateUTC || VIDEO_DATES[mt.videoId];   // 不明なら VideoObject を出さない（ビルド日で代用しない）
   const head = HEAD({
     title:`${teamsTxt} 試合経過・結果とハイライト動画｜${L.jp} ${nara}`,
     ogtitle:`${teamsTxt} 試合結果・ハイライト｜${L.jp} ${nara}`, desc, url, ogimg, ogtype:'video.other',
     robots:hasPreview(slug)?undefined:'noindex,follow', published:`${TODAY}T12:00:00+09:00`, modified:`${TODAY}T12:00:00+09:00`,
     // 動画付きの試合ページには VideoObject を付与＝Google の動画リッチ結果（検索にサムネイル表示）の対象にしCTRを底上げ。FAQPageも付与しSERP占有UP。
     jsonld:[
-      ...(mt.videoId ? [{"@type":"VideoObject","name":`${teamsTxt}｜${L.jp} ${nara} 公式ハイライト`,"description":desc,"thumbnailUrl":ogimg,"uploadDate":(mt.dateUTC||`${TODAY}T12:00:00+09:00`),"embedUrl":`https://www.youtube.com/embed/${mt.videoId}`,"contentUrl":url,"publisher":ORG}] : []),
+      ...(mt.videoId && upDate ? [{"@type":"VideoObject","name":`${teamsTxt}｜${L.jp} ${nara} 公式ハイライト`,"description":desc,"thumbnailUrl":ogimg,"uploadDate":upDate,"embedUrl":`https://www.youtube.com/embed/${mt.videoId}`,"contentUrl":url,"publisher":ORG}] : []),
       // SportsEvent：どの代表/クラブが・いつ・どの大会で対戦したかを機械可読に（AIアシスタント・検索の試合理解＋「○○対○○」系クエリに有効）。スコアは含めずネタバレ配慮。
       ...(mt.dateUTC ? [{"@type":"SportsEvent","name":`${mt.home} vs ${mt.away}`,"sport":"Association football","startDate":mt.dateUTC,"url":url,"homeTeam":{"@type":"SportsTeam","name":mt.home},"awayTeam":{"@type":"SportsTeam","name":mt.away},"superEvent":{"@type":"SportsEvent","name":`${L.jp} ${seasonLbl}`}}] : []),
       crumbLd([{name:'トップ',url:DOMAIN+'/'},{name:L.jp,url:`${DOMAIN}/${L.hub||''}`},{name:teamsTxt,url}]),
@@ -2682,6 +2687,7 @@ const GUIDES = [
           <li><strong>2022-23</strong>：マンチェスター・シティ</li>
           <li><strong>2023-24</strong>：レアル・マドリード</li>
           <li><strong>2024-25</strong>：パリ・サンジェルマン（クラブ史上初）</li>
+          <li><strong>2025-26</strong>：パリ・サンジェルマン（2連覇）</li>
         </ul>
       </div>
 
@@ -2764,6 +2770,7 @@ const GUIDES = [
           <li><strong>2022-23</strong>：セビージャ</li>
           <li><strong>2023-24</strong>：アタランタ</li>
           <li><strong>2024-25</strong>：トッテナム</li>
+          <li><strong>2025-26</strong>：アストン・ヴィラ</li>
         </ul>
       </div>
 
@@ -2782,9 +2789,9 @@ const GUIDES = [
     title:'FIFAワールドカップ歴代優勝国一覧｜優勝回数ランキング・年度別の王者（1930〜）',
     h1:'FIFAワールドカップ 歴代優勝国 完全ガイド',
     dek:'FIFAワールドカップの歴代優勝国を、優勝回数ランキングと年度別一覧で整理しました。「どの国が何回優勝している？」「○○年の王者は？」がひと目でわかります。',
-    desc:'FIFAワールドカップの歴代優勝国を完全網羅。優勝回数ランキング（ブラジル5回、ドイツ・イタリア4回ほか）と1930〜2022年の年度別優勝国一覧。各代表の公式ハイライトへも。',
+    desc:'FIFAワールドカップの歴代優勝国を完全網羅。優勝回数ランキング（ブラジル5回、ドイツ・イタリア4回ほか）と1930〜2026年の年度別優勝国一覧。各代表の公式ハイライトへも。',
     body(){
-      // 優勝回数ランキング（1930〜2022の確定した歴史的事実）。pageが在庫にある国は代表ページへ内部リンク。
+      // 優勝回数ランキング（1930〜2026の確定した歴史的事実）。pageが在庫にある国は代表ページへ内部リンク。
       const RANK = [
         { n:'ブラジル', c:5, yrs:'1958・1962・1970・1994・2002' },
         { n:'ドイツ', c:4, yrs:'1954・1974・1990・2014', note:'1954・1974・1990は西ドイツ' },
@@ -2792,22 +2799,22 @@ const GUIDES = [
         { n:'アルゼンチン', c:3, yrs:'1978・1986・2022' },
         { n:'ウルグアイ', c:2, yrs:'1930・1950' },
         { n:'フランス', c:2, yrs:'1998・2018' },
+        { n:'スペイン', c:2, yrs:'2010・2026' },
         { n:'イングランド', c:1, yrs:'1966' },
-        { n:'スペイン', c:1, yrs:'2010' },
       ];
-      // 年度別の優勝国（第1回1930〜2022）。西ドイツ時代は注記つき。
+      // 年度別の優勝国（第1回1930〜2026）。西ドイツ時代は注記つき。
       const YEARS = [
         ['1930','ウルグアイ'],['1934','イタリア'],['1938','イタリア'],['1950','ウルグアイ'],
         ['1954','西ドイツ'],['1958','ブラジル'],['1962','ブラジル'],['1966','イングランド'],
         ['1970','ブラジル'],['1974','西ドイツ'],['1978','アルゼンチン'],['1982','イタリア'],
         ['1986','アルゼンチン'],['1990','西ドイツ'],['1994','ブラジル'],['1998','フランス'],
         ['2002','ブラジル'],['2006','イタリア'],['2010','スペイン'],['2014','ドイツ'],
-        ['2018','フランス'],['2022','アルゼンチン'],
+        ['2018','フランス'],['2022','アルゼンチン'],['2026','スペイン'],
       ];
       const cLink = nm => { const base = nm==='西ドイツ' ? 'ドイツ' : nm; const info = COUNTRIES[base]; return (info && info.slug && existsSync(`site/country/${info.slug}.html`)) ? `<a href="../country/${info.slug}.html">${flagImg(base)}${esc(nm)}</a>` : `${flagImg(base)}${esc(nm)}`; };
       const css = `<style>.wcw{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}.wcw th,.wcw td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}.wcw th{color:var(--muted);font-weight:700;font-size:12px}.wcw td.c{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.wcy{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}.wcy th,.wcy td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}.wcy td.y{font-weight:800;font-variant-numeric:tabular-nums;width:4.5em}</style>`;
       return css + `<div class="post-body">
-        <p>FIFAワールドカップ（W杯）は1930年の第1回大会から、4年に一度開催されてきたサッカーの世界一決定戦です。これまでに優勝したのは<strong>わずか8か国</strong>。本ガイドでは、<strong>優勝回数ランキング</strong>と<strong>年度別の優勝国一覧</strong>で、歴代の王者をまとめます（1930〜2022年の確定した記録）。</p>
+        <p>FIFAワールドカップ（W杯）は1930年の第1回大会から、4年に一度開催されてきたサッカーの世界一決定戦です。これまでに優勝したのは<strong>わずか8か国</strong>。本ガイドでは、<strong>優勝回数ランキング</strong>と<strong>年度別の優勝国一覧</strong>で、歴代の王者をまとめます（1930〜2026年の確定した記録）。</p>
       </div>
 
       <h2 class="lined">優勝回数ランキング</h2>
@@ -2816,7 +2823,7 @@ const GUIDES = [
       </tbody></table>
       <p class="post-body" style="font-size:12.5px;opacity:.75">※ 現在のドイツは、1954・1974・1990年の西ドイツ時代の優勝を含めて通算4回としています。</p>
 
-      <h2 class="lined">年度別の優勝国（1930〜2022）</h2>
+      <h2 class="lined">年度別の優勝国（1930〜2026）</h2>
       <table class="wcy"><thead><tr><th>開催年</th><th>優勝国</th></tr></thead><tbody>
       ${YEARS.map(([y,n])=>`<tr><td class="y">${y}</td><td>${cLink(n)}</td></tr>`).join('')}
       </tbody></table>
@@ -3766,7 +3773,7 @@ ${jsonld?`<script type="application/ld+json">${JSON.stringify(ld(jsonld))}</scri
   <h2 class="en-sec">Calendar</h2>
   <p class="en-about">League phase runs September–January, play-offs in February, knockouts March–May, and the final in late May or early June.</p>
   <h2 class="en-sec">Recent winners</h2>
-  <p class="en-about">Real Madrid are the record champions. Recent winners: 2021–22 Real Madrid · 2022–23 Manchester City · 2023–24 Real Madrid · 2024–25 Paris Saint-Germain (their first).</p>
+  <p class="en-about">Real Madrid are the record champions. Recent winners: 2021–22 Real Madrid · 2022–23 Manchester City · 2023–24 Real Madrid · 2024–25 Paris Saint-Germain (their first) · 2025–26 Paris Saint-Germain.</p>
   <h2 class="en-sec">Watch official highlights (spoiler-free)</h2>
   <p class="en-about">We gather only official, rights-holder highlights and hide scores by default.</p>
   <div class="en-chips"><a href="../league/champions-league.html">Champions League hub</a><a href="../guide/uefa-europa-league-guide.html">Europa League guide</a><a href="../../search.html">🔍 Search</a></div>`; } },
@@ -3785,24 +3792,24 @@ ${jsonld?`<script type="application/ld+json">${JSON.stringify(ld(jsonld))}</scri
   <h2 class="en-sec">Why it matters — a route to the Champions League</h2>
   <p class="en-about">The Europa League winner earns a place in the following season's Champions League, making it a real shortcut to Europe's top table for clubs that miss out through their domestic league.</p>
   <h2 class="en-sec">Recent winners</h2>
-  <p class="en-about">Sevilla are the record champions. Recent winners: 2021–22 Eintracht Frankfurt · 2022–23 Sevilla · 2023–24 Atalanta · 2024–25 Tottenham Hotspur.</p>
+  <p class="en-about">Sevilla are the record champions. Recent winners: 2021–22 Eintracht Frankfurt · 2022–23 Sevilla · 2023–24 Atalanta · 2024–25 Tottenham Hotspur · 2025–26 Aston Villa.</p>
   <h2 class="en-sec">Watch official highlights (spoiler-free)</h2>
   <p class="en-about">We gather only official, rights-holder highlights and hide scores by default.</p>
   <div class="en-chips"><a href="../league/europa-league.html">Europa League hub</a><a href="../league/champions-league.html">Champions League hub</a><a href="../../search.html">🔍 Search</a></div>`; } },
     { slug:'world-cup-winners-history',
-      title:'FIFA World Cup Winners｜Complete List by Year & Titles (1930–2022)',
+      title:'FIFA World Cup Winners｜Complete List by Year & Titles (1930–2026)',
       h1:'FIFA World Cup Winners — Complete Guide',
-      dek:'Every FIFA World Cup winner, ranked by titles and listed year by year from 1930 to 2022.',
-      desc:'Complete list of FIFA World Cup winners: titles ranking (Brazil 5, Germany & Italy 4, and more) and the champion of every tournament from 1930 to 2022.',
+      dek:'Every FIFA World Cup winner, ranked by titles and listed year by year from 1930 to 2026.',
+      desc:'Complete list of FIFA World Cup winners: titles ranking (Brazil 5, Germany & Italy 4, and more) and the champion of every tournament from 1930 to 2026.',
       body(){
-        const RANK = [['Brazil',5,'1958, 1962, 1970, 1994, 2002'],['Germany',4,'1954, 1974, 1990, 2014'],['Italy',4,'1934, 1938, 1982, 2006'],['Argentina',3,'1978, 1986, 2022'],['Uruguay',2,'1930, 1950'],['France',2,'1998, 2018'],['England',1,'1966'],['Spain',1,'2010']];
-        const YEARS = [['1930','Uruguay'],['1934','Italy'],['1938','Italy'],['1950','Uruguay'],['1954','West Germany'],['1958','Brazil'],['1962','Brazil'],['1966','England'],['1970','Brazil'],['1974','West Germany'],['1978','Argentina'],['1982','Italy'],['1986','Argentina'],['1990','West Germany'],['1994','Brazil'],['1998','France'],['2002','Brazil'],['2006','Italy'],['2010','Spain'],['2014','Germany'],['2018','France'],['2022','Argentina']];
+        const RANK = [['Brazil',5,'1958, 1962, 1970, 1994, 2002'],['Germany',4,'1954, 1974, 1990, 2014'],['Italy',4,'1934, 1938, 1982, 2006'],['Argentina',3,'1978, 1986, 2022'],['Uruguay',2,'1930, 1950'],['France',2,'1998, 2018'],['Spain',2,'2010, 2026'],['England',1,'1966']];
+        const YEARS = [['1930','Uruguay'],['1934','Italy'],['1938','Italy'],['1950','Uruguay'],['1954','West Germany'],['1958','Brazil'],['1962','Brazil'],['1966','England'],['1970','Brazil'],['1974','West Germany'],['1978','Argentina'],['1982','Italy'],['1986','Argentina'],['1990','West Germany'],['1994','Brazil'],['1998','France'],['2002','Brazil'],['2006','Italy'],['2010','Spain'],['2014','Germany'],['2018','France'],['2022','Argentina'],['2026','Spain']];
         return `
-  <p class="en-about">The FIFA World Cup has been won by only eight nations since the first tournament in 1930. Below is the titles ranking and the champion of every edition up to 2022.</p>
+  <p class="en-about">The FIFA World Cup has been won by only eight nations since the first tournament in 1930. Below is the titles ranking and the champion of every edition up to 2026.</p>
   <h2 class="en-sec">Titles ranking</h2>
   <table class="en-facts"><tbody>${RANK.map(r=>`<tr><th>${esc(r[0])}</th><td><strong>${r[1]}</strong> — ${esc(r[2])}</td></tr>`).join('')}</tbody></table>
   <p class="en-src">Germany's total includes West Germany's titles in 1954, 1974 and 1990.</p>
-  <h2 class="en-sec">Champions by year (1930–2022)</h2>
+  <h2 class="en-sec">Champions by year (1930–2026)</h2>
   <table class="en-facts"><tbody>${YEARS.map(y=>`<tr><th>${y[0]}</th><td>${esc(y[1])}</td></tr>`).join('')}</tbody></table>
   <div class="en-chips">${[['uruguay','Uruguay'],['spain','Spain'],['england','England'],['germany','Germany']].filter(([s])=>existsSync(`site/en/country/${s}.html`)).map(([s,n])=>`<a href="../country/${s}.html">${n} NT</a>`).join('')}<a href="../">All highlights</a></div>`;
       } },
@@ -3812,7 +3819,7 @@ ${jsonld?`<script type="application/ld+json">${JSON.stringify(ld(jsonld))}</scri
     const jaAlt = `${DOMAIN}/guide/${g.slug}.html`;
     const jaExists = existsSync(`site/guide/${g.slug}.html`);
     const jsonld = [
-      {"@type":"Article","headline":g.h1,"description":g.desc,"inLanguage":"en","author":ORG,"publisher":ORG,"datePublished":TODAY,"dateModified":TODAY,"mainEntityOfPage":canonical},
+      {"@type":"Article","headline":g.h1,"description":g.desc,"inLanguage":"en","author":ORG,"publisher":ORG,"dateModified":TODAY,"mainEntityOfPage":canonical},
       {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home (EN)","item":DOMAIN+"/en/"},{"@type":"ListItem","position":2,"name":g.h1,"item":canonical}]}
     ];
     const body = `<div class="en-wrap">
@@ -4061,7 +4068,7 @@ const guideUrls = [];
 for(const g of GUIDES){
   const url = `${DOMAIN}/guide/${g.slug}.html`;
   const gfaq = (g.faq||[]).filter(x=>x&&x.q&&x.a);   // 記事に faq があれば可視FAQ＋FAQPage構造化データを付与（SERP占有UP＝CTR底上げ）
-  const cg = [ {"@type":"Article","headline":g.h1,"description":g.desc,"inLanguage":"ja","author":ORG,"publisher":ORG,"datePublished":`${TODAY}`,"dateModified":`${TODAY}`,"mainEntityOfPage":url},
+  const cg = [ {"@type":"Article","headline":g.h1,"description":g.desc,"inLanguage":"ja","author":ORG,"publisher":ORG,"dateModified":`${TODAY}`,"mainEntityOfPage":url},
     crumbLd([{name:'トップ',url:DOMAIN+'/'},{name:'ガイド',url:DOMAIN+'/'},{name:g.h1,url}]) ];
   if(gfaq.length) cg.push(faqLd(gfaq));
   const head = HEAD({ title:`${g.title} - Football Highlights Compass`, ogtitle:g.title, desc:g.desc, url, ogimg:`${DOMAIN}/og.png`, ogtype:'article', modified:`${TODAY}T12:00:00+09:00`, jsonld:cg });
@@ -4714,6 +4721,7 @@ function stabilizeDates(){
   try { prevMap = JSON.parse(readFileSync('data/page-modified.json','utf8')); } catch { prevMap = {}; }
   const next = {};
   const reMeta = /(<meta property="article:(?:published|modified)_time" content=")([^"]+)(">)/g;
+  const reLd = /("dateModified":")(\d{4}-\d{2}-\d{2})(")/g;
   let bumped = 0, held = 0;
   const walk = (dir) => { for (const f of readdirSync(dir, { withFileTypes:true })) {
     const p = `${dir}/${f.name}`;
@@ -4722,8 +4730,14 @@ function stabilizeDates(){
     const rel = p.replace(/^site\//,'');
     const html = readFileSync(p, 'utf8');
     let hitCount = 0;
-    const canon = html.replace(reMeta, (m, a, val, b) => {
+    let canon = html.replace(reMeta, (m, a, val, b) => {
       if (val.startsWith(TODAY)) { hitCount++; return `${a}@@D@@${b}`; }
+      return m;
+    });
+    // ガイド記事のJSON-LD（Article.dateModified）も同じ扱いにする。対象外のままだと、ここの日付だけで
+    // 毎日ハッシュが変わり、全ガイドが「毎日更新」と誤って表示・再送される。
+    canon = canon.replace(reLd, (m, a, val, b) => {
+      if (val === TODAY) { hitCount++; return `${a}@@DL@@${b}`; }
       return m;
     });
     if (!hitCount) continue;   // TODAY依存の更新日を持たない（既に安定）ページは対象外
@@ -4732,7 +4746,7 @@ function stabilizeDates(){
     const stable = (prev && prev.h === h) ? prev.d : TODAY;
     next[rel] = { h, d: stable };
     if (stable === TODAY) { bumped++; }         // 新規 or 内容変更 → 現状の TODAY のまま
-    else { held++; writeFileSync(p, canon.split('@@D@@').join(`${stable}T12:00:00+09:00`)); }  // 据え置き
+    else { held++; writeFileSync(p, canon.split('@@D@@').join(`${stable}T12:00:00+09:00`).split('@@DL@@').join(stable)); }  // 据え置き
   }};
   walk('site');
   const sorted = {}; for (const k of Object.keys(next).sort()) sorted[k] = next[k];
