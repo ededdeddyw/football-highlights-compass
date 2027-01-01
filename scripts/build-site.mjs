@@ -1408,12 +1408,18 @@ function buildLeagueMatch(mt, L, seasonLbl, allMatches){
   const url = `${DOMAIN}/match/${slug}.html`;
   const ogimg = mt.videoId ? `https://i.ytimg.com/vi/${mt.videoId}/hqdefault.jpg` : `${DOMAIN}/og.png`;
   LEAGUE_SITEMAP.set(slug, { videoId: mt.videoId || '', date: (mt.dateUTC || '').slice(0, 10) || TODAY, title: `${teamsTxt}｜${L.jp} ${nara}` });
-  const dek = `${teamsTxt}（${L.jp} ${nara}・${seasonLbl}）の公式ハイライト。結果はネタバレ防止で隠しています。`;
+  // 未開催（キックオフ前・動画なし）の試合は結果もハイライトもまだ無い。「試合経過・結果とハイライト動画」と案内すると
+  // 実際の内容と食い違うため、日程・見どころの案内に切り替える。キックオフ後の次のビルドで通常の文言へ自動で戻る。
+  const upcoming = !mt.finished && !mt.videoId && !!mt.dateUTC && Date.parse(mt.dateUTC) > Date.now();
+  const upWhat = hasPreview(slug) ? '日程・見どころ' : '日程';
+  const upDay = upcoming ? mt.dateUTC.slice(0,10).split('-').map(Number) : null;
+  const upDayTxt = upDay ? `${upDay[0]}年${upDay[1]}月${upDay[2]}日` : '';
+  const dek = upcoming ? `${teamsTxt}（${L.jp} ${nara}・${seasonLbl}）は${upDayTxt}（現地）に開催予定です。公式ハイライトは試合後、公開され次第掲載します。` : `${teamsTxt}（${L.jp} ${nara}・${seasonLbl}）の公式ハイライト。結果はネタバレ防止で隠しています。`;
   // 検索クエリには「試合経過」「結果」等スコアを知りたい意図も多い。「マスク/隠す」を前面に出すとCTRを下げるため、
   // スニペットは結果情報がある旨を伝えつつ、ネタバレ防止は「選べる機能」として添える（表示は既定で隠したまま＝機能自体は不変）。
   // 「試合経過」は実際の検索クエリで頻出（例:高表示・0クリックの「○○対○○ 試合経過」）。「試合結果・経過」だと
   // 中黒で分断され完全一致しないため、title/descは「試合経過」を連続表記にしてスニペットの一致度・CTRを上げる。
-  const desc = `${teamsTxt}の試合経過・結果とハイライト動画。${L.jp} ${nara}（${seasonLbl}）の公式映像のみ掲載。スコアはネタバレ防止で表示切替できます。`.slice(0,120);
+  const desc = upcoming ? `${teamsTxt}の${upWhat}。${L.jp} ${nara}（${seasonLbl}）は${upDayTxt}（現地）に開催予定。公式ハイライト動画は試合後、公開され次第掲載します。`.slice(0,120) : `${teamsTxt}の試合経過・結果とハイライト動画。${L.jp} ${nara}（${seasonLbl}）の公式映像のみ掲載。スコアはネタバレ防止で表示切替できます。`.slice(0,120);
   // 動画：あればembed＋フォールバック、無ければ「準備中＋YouTube検索」
   let videoBlock;
   if (mt.videoId){
@@ -1435,7 +1441,9 @@ function buildLeagueMatch(mt, L, seasonLbl, allMatches){
   const spoilerToggleBtn = `<button id="spoilerToggle" class="spoiler-toggle" type="button" aria-pressed="true">🟢 ネタバレ防止：ON</button>`;
   const sideRead = renderPreview(slug);
   // 試合ページFAQ（FAQPageリッチリザルト＝SERP占有面積UPでCTR底上げ。回答はネタバレ配慮でスコアは出さない）
-  const mfaq = [
+  const mfaq = upcoming ? [
+    { q:`${teamsTxt}のハイライト動画はどこで見られる？`, a:`「${teamsTxt}」（${L.jp} ${nara}）はこれから開催される試合です。公式・権利元のハイライト動画が公開され次第、この試合ページに掲載します。` },
+  ] : [
     { q:`${teamsTxt}のハイライト動画はどこで見られる？`, a:`公式・権利元がYouTube等で公開している「${teamsTxt}」（${L.jp} ${nara}）のハイライトを、この試合ページにまとめています。公式映像のみ・ネタバレ防止表示に対応。` },
     { q:`${teamsTxt}（${L.jp} ${nara}）の試合結果・スコアは？`, a:`結果はこの試合ページに掲載しています。スコアは既定ではネタバレ防止のため非表示ですが、ページ上部の「ネタバレ防止：ON/OFF」で表示に切り替えられます。` },
     { q:`${teamsTxt}の試合経過・速報は？`, a:`${teamsTxt}（${L.jp} ${nara}）の結果・スコアはこの試合ページで確認できます（「ネタバレ防止：OFF」に切り替えると一覧でも表示）。公式ハイライト動画で試合の流れも振り返れます。` },
@@ -1464,8 +1472,8 @@ function buildLeagueMatch(mt, L, seasonLbl, allMatches){
   const mdHref = (Number.isFinite(seasonStart) && mt.matchday!=null) ? `../matchday/${L.code}-${seasonStart}-md${mt.matchday}.html` : '';
   const upDate = mt.dateUTC || VIDEO_DATES[mt.videoId];   // 不明なら VideoObject を出さない（ビルド日で代用しない）
   const head = HEAD({
-    title:`${teamsTxt} 試合経過・結果とハイライト動画｜${L.jp} ${nara}`,
-    ogtitle:`${teamsTxt} 試合結果・ハイライト｜${L.jp} ${nara}`, desc, url, ogimg, ogtype:'video.other',
+    title: upcoming ? `${teamsTxt} ${upWhat}｜${L.jp} ${nara}（${seasonLbl}）` : `${teamsTxt} 試合経過・結果とハイライト動画｜${L.jp} ${nara}`,
+    ogtitle: upcoming ? `${teamsTxt} ${upWhat}｜${L.jp} ${nara}` : `${teamsTxt} 試合結果・ハイライト｜${L.jp} ${nara}`, desc, url, ogimg, ogtype:'video.other',
     robots:hasPreview(slug)?undefined:'noindex,follow', published:`${TODAY}T12:00:00+09:00`, modified:`${TODAY}T12:00:00+09:00`,
     // 動画付きの試合ページには VideoObject を付与＝Google の動画リッチ結果（検索にサムネイル表示）の対象にしCTRを底上げ。FAQPageも付与しSERP占有UP。
     jsonld:[
@@ -1486,7 +1494,7 @@ function buildLeagueMatch(mt, L, seasonLbl, allMatches){
   <h1 class="headline">${esc(teamsTxt)}</h1>
   <p class="dek">${esc(dek)}</p>
   ${matchTags}
-  <div class="post-body"><div class="body"><ul class="facts"><li><b>ソース：</b>公式ハイライト（YouTube）。<b>スコア：</b>公式映像でご確認ください（ネタバレ防止）。</li></ul><div class="sources">${videoBlock}</div></div></div>
+  <div class="post-body"><div class="body">${upcoming?'':'<ul class="facts"><li><b>ソース：</b>公式ハイライト（YouTube）。<b>スコア：</b>公式映像でご確認ください（ネタバレ防止）。</li></ul>'}<div class="sources">${videoBlock}</div></div></div>
   ${sideRead}
   ${streamCta(L.code)}
   ${hasPreview(slug)?AD:''}
