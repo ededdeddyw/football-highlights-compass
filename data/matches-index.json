@@ -1,5 +1,17 @@
 [
   {
+    "id": "RofZk9EVriI",
+    "teams": [
+      "リーズ",
+      "エバートン"
+    ],
+    "league": "other",
+    "leagueName": "",
+    "meta": "プレミアリーグ 第19節",
+    "players": [],
+    "hasPreview": false
+  },
+  {
     "id": "4HvMSH9sdl0",
     "teams": [
       "アストン・ヴィラ",
@@ -940,18 +952,6 @@
     "teams": [
       "ナポリ",
       "ミラン"
-    ],
-    "league": "seriea",
-    "leagueName": "セリエA",
-    "meta": "セリエA 第15節",
-    "players": [],
-    "hasPreview": true
-  },
-  {
-    "id": "s27jj1XWTWw",
-    "teams": [
-      "パルマ",
-      "フィオレンティーナ"
     ],
     "league": "seriea",
     "leagueName": "セリエA",
@@ -12596,7 +12596,7 @@
     "leagueName": "EFLカップ（カラバオ）",
     "meta": "2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "carabao-2526-coventry-city-aston-villa",
@@ -12692,7 +12692,7 @@
     "leagueName": "EFLカップ（カラバオ）",
     "meta": "2026-27",
     "players": [],
-    "hasPreview": false
+    "hasPreview": true
   },
   {
     "id": "carabao-2526-manchester-united-brighton-and-hove-albion",
