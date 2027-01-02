@@ -2,7 +2,7 @@
   "code": "pl",
   "season": "2026",
   "source": "football-data.org",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "scorers": [
     {
       "rank": 1,
@@ -18,10 +18,10 @@
       "rank": 2,
       "name": "Dominic Calvert-Lewin",
       "team": "リーズ",
-      "goals": 10,
-      "assists": 2,
+      "goals": 11,
+      "assists": 3,
       "pens": 2,
-      "apps": 18,
+      "apps": 19,
       "nat": "England"
     },
     {
@@ -61,7 +61,7 @@
       "goals": 8,
       "assists": 5,
       "pens": 3,
-      "apps": 18,
+      "apps": 19,
       "nat": "Portugal"
     },
     {
@@ -91,7 +91,7 @@
       "goals": 7,
       "assists": 2,
       "pens": null,
-      "apps": 18,
+      "apps": 19,
       "nat": "France"
     },
     {
@@ -141,7 +141,7 @@
       "goals": 6,
       "assists": 5,
       "pens": 2,
-      "apps": 18,
+      "apps": 19,
       "nat": "Germany"
     },
     {

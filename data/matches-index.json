@@ -37355,58 +37355,10 @@
     "hasPreview": false
   },
   {
-    "id": "ligue1-2526-md20-paris-fc-troyes",
-    "teams": [
-      "パリFC",
-      "トロワ"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
     "id": "ligue1-2526-md20-le-mans-psg",
     "teams": [
       "ルマン",
       "パリ・サンジェルマン"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "ligue1-2526-md20-lorient-le-havre",
-    "teams": [
-      "ロリアン",
-      "ルアーブル"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "ligue1-2526-md20-auxerre-strasbourg",
-    "teams": [
-      "オセール",
-      "ストラスブール"
-    ],
-    "league": "ligue1",
-    "leagueName": "リーグアン",
-    "meta": "第20節 / 2026-27",
-    "players": [],
-    "hasPreview": false
-  },
-  {
-    "id": "ligue1-2526-md20-toulouse-monaco",
-    "teams": [
-      "トゥールーズ",
-      "モナコ"
     ],
     "league": "ligue1",
     "leagueName": "リーグアン",
@@ -37443,6 +37395,54 @@
     "teams": [
       "リヨン",
       "ランス"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "ligue1-2526-md20-paris-fc-troyes",
+    "teams": [
+      "パリFC",
+      "トロワ"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "ligue1-2526-md20-lorient-le-havre",
+    "teams": [
+      "ロリアン",
+      "ルアーブル"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "ligue1-2526-md20-auxerre-strasbourg",
+    "teams": [
+      "オセール",
+      "ストラスブール"
+    ],
+    "league": "ligue1",
+    "leagueName": "リーグアン",
+    "meta": "第20節 / 2026-27",
+    "players": [],
+    "hasPreview": false
+  },
+  {
+    "id": "ligue1-2526-md20-toulouse-monaco",
+    "teams": [
+      "トゥールーズ",
+      "モナコ"
     ],
     "league": "ligue1",
     "leagueName": "リーグアン",
